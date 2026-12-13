@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="320" viewBox="0 0 1000 320">
+<title>How often the right guide ranked first</title>
+<rect x="1" y="1" width="998" height="318" rx="16" fill="#f7f9fe" stroke="#d9e2ef"/>
+<g font-family="Segoe UI,Microsoft YaHei,Arial,sans-serif">
+<text x="34" y="47" font-size="26" font-weight="700" fill="#121d38">How often the right guide ranked first</text>
+<text x="964" y="46" font-size="18" fill="#465d7c" text-anchor="end">3,089 skills  /  56 queries</text>
+<path d="M35 70h930M35 194h930" stroke="#d6e0ef"/>
+<text x="36" y="139" font-size="20" font-weight="700" fill="#263956">Chinese</text>
+<text x="150" y="119" font-size="18" fill="#263956">Append stack</text>
+<g transform="translate(315 101)" fill="#dfe6f2">
+  <rect width="473" height="22" rx="3"/>
+  <rect width="218" height="22" rx="3" fill="#535cca"/>
+  <path stroke="#f7f9fe" stroke-width="3" d="M15.5 0v22M32.5 0v22M49.5 0v22M66.5 0v22M83.5 0v22M100.5 0v22M117.5 0v22M134.5 0v22M151.5 0v22M168.5 0v22M185.5 0v22M202.5 0v22M219.5 0v22M236.5 0v22M253.5 0v22M270.5 0v22M287.5 0v22M304.5 0v22M321.5 0v22M338.5 0v22M355.5 0v22M372.5 0v22M389.5 0v22M406.5 0v22M423.5 0v22M440.5 0v22M457.5 0v22"/>
+</g>
+<text x="878" y="119" font-size="19" font-weight="700" fill="#16233b" text-anchor="end">13 / 28</text><text x="965" y="119" font-size="18" fill="#425577" text-anchor="end">46.4%</text>
+<text x="150" y="162" font-size="18" fill="#263956">Semantic rerank</text>
+<g transform="translate(315 144)" fill="#dfe6f2">
+  <rect width="473" height="22" rx="3"/>
+  <rect width="388" height="22" rx="3" fill="#0a846d"/>
+  <path stroke="#f7f9fe" stroke-width="3" d="M15.5 0v22M32.5 0v22M49.5 0v22M66.5 0v22M83.5 0v22M100.5 0v22M117.5 0v22M134.5 0v22M151.5 0v22M168.5 0v22M185.5 0v22M202.5 0v22M219.5 0v22M236.5 0v22M253.5 0v22M270.5 0v22M287.5 0v22M304.5 0v22M321.5 0v22M338.5 0v22M355.5 0v22M372.5 0v22M389.5 0v22M406.5 0v22M423.5 0v22M440.5 0v22M457.5 0v22"/>
+</g>
+<text x="878" y="162" font-size="19" font-weight="700" fill="#16233b" text-anchor="end">23 / 28</text><text x="965" y="162" font-size="18" fill="#425577" text-anchor="end">82.1%</text>
+<text x="36" y="262" font-size="20" font-weight="700" fill="#263956">English</text>
+<text x="150" y="242" font-size="18" fill="#263956">Append stack</text>
+<g transform="translate(315 224)" fill="#dfe6f2">
+  <rect width="473" height="22" rx="3"/>
+  <rect width="354" height="22" rx="3" fill="#535cca"/>
+  <path stroke="#f7f9fe" stroke-width="3" d="M15.5 0v22M32.5 0v22M49.5 0v22M66.5 0v22M83.5 0v22M100.5 0v22M117.5 0v22M134.5 0v22M151.5 0v22M168.5 0v22M185.5 0v22M202.5 0v22M219.5 0v22M236.5 0v22M253.5 0v22M270.5 0v22M287.5 0v22M304.5 0v22M321.5 0v22M338.5 0v22M355.5 0v22M372.5 0v22M389.5 0v22M406.5 0v22M423.5 0v22M440.5 0v22M457.5 0v22"/>
+</g>
+<text x="878" y="242" font-size="19" font-weight="700" fill="#16233b" text-anchor="end">21 / 28</text><text x="965" y="242" font-size="18" fill="#425577" text-anchor="end">75.0%</text>
+<text x="150" y="285" font-size="18" fill="#263956">Semantic rerank</text>
+<g transform="translate(315 267)" fill="#dfe6f2">
+  <rect width="473" height="22" rx="3"/>
+  <rect width="354" height="22" rx="3" fill="#0a846d"/>
+  <path stroke="#f7f9fe" stroke-width="3" d="M15.5 0v22M32.5 0v22M49.5 0v22M66.5 0v22M83.5 0v22M100.5 0v22M117.5 0v22M134.5 0v22M151.5 0v22M168.5 0v22M185.5 0v22M202.5 0v22M219.5 0v22M236.5 0v22M253.5 0v22M270.5 0v22M287.5 0v22M304.5 0v22M321.5 0v22M338.5 0v22M355.5 0v22M372.5 0v22M389.5 0v22M406.5 0v22M423.5 0v22M440.5 0v22M457.5 0v22"/>
+</g>
+<text x="878" y="285" font-size="19" font-weight="700" fill="#16233b" text-anchor="end">21 / 28</text><text x="965" y="285" font-size="18" fill="#425577" text-anchor="end">75.0%</text>
+</g>
+</svg>

@@ -1,25 +1,15 @@
-# Skills Hub MCP
+<h1 align="center"><img src="docs/mark.svg" width="42" height="42" align="absmiddle" alt=""> Skills Hub MCP</h1>
 
-[简体中文](README.zh-CN.md)
+<p align="center">A local MCP server that finds the right <code>SKILL.md</code> for a task.</p>
+<p align="center">
+  <img src="docs/badges.svg" width="388" alt="Node.js 24 · MCP 2026-07-28 · Apache 2.0">
+</p>
+<p align="center"><a href="README.zh-CN.md">简体中文</a> · <a href="#run-locally">Quick start</a> · <a href="#mcp-configuration">MCP configuration</a> · <a href="#retrieval-tests">Benchmarks</a></p>
 
-Skills Hub is a local MCP server that selects a `SKILL.md` file for a task. The agent gets a URI first and can read the file when it needs the instructions.
-
-For example, the [sample directory](examples/skills) has two guides to global state management. One covers Angular, the other React. If you leave out the framework, `select_skill` returns `ambiguous` and lists both guides. Here's the same request with the framework specified.
-
-```console
-$ node client.mjs --mode select "Set up global state management" --context React
-{
-  "status": "selected",
-  "skill": {
-    "name": "react-state-management",
-    "uri": "skill://demo/react-state-management/SKILL.md",
-    "description": "Set up global state management in React applications."
-  },
-  "reason": "task_and_context"
-}
-```
-
-Try `--context Vue` and you'll get `no_match`. There's no Vue guide in the sample directory.
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/select.png">
+  <img src="docs/select.gif" width="100%" alt="The same request returns two options without context, selects the React guide with React, and returns no match for Vue.">
+</picture>
 
 ## Run locally
 
@@ -32,7 +22,17 @@ npm ci
 npm start
 ```
 
-In another terminal, run the example above from the repository root. Add `--read 1` to fetch the selected file. The [client](client.mjs) checks the file against its manifest before printing it. Skills Hub doesn't run the instructions.
+Open a second terminal in the same directory to try the three calls from the demo.
+
+```sh
+node client.mjs --mode select "Set up global state management"
+node client.mjs --mode select "Set up global state management" --context React
+node client.mjs --mode select "Set up global state management" --context Vue
+```
+
+The [sample directory](examples/skills) has guides for Angular and React. The first call returns `ambiguous` and lists both options. The second selects `react-state-management`. There's no Vue guide, so the last call returns `no_match`.
+
+Add `--read 1` to fetch the selected file. The [client](client.mjs) checks the file against its manifest before printing it. Skills Hub doesn't run the instructions.
 
 ## Use your own directory
 
@@ -76,7 +76,9 @@ By default the server writes request traces to `results/wire.jsonl`. The `/selec
 
 We tested how often the right guide came first among 3,089 skills. The [56 queries](workflow/benchmark/search-arena/context-confirm.json) cover 14 tasks, each in English and Chinese with two different technology stacks.
 
-Appending the stack to the query put the right guide first 34 times. With the optional Edge model, translation and semantic reranking, that rose to 44. The difference came from the Chinese queries, where first-place hits went from 13 to 23 out of 28. Both methods scored 21 out of 28 in English.
+![First-place hits rose from 13 to 23 out of 28 in Chinese. Both methods scored 21 out of 28 in English.](docs/hit1.svg)
+
+Appending the stack to the query put the right guide first 34 times. With the optional Edge model, translation and semantic reranking, that rose to 44. All ten additional hits came from Chinese queries.
 
 Even with reranking, seven queries missed the target in the top five. The test measures retrieval. It doesn’t score the final `select_skill` decision. See the [evaluation notes](workflow/benchmark/search-arena/RERANK-20261212.md) and [per-query results](results/context-20261212/v2/confirm.json).
 

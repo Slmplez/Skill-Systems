@@ -1,25 +1,15 @@
-# Skills Hub MCP
+<h1 align="center"><img src="docs/mark.svg" width="42" height="42" align="absmiddle" alt=""> Skills Hub MCP</h1>
 
-[English](README.md)
+<p align="center">用一个本地 MCP 服务，从你的技能库里选出当前任务需要的 <code>SKILL.md</code>。</p>
+<p align="center">
+  <img src="docs/badges.svg" width="388" alt="Node.js 24 · MCP 2026-07-28 · Apache 2.0">
+</p>
+<p align="center"><a href="README.md">English</a> · <a href="#在本机运行">快速开始</a> · <a href="#接入-mcp-客户端">MCP 配置</a> · <a href="#检索效果">评测</a></p>
 
-Skills Hub 是一个在本机运行的 MCP 服务。Agent 把手头的任务发过来，Skills Hub 从本地目录里挑一份合适的 `SKILL.md`，返回它的 URI。Agent 需要看具体步骤时，再读取正文。
-
-比如，用户想把 PDF 做成 PPT。[示例目录](examples/skills)里既有 PDF 指南，也有 PPT 指南。这类转换任务按输出格式选，所以选中的是 `pptx`。
-
-```console
-$ node client.mjs --mode select "把 PDF 做成 PPT"
-{
-  "status": "selected",
-  "skill": {
-    "name": "pptx",
-    "uri": "skill://demo/pptx/SKILL.md",
-    "description": "Turn source material into PowerPoint slides. 制作 PPT 演示文稿。"
-  },
-  "reason": "document_format"
-}
-```
-
-Skills Hub 只负责查找和读取指南。生成幻灯片的工作由 Agent 完成。
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="docs/select.png">
+  <img src="docs/select.gif" width="100%" alt="同一句状态管理请求，未指定框架时列出两个选项，指定 React 后选中对应指南，指定 Vue 时没有匹配。">
+</picture>
 
 ## 在本机运行
 
@@ -32,16 +22,21 @@ npm ci
 npm start
 ```
 
-另开一个终端，进入仓库目录就能运行上面的例子。加上 `--read 1`，[客户端](client.mjs)会读取选中的文件，对照清单校验后打印正文。
-
-有时只看任务还选不出来。比如，示例目录里有两份全局状态管理指南，一份给 Angular，一份给 React。
+另开一个终端，进入仓库目录。动图里的三条命令只改了框架参数。
 
 ```sh
 node client.mjs --mode select "Set up global state management"
 node client.mjs --mode select "Set up global state management" --context React
+node client.mjs --mode select "Set up global state management" --context Vue
 ```
 
-第一条返回 `ambiguous`，列出两份指南，Agent 可以先问用户项目用的是什么框架。第二条会选中 React 指南。把 React 换成 Vue，示例库里没有对应的指南，结果就是 `no_match`。
+[示例库](examples/skills)里有 Angular 和 React 两份状态管理指南。第一条返回 `ambiguous`，列出两个选项。指定 React 后会选中 `react-state-management`。库里没有 Vue 指南，所以第三条返回 `no_match`。
+
+也可以直接用中文。下面的请求按输出格式选中 `pptx`。加上 `--read 1`，[客户端](client.mjs)会读取并校验指南正文，实际制作幻灯片的工作由 Agent 完成。
+
+```sh
+node client.mjs --mode select "把 PDF 做成 PPT" --read 1
+```
 
 ## 换成自己的技能库
 
@@ -87,7 +82,9 @@ SKILLS_HUB_ROOT=./my-skills SKILLS_HUB_PREFIX=team npm start
 
 我们用同一个包含 3,089 份指南的目录，比较了两种利用技术栈信息的办法。[测试集](workflow/benchmark/search-arena/context-confirm.json)里有 14 个任务，每个任务用中英文各写一遍，再分别指定两种技术栈，共 56 条查询。
 
-直接把技术栈拼到查询末尾，有 34 次把目标指南排在了第一位。启用 Edge 模型、翻译和语义重排后，首位命中 44 次。差别出在中文查询上，28 条里从 13 条提高到 23 条。英文查询两种方法都命中了 21 条。
+![中文首位命中从 13/28 提升到 23/28，英文两种方法均为 21/28。](docs/hit1-zh.svg)
+
+直接把技术栈拼到查询末尾，56 次查询里有 34 次把目标指南排在第一位。启用 Edge 模型、翻译和语义重排后，首位命中 44 次，多出的 10 次都来自中文查询。
 
 语义重排仍有 7 次没能把目标排进前五。这组实验测的是候选排序，不能用来判断 `select_skill` 的选择准确率。详见[实验记录](workflow/benchmark/search-arena/RERANK-20261212.md)和[逐条结果](results/context-20261212/v2/confirm.json)。
 
