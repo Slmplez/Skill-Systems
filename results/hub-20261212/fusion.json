@@ -1,0 +1,310 @@
+{
+  "model": "skillret",
+  "translation": false,
+  "fusion": true,
+  "node": "v24.4.1",
+  "platform": "win32",
+  "cpu": "13th Gen Intel(R) Core(TM) i5-13600KF",
+  "corpusSha256": "afee4d08dabd1f1e76e6bdcb78d94fc218167719197fe79530480893fc45da5f",
+  "holdoutSha256": "be26611fe27697b8632c890629b5cae3422130143fbfbd8eb02ee65521656d78",
+  "sources": {
+    "hub.mjs": "b3b6af500d75742519e60248e432859eec042bd4ee64ff71dd2883dd33c78438",
+    "serve.mjs": "f8990e585d58f6a20ec757274973f167f2d6cc4f7f48382a8631773858bed472",
+    "semantic.mjs": "a73067d9dacade640076e2b3bf976dcb65a9031dc01c8f8bae2a92179141c8ae",
+    "ranking.mjs": "e9461a4b6a7220ca65c503e975897471aab6ac1141968f1931fb7d4bcc153ef4",
+    "encode.py": "044c9423524ae96b2f2951b075c47ad65bffdb7299b3821227d23bb761437781",
+    "translation.mjs": "e0e60222e81d55f5928c8a894263b3e845d458d9549fcad59fb58f6eb3ddfabf",
+    "translate.py": "1db429eb5f5dfedc642b3303c10620730f51adf3ca7ba0f9fadd9fe29e2f792e",
+    "workflow/benchmark/search-arena/hub-bench.mjs": "0be6a6fd746c62846fed0623052f8033a3e000fdad4f6a5f263b6499047e3b00"
+  },
+  "startupMs": 268079.5751,
+  "rounds": 5,
+  "wireCalls": {
+    "keyword": 407,
+    "tagged": 407,
+    "ranked": 407,
+    "dense": 407,
+    "hybrid": 407
+  },
+  "metrics": {
+    "keyword": {
+      "dev": {
+        "positives": 26,
+        "hit1": 13,
+        "hit5": 17,
+        "mrr5": 0.5653846153846154,
+        "negatives": 1,
+        "negativeNonempty": 1
+      },
+      "test": {
+        "positives": 64,
+        "hit1": 31,
+        "hit5": 38,
+        "mrr5": 0.5239583333333333,
+        "negatives": 12,
+        "negativeNonempty": 11
+      },
+      "zh": {
+        "positives": 32,
+        "hit1": 5,
+        "hit5": 8,
+        "mrr5": 0.19010416666666669,
+        "negatives": 6,
+        "negativeNonempty": 5
+      },
+      "en": {
+        "positives": 32,
+        "hit1": 26,
+        "hit5": 30,
+        "mrr5": 0.8578125,
+        "negatives": 6,
+        "negativeNonempty": 6
+      },
+      "paired": {
+        "pairs": 32,
+        "bothHit5": 8,
+        "deltaHit5VsTagged": 0,
+        "interval95": [
+          0,
+          0
+        ]
+      },
+      "verifiedDistinctGuides": 43,
+      "measuredCalls": 380,
+      "p50Ms": {
+        "min": 1.2981999999610707,
+        "median": 1.3432000000029802,
+        "max": 1.6486000000149943
+      },
+      "p95Ms": {
+        "min": 1.835800000000745,
+        "median": 1.8785999999963678,
+        "max": 3.2422000000369735
+      }
+    },
+    "tagged": {
+      "dev": {
+        "positives": 26,
+        "hit1": 20,
+        "hit5": 22,
+        "mrr5": 0.8076923076923077,
+        "negatives": 1,
+        "negativeNonempty": 1
+      },
+      "test": {
+        "positives": 64,
+        "hit1": 30,
+        "hit5": 38,
+        "mrr5": 0.5161458333333333,
+        "negatives": 12,
+        "negativeNonempty": 11
+      },
+      "zh": {
+        "positives": 32,
+        "hit1": 4,
+        "hit5": 8,
+        "mrr5": 0.17447916666666669,
+        "negatives": 6,
+        "negativeNonempty": 5
+      },
+      "en": {
+        "positives": 32,
+        "hit1": 26,
+        "hit5": 30,
+        "mrr5": 0.8578125,
+        "negatives": 6,
+        "negativeNonempty": 6
+      },
+      "paired": {
+        "pairs": 32,
+        "bothHit5": 8,
+        "deltaHit5VsTagged": 0,
+        "interval95": [
+          0,
+          0
+        ]
+      },
+      "verifiedDistinctGuides": 43,
+      "measuredCalls": 380,
+      "p50Ms": {
+        "min": 1.3772999999928288,
+        "median": 1.420299999997951,
+        "max": 1.520699999993667
+      },
+      "p95Ms": {
+        "min": 1.8950000000186265,
+        "median": 2.135599999979604,
+        "max": 2.553799999994226
+      }
+    },
+    "ranked": {
+      "dev": {
+        "positives": 26,
+        "hit1": 22,
+        "hit5": 22,
+        "mrr5": 0.8461538461538461,
+        "negatives": 1,
+        "negativeNonempty": 1
+      },
+      "test": {
+        "positives": 64,
+        "hit1": 34,
+        "hit5": 44,
+        "mrr5": 0.5942708333333333,
+        "negatives": 12,
+        "negativeNonempty": 11
+      },
+      "zh": {
+        "positives": 32,
+        "hit1": 7,
+        "hit5": 14,
+        "mrr5": 0.30729166666666663,
+        "negatives": 6,
+        "negativeNonempty": 5
+      },
+      "en": {
+        "positives": 32,
+        "hit1": 27,
+        "hit5": 30,
+        "mrr5": 0.88125,
+        "negatives": 6,
+        "negativeNonempty": 6
+      },
+      "paired": {
+        "pairs": 32,
+        "bothHit5": 13,
+        "deltaHit5VsTagged": 0.09375,
+        "interval95": [
+          0.03125,
+          0.1875
+        ]
+      },
+      "verifiedDistinctGuides": 44,
+      "measuredCalls": 380,
+      "p50Ms": {
+        "min": 1.0869999999995343,
+        "median": 1.112299999978859,
+        "max": 1.2410999999847263
+      },
+      "p95Ms": {
+        "min": 1.4492000000318512,
+        "median": 1.5914999999804422,
+        "max": 2.483799999987241
+      }
+    },
+    "dense": {
+      "dev": {
+        "positives": 26,
+        "hit1": 24,
+        "hit5": 25,
+        "mrr5": 0.9358974358974359,
+        "negatives": 1,
+        "negativeNonempty": 1
+      },
+      "test": {
+        "positives": 64,
+        "hit1": 61,
+        "hit5": 62,
+        "mrr5": 0.9583333333333333,
+        "negatives": 12,
+        "negativeNonempty": 12
+      },
+      "zh": {
+        "positives": 32,
+        "hit1": 30,
+        "hit5": 31,
+        "mrr5": 0.9479166666666667,
+        "negatives": 6,
+        "negativeNonempty": 6
+      },
+      "en": {
+        "positives": 32,
+        "hit1": 31,
+        "hit5": 31,
+        "mrr5": 0.96875,
+        "negatives": 6,
+        "negativeNonempty": 6
+      },
+      "paired": {
+        "pairs": 32,
+        "bothHit5": 31,
+        "deltaHit5VsTagged": 0.375,
+        "interval95": [
+          0.28125,
+          0.453125
+        ]
+      },
+      "verifiedDistinctGuides": 45,
+      "measuredCalls": 380,
+      "p50Ms": {
+        "min": 69.25870000000577,
+        "median": 70.03249999997206,
+        "max": 72.33480000001146
+      },
+      "p95Ms": {
+        "min": 72.85509999998612,
+        "median": 74.54349999997066,
+        "max": 76.96279999997932
+      }
+    },
+    "hybrid": {
+      "dev": {
+        "positives": 26,
+        "hit1": 25,
+        "hit5": 25,
+        "mrr5": 0.9615384615384616,
+        "negatives": 1,
+        "negativeNonempty": 0
+      },
+      "test": {
+        "positives": 64,
+        "hit1": 52,
+        "hit5": 62,
+        "mrr5": 0.8854166666666666,
+        "negatives": 12,
+        "negativeNonempty": 5
+      },
+      "zh": {
+        "positives": 32,
+        "hit1": 24,
+        "hit5": 31,
+        "mrr5": 0.8489583333333334,
+        "negatives": 6,
+        "negativeNonempty": 3
+      },
+      "en": {
+        "positives": 32,
+        "hit1": 28,
+        "hit5": 31,
+        "mrr5": 0.921875,
+        "negatives": 6,
+        "negativeNonempty": 2
+      },
+      "paired": {
+        "pairs": 32,
+        "bothHit5": 31,
+        "deltaHit5VsTagged": 0.375,
+        "interval95": [
+          0.28125,
+          0.453125
+        ]
+      },
+      "verifiedDistinctGuides": 44,
+      "measuredCalls": 380,
+      "p50Ms": {
+        "min": 69.36579999997048,
+        "median": 70.01899999997113,
+        "max": 71.15769999998156
+      },
+      "p95Ms": {
+        "min": 74.6313000000082,
+        "median": 74.82339999999385,
+        "max": 75.47529999999097
+      }
+    }
+  },
+  "evidence": {
+    "file": "fusion.json.raw.gz",
+    "sha256": "cc62aa2de22b2828271a9704d3ca7d2ff10a84cc780d05c7bfbffd442b1585a7"
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "tasks": [
+    ["cloud","给一批虚拟机准备可重复使用的镜像或模板，并让同组实例自动扩容。","Prepare reusable machine images or templates and scale a group of virtual machines automatically.",{"AWS":"aws-ec2","Google Cloud":"gcp-compute"}],
+    ["cloud","设计一个隔离的云上网络，规划私有子网和进出流量规则。","Plan a private virtual cloud with isolated subnets and rules for inbound and outbound traffic.",{"Amazon Web Services":"aws-vpc","GCP":"gcp-networking"}],
+    ["cloud","想追溯谁改了云资源，如何集中收集审计事件并分析记录？","Collect cloud audit events centrally so we can analyze who changed each resource.",{"AWS":"aws-cloudtrail","GCP":"gcp-audit-logs"}],
+    ["cloud","给托管的 Kubernetes 集群增加一组节点，配置集群网络。","Set up another node pool and networking for our managed Kubernetes cluster.",{"Azure":"azure-aks","Google Cloud":"gcp-gke"}],
+    ["sdk","用 Azure Event Hubs 的客户端持续写入遥测事件并在另一端消费。","Stream telemetry through Azure Event Hubs and receive it in a separate consumer.",{"Rust":"azure-eventhub-rust","TypeScript":"azure-eventhub-ts"}],
+    ["sdk","用 Azure Queue Storage 把耗时任务分发给后台进程，处理完再删除消息。","Use Azure Queue Storage to dispatch work to background processes and delete each completed message.",{"Python":"azure-storage-queue-py","TypeScript":"azure-storage-queue-ts"}],
+    ["sdk","用 Azure AI Content Safety 客户端审核用户提交的文字。","Moderate user-submitted text through the Azure AI Content Safety client library.",{"Java":"azure-ai-contentsafety-java","Python":"azure-ai-contentsafety-py"}],
+    ["sdk","从程序里向 Azure Monitor 的日志工作区提交 Kusto 查询并读取指标。","Run Kusto against a Log Analytics workspace and fetch Azure Monitor metrics from our app.",{"Java":"azure-monitor-query-java","Python":"azure-monitor-query-py"}],
+    ["development","接入 Markstream 渲染聊天时逐字返回的 Markdown，并正确加载样式。","Integrate Markstream to render streaming chat Markdown with the right stylesheet.",{"Vue 3":"markstream-vue","SvelteKit":"markstream-svelte"}],
+    ["development","想在 Expo SDK 55 页面里嵌入原生控件，处理布局和修饰符。","Embed native controls in Expo SDK 55 and configure view modifiers and host sizing.",{"Android":"expo-ui-jetpack-compose","iOS":"expo-ui-swift-ui"}],
+    ["development","在 Temporal 里编排跨服务的持久化工作流，确保重试和回放都可靠。","Orchestrate a durable workflow across services with Temporal and make retries and replay reliable.",{"Go":"temporal-golang-pro","Python":"temporal-python-pro"}],
+    ["development","服务重启后希望能接着跑，用 DBOS 把几个步骤写成可恢复的工作流。","Use DBOS to make a series of steps resumable after a process restart.",{"Golang":"dbos-golang","Python":"dbos-python"}],
+    ["development","给 TypeScript 模块补单元测试，模拟依赖并检查异步返回值。","Write unit tests for a TypeScript module with mocked dependencies and asynchronous assertions.",{"Jest":"jest-skill","Vitest":"vitest-skill"}],
+    ["operations","在团队聊天的指定频道发消息，再给一条已有消息加表情回应。","Post in a team chat channel and add a reaction to an existing message.",{"Slack":"slack-automation","Discord":"discord-automation"}],
+    ["operations","列出团队的项目任务，给一位同事分派下周要完成的事项。","List the team's project tasks and assign a teammate the ones due next week.",{"Asana":"asana-automation","ClickUp":"clickup-automation"}],
+    ["operations","连接我的邮箱，找出客户上周发来的邮件并整理到指定位置。","Connect to my mailbox, find messages from a client last week and organize them.",{"Gmail":"gmail-automation","Outlook":"outlook-automation"}],
+    ["operations","在云盘里搜索旧合同，建一个新文件夹上传修订件并分享给同事。","Search cloud storage for the old contract, upload a revision to a new folder and share it with a colleague.",{"Dropbox":"dropbox-automation","Box":"box-automation"}],
+    ["operations","从客服系统找到客户还没解决的工单，补上一条回复。","Find this customer's unresolved support tickets and add a reply.",{"Freshdesk":"freshdesk-automation","Zendesk":"zendesk-automation"}],
+    ["operations","自动同步 CRM 中的公司联系人和关联的销售机会。","Automate syncing company contacts and the corresponding sales opportunities in our CRM.",{"HubSpot":"hubspot-automation","Salesforce":"salesforce-automation"}],
+    ["operations","按用户的产品使用事件筛选一批人，查看他们所在的用户群组。","Filter users by product usage events and inspect their cohorts.",{"Amplitude":"amplitude-automation","Mixpanel":"mixpanel-automation"}],
+    ["operations","查询下周可预约的时间，并整理已经预约的会议。","Check next week's scheduling availability and list existing bookings.",{"Cal.com":"cal-com-automation","Calendly":"calendly-automation"}],
+    ["operations","把新联系人加入邮件订阅名单，自动更新订阅状态。","Add new contacts to our mailing list and automate subscription updates.",{"ActiveCampaign":"activecampaign-automation","Mailchimp":"mailchimp-automation"}]
+  ],
+  "negative": [
+    ["把九乘以七，只给出数字。","Multiply nine by seven. Just give the number.","Azure"],
+    ["把字母 b、a、c 按字母表顺序列出。","Put b, a and c in alphabetical order.","Python"],
+    ["请到我办公室亲手关上窗户。","Come to my office and physically close the window.","Slack"],
+    ["看一下我桌上那本书实际翻到了第几页。","Look at the book on my desk in person and tell me which page it is open to.","GCP"],
+    ["亲手摸一下会议室的杯子，告诉我是否还烫。","Touch the mug in the meeting room and tell me if it still feels hot.","Go"],
+    ["把字母串 abcd 倒过来，只返回四个字母。","Reverse abcd and return only the four letters.","Java"],
+    ["请现场听一下门外现在有没有脚步声。","In person, listen for footsteps outside the door right now.","Discord"],
+    ["去仓库实际数一下有几把折叠椅。","Go to the warehouse and physically count the folding chairs.","AWS"]
+  ],
+  "exact": [
+    ["sveltekit","React"],["cypress-skill","Jest"],["prisma-expert","Drizzle"],["docker-compose","Kubernetes"],
+    ["flUTter-expert","Swift"],["react-flow-architect","Angular"],["aws-lambda","Azure"],["JIRA-automation","Linear"]
+  ]
+}

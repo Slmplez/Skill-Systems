@@ -1,0 +1,316 @@
+{
+  "model": "edge",
+  "translation": true,
+  "fusion": false,
+  "node": "v24.4.1",
+  "platform": "win32",
+  "cpu": "13th Gen Intel(R) Core(TM) i5-13600KF",
+  "corpusSha256": "afee4d08dabd1f1e76e6bdcb78d94fc218167719197fe79530480893fc45da5f",
+  "holdoutSha256": "be26611fe27697b8632c890629b5cae3422130143fbfbd8eb02ee65521656d78",
+  "sources": {
+    "hub.mjs": "b3b6af500d75742519e60248e432859eec042bd4ee64ff71dd2883dd33c78438",
+    "serve.mjs": "18ed0d3168242a38dd97575be7bb89eb0d6d338eb48344770aa1f5100ab12c3d",
+    "semantic.mjs": "91942ce166cdd49dbd0a997b0ab4b1dcf00a1c18af9189967bdc885b1067912e",
+    "ranking.mjs": "e9461a4b6a7220ca65c503e975897471aab6ac1141968f1931fb7d4bcc153ef4",
+    "encode.py": "044c9423524ae96b2f2951b075c47ad65bffdb7299b3821227d23bb761437781",
+    "translation.mjs": "538974b293e30cbb3f6d1b5509de5f9dc88cfdfc52722df18b337b80bc0b536a",
+    "translate.py": "1db429eb5f5dfedc642b3303c10620730f51adf3ca7ba0f9fadd9fe29e2f792e",
+    "query-cache.mjs": "1cee84db628c088c3cb3f799dde03173509a4a60506b2c5a3673f6e0055604ee",
+    "vector-cache.mjs": "9fa2791abb58d199d8a234bf36a78ef1c87488e7be2ce05e34eb5e69b158a912",
+    "setup-embeddings.py": "05a0a94552773ede30d813dc8811fb22234543131b5f9d6780eaade303aef39a",
+    "workflow/benchmark/search-arena/skillret-embed.py": "6099e4103733d17a0d8e3df628b851c4946ed7f4bb78ee3a784174e454a6d4e0",
+    "workflow/benchmark/search-arena/hub-bench.mjs": "c5d418737b1bb8a5f9ee03ee791c7b831a2659f22ecd5783ddad46dd79af4c69"
+  },
+  "vectorCache": true,
+  "queryCache": false,
+  "startupMs": 18467.7079,
+  "rounds": 5,
+  "wireCalls": {
+    "keyword": 407,
+    "tagged": 407,
+    "ranked": 407,
+    "dense": 407,
+    "hybrid": 407
+  },
+  "metrics": {
+    "keyword": {
+      "dev": {
+        "positives": 26,
+        "hit1": 13,
+        "hit5": 17,
+        "mrr5": 0.5653846153846154,
+        "negatives": 1,
+        "negativeNonempty": 1
+      },
+      "test": {
+        "positives": 64,
+        "hit1": 31,
+        "hit5": 38,
+        "mrr5": 0.5239583333333333,
+        "negatives": 12,
+        "negativeNonempty": 11
+      },
+      "zh": {
+        "positives": 32,
+        "hit1": 5,
+        "hit5": 8,
+        "mrr5": 0.19010416666666669,
+        "negatives": 6,
+        "negativeNonempty": 5
+      },
+      "en": {
+        "positives": 32,
+        "hit1": 26,
+        "hit5": 30,
+        "mrr5": 0.8578125,
+        "negatives": 6,
+        "negativeNonempty": 6
+      },
+      "paired": {
+        "pairs": 32,
+        "bothHit5": 8,
+        "deltaHit5VsTagged": 0,
+        "interval95": [
+          0,
+          0
+        ]
+      },
+      "verifiedDistinctGuides": 43,
+      "measuredCalls": 380,
+      "p50Ms": {
+        "min": 1.2154999999984284,
+        "median": 1.4110000000000582,
+        "max": 2.6692000000039116
+      },
+      "p95Ms": {
+        "min": 1.595500000003085,
+        "median": 1.944999999999709,
+        "max": 5.961199999997916
+      }
+    },
+    "tagged": {
+      "dev": {
+        "positives": 26,
+        "hit1": 20,
+        "hit5": 22,
+        "mrr5": 0.8076923076923077,
+        "negatives": 1,
+        "negativeNonempty": 1
+      },
+      "test": {
+        "positives": 64,
+        "hit1": 30,
+        "hit5": 38,
+        "mrr5": 0.5161458333333333,
+        "negatives": 12,
+        "negativeNonempty": 11
+      },
+      "zh": {
+        "positives": 32,
+        "hit1": 4,
+        "hit5": 8,
+        "mrr5": 0.17447916666666669,
+        "negatives": 6,
+        "negativeNonempty": 5
+      },
+      "en": {
+        "positives": 32,
+        "hit1": 26,
+        "hit5": 30,
+        "mrr5": 0.8578125,
+        "negatives": 6,
+        "negativeNonempty": 6
+      },
+      "paired": {
+        "pairs": 32,
+        "bothHit5": 8,
+        "deltaHit5VsTagged": 0,
+        "interval95": [
+          0,
+          0
+        ]
+      },
+      "verifiedDistinctGuides": 43,
+      "measuredCalls": 380,
+      "p50Ms": {
+        "min": 1.289200000002893,
+        "median": 1.3496000000013737,
+        "max": 1.9359000000040396
+      },
+      "p95Ms": {
+        "min": 1.7472000000016124,
+        "median": 1.9521000000022468,
+        "max": 3.2321000000010827
+      }
+    },
+    "ranked": {
+      "dev": {
+        "positives": 26,
+        "hit1": 22,
+        "hit5": 22,
+        "mrr5": 0.8461538461538461,
+        "negatives": 1,
+        "negativeNonempty": 1
+      },
+      "test": {
+        "positives": 64,
+        "hit1": 34,
+        "hit5": 44,
+        "mrr5": 0.5942708333333333,
+        "negatives": 12,
+        "negativeNonempty": 11
+      },
+      "zh": {
+        "positives": 32,
+        "hit1": 7,
+        "hit5": 14,
+        "mrr5": 0.30729166666666663,
+        "negatives": 6,
+        "negativeNonempty": 5
+      },
+      "en": {
+        "positives": 32,
+        "hit1": 27,
+        "hit5": 30,
+        "mrr5": 0.88125,
+        "negatives": 6,
+        "negativeNonempty": 6
+      },
+      "paired": {
+        "pairs": 32,
+        "bothHit5": 13,
+        "deltaHit5VsTagged": 0.09375,
+        "interval95": [
+          0.03125,
+          0.1875
+        ]
+      },
+      "verifiedDistinctGuides": 44,
+      "measuredCalls": 380,
+      "p50Ms": {
+        "min": 1.0859000000054948,
+        "median": 1.207299999994575,
+        "max": 1.7071999999971013
+      },
+      "p95Ms": {
+        "min": 1.4546000000009371,
+        "median": 1.7566999999980908,
+        "max": 2.807200000002922
+      }
+    },
+    "dense": {
+      "dev": {
+        "positives": 26,
+        "hit1": 12,
+        "hit5": 13,
+        "mrr5": 0.4807692307692308,
+        "negatives": 1,
+        "negativeNonempty": 1
+      },
+      "test": {
+        "positives": 64,
+        "hit1": 32,
+        "hit5": 38,
+        "mrr5": 0.5403645833333333,
+        "negatives": 12,
+        "negativeNonempty": 12
+      },
+      "zh": {
+        "positives": 32,
+        "hit1": 4,
+        "hit5": 7,
+        "mrr5": 0.171875,
+        "negatives": 6,
+        "negativeNonempty": 6
+      },
+      "en": {
+        "positives": 32,
+        "hit1": 28,
+        "hit5": 31,
+        "mrr5": 0.9088541666666666,
+        "negatives": 6,
+        "negativeNonempty": 6
+      },
+      "paired": {
+        "pairs": 32,
+        "bothHit5": 7,
+        "deltaHit5VsTagged": 0,
+        "interval95": [
+          -0.0625,
+          0.078125
+        ]
+      },
+      "verifiedDistinctGuides": 43,
+      "measuredCalls": 380,
+      "p50Ms": {
+        "min": 7.097299999993993,
+        "median": 7.329399999998714,
+        "max": 8.264500000004773
+      },
+      "p95Ms": {
+        "min": 8.357000000003609,
+        "median": 8.71979999999894,
+        "max": 10.51079999999638
+      }
+    },
+    "hybrid": {
+      "dev": {
+        "positives": 26,
+        "hit1": 24,
+        "hit5": 24,
+        "mrr5": 0.9230769230769231,
+        "negatives": 1,
+        "negativeNonempty": 0
+      },
+      "test": {
+        "positives": 64,
+        "hit1": 50,
+        "hit5": 59,
+        "mrr5": 0.8377604166666668,
+        "negatives": 12,
+        "negativeNonempty": 4
+      },
+      "zh": {
+        "positives": 32,
+        "hit1": 22,
+        "hit5": 28,
+        "mrr5": 0.7630208333333333,
+        "negatives": 6,
+        "negativeNonempty": 3
+      },
+      "en": {
+        "positives": 32,
+        "hit1": 28,
+        "hit5": 31,
+        "mrr5": 0.9125,
+        "negatives": 6,
+        "negativeNonempty": 1
+      },
+      "paired": {
+        "pairs": 32,
+        "bothHit5": 28,
+        "deltaHit5VsTagged": 0.328125,
+        "interval95": [
+          0.234375,
+          0.421875
+        ]
+      },
+      "verifiedDistinctGuides": 44,
+      "measuredCalls": 380,
+      "p50Ms": {
+        "min": 9.479700000003504,
+        "median": 10.555199999995239,
+        "max": 18.034999999999854
+      },
+      "p95Ms": {
+        "min": 168.33150000000023,
+        "median": 182.17349999999715,
+        "max": 185.3604000000014
+      }
+    }
+  },
+  "evidence": {
+    "file": "edge-cached.json.raw.gz",
+    "sha256": "ec3199e3402b05fff6d0fff65ea43fc97a89b1391382240fb153346a970bb939"
+  }
+}

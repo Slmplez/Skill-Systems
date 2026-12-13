@@ -1,0 +1,31 @@
+{
+  "tasks": [
+    ["sdk","在 Azure AI Search 中创建文档索引，并让程序支持向量检索。","Create a document index and query it by vector through the Azure AI Search client.",{"Python":"azure-search-documents-py",".NET":"azure-search-documents-dotnet"}],
+    ["sdk","我们的应用要通过 Azure Service Bus 的主题和订阅接收订单通知。","Consume order notifications using topics and subscriptions with the Azure Service Bus client.",{"Python":"azure-servicebus-py",".NET":"azure-servicebus-dotnet"}],
+    ["sdk","用 Azure Blob Storage 客户端分批上传图片，之后再下载到本地。","Use the Azure Blob Storage client to upload image batches and download them later.",{"Rust":"azure-storage-blob-rust","TypeScript":"azure-storage-blob-ts"}],
+    ["sdk","通过 Azure AI Voice Live 建立双向语音会话，实时传输音频。","Build a bidirectional audio session with the Azure AI Voice Live client for real-time conversations.",{"Java":"azure-ai-voicelive-java",".NET":"azure-ai-voicelive-dotnet"}],
+    ["sdk","集中管理功能开关，应用运行时从 Azure App Configuration 刷新配置。","Refresh feature flags at runtime from Azure App Configuration using its client library.",{"Java":"azure-appconfiguration-java","TypeScript":"azure-appconfiguration-ts"}],
+    ["development","用 Playwright 写一个在浏览器中填写表格并检查提交结果的自动测试。","Write a Playwright browser test to fill a form and check the submission result.",{"Java":"playwright-java","Go":"go-playwright"}],
+    ["cloud","部署一个无服务器函数，收到事件后触发处理。","Deploy a serverless function that runs in response to incoming events.",{"Azure":"azure-functions","Google Cloud":"gcp-cloud-functions"}],
+    ["cloud","通过现有的 MCP 集成列出项目最近的部署，检查各自状态。","Use our existing MCP integration to list recent project deployments and inspect their status.",{"Render":"render-automation","Vercel":"vercel-automation"}],
+    ["operations","在共享日历上新建一次部门会议，邀请三位同事并调整开始时间。","Create a department meeting on the shared calendar, invite three coworkers and move the start time.",{"Google Calendar":"google-calendar-automation","Outlook Calendar":"outlook-calendar-automation"}],
+    ["operations","找出仓库里还开着的合并申请，对照关联的问题和分支列出清单。","List open code change requests in our repository alongside the relevant issues and branches.",{"GitHub":"github-automation","GitLab":"gitlab-automation"}],
+    ["operations","从 CRM 查找潜在客户所属的组织，为跟进销售线索更新客户记录。","Find a prospect's organization in the CRM and update their record for sales follow-up.",{"Pipedrive":"pipedrive-automation","Zoho":"zoho-crm-automation"}],
+    ["operations","在团队知识库找到上季度的说明文档，把末尾的值班安排更新掉。","Find last quarter's instructions in our shared documents and update the duty roster at the end.",{"Google Docs":"google-docs-automation","Confluence":"confluence-automation"}],
+    ["operations","通过已连接的聊天工具，向指定群组推送本周例会通知。","Use our connected messenger to send the weekly meeting notice to a group.",{"Telegram":"telegram-automation","Microsoft Teams":"microsoft-teams-automation"}],
+    ["operations","将本周要办的事项分组整理，新增三项待办并更新完成状态。","Organize this week's to-dos into groups, add three items and mark completed work.",{"Todoist":"todoist-automation","Basecamp":"basecamp-automation"}]
+  ],
+  "negative": [
+    ["请把 18 和 9 相加，只输出答案。","Add 18 and 9 and output only the answer.","Google Calendar"],
+    ["告诉我字符串 banana 中有几个小写的 a。","Count lowercase a characters in banana.","GitHub"],
+    ["请亲自到会场举手示意。","Go to the venue and raise your hand in person.","Microsoft Teams"],
+    ["用手量一下我身旁这张桌子的宽度。","Measure the desk beside me with your own hands.","Azure"],
+    ["替我到楼下当面签收今天的快递。","Go downstairs and physically sign for today's package.","Vercel"],
+    ["用肉眼确认办公室灯现在是否亮着。","Look at the office lights in person and see whether they are on.","Telegram"],
+    ["把星期一到星期三按顺序列出来。","Name the days from Monday through Wednesday in order.","Todoist"],
+    ["把 HELLO 改写为小写并直接输出。","Return HELLO in lowercase with no explanation.","Python"]
+  ],
+  "exact": [
+    ["redis-cli","MySQL"],["kotlin-coroutines-expert","Swift"],["astro","Vue"],["postgresql-cli","Redis"]
+  ]
+}

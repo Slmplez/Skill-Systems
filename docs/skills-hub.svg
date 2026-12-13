@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 340" width="1040" height="340" role="img" aria-labelledby="title desc">
+  <title id="title">Skills Hub · one task, three decisions</title>
+  <desc id="desc">Set up global state management. Without context, ask for the framework. React selects react-state-management. Vue has no match in the demo.</desc>
+  <defs>
+    <linearGradient id="bg" x2="1" y2=".5">
+      <stop stop-color="#081824"/><stop offset="1" stop-color="#142639"/>
+    </linearGradient>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+      <circle cx="10" cy="10" r="1" fill="#91c5d2" opacity=".13"/>
+    </pattern>
+  </defs>
+  <rect width="1040" height="340" rx="18" fill="url(#bg)"/>
+  <rect width="1040" height="340" rx="18" fill="url(#dots)"/>
+  <g font-family="Segoe UI,Helvetica,Arial,sans-serif">
+    <g transform="translate(43 35)" fill="none" stroke="#56e2c3" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M0 12 22 1 44 12 22 23Z" fill="#194c50"/><path d="m0 22 22 11 22-11m-44 10 22 11 22-11"/>
+    </g>
+    <text x="104" y="70" font-weight="700" font-size="40" fill="#f5faff" letter-spacing="-1.3">Skills Hub</text>
+    <text x="990" y="61" fill="#83dece" font-size="16" text-anchor="end" letter-spacing="3" font-weight="600">LOCAL MCP SERVER</text>
+    <path d="M44 100H996" stroke="#345065"/>
+    <text x="46" y="155" font-size="15" letter-spacing="2.6" font-weight="600" fill="#91afc2">TASK</text>
+    <g fill="#f5faff" font-size="30" font-weight="600">
+      <text x="44" y="202">Set up global</text><text x="44" y="240">state management</text>
+    </g>
+    <path d="M330 219H392M421 145H407Q392 145 392 160V278Q392 293 407 293H421M392 219H421" stroke="#648498" stroke-width="2" fill="none"/>
+    <circle cx="392" cy="219" r="5" fill="#66e4c6"/>
+    <g font-size="19" font-weight="600">
+      <rect x="421" y="117" width="575" height="56" rx="10" fill="#1c3447"/>
+      <rect x="421" y="191" width="575" height="56" rx="10" fill="#133b3f" stroke="#39a999"/>
+      <rect x="421" y="265" width="575" height="56" rx="10" fill="#1c3447"/>
+      <g fill="#f1f7ff"><text x="440" y="152">Unspecified</text><text x="440" y="226">React</text><text x="440" y="300">Vue</text></g>
+      <g font-family="Consolas,Menlo,monospace" font-size="18"><text x="574" y="152" fill="#ffd187">ambiguous</text><text x="574" y="226" fill="#69ebc9">selected</text><text x="574" y="300" fill="#c3cce0">no_match</text></g>
+      <g font-weight="400" fill="#d3e2ec"><text x="710" y="152">Which framework?</text><text x="710" y="226" fill="#a0f9e2">react-state-management</text><text x="710" y="300">No Vue guide in this catalog</text></g>
+    </g>
+  </g>
+</svg>

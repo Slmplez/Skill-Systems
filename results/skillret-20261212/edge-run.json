@@ -1,0 +1,36 @@
+{
+  "model": "ThakiCloud/SKILLRET-Edge-22M",
+  "revision": "f9199106e614b5a86b99be37dbaa36e1f62ae43a",
+  "modelSha256": "54f1e4ccfc4c19ba548d6cc813f4797d6da3d0f127b56d5652219009b124cb61",
+  "tokenizerSha256": "851ca67100d372ca3ae031a6abd168f53489eebfd7d89523f35c5c9b4d372c3c",
+  "workerSha256": "044c9423524ae96b2f2951b075c47ad65bffdb7299b3821227d23bb761437781",
+  "device": "CPUExecutionProvider",
+  "pooling": "CLS",
+  "dimensions": 384,
+  "maxTokens": 256,
+  "batchSize": 512,
+  "queries": "Unprefixed query text",
+  "scoring": "Exhaustive dot product of unit vectors, ties in input order",
+  "documents": {
+    "metadata": "trim(name) | trim(description)",
+    "full": "name | description | skill_md"
+  },
+  "timingsSeconds": {
+    "metadata": 23.286,
+    "queries": 106.54,
+    "metadataSearch": 8.463,
+    "full": 195.859,
+    "fullSearch": 8.448,
+    "total": 343.7
+  },
+  "reports": {
+    "metadata": {
+      "file": "edge-metadata.json",
+      "sha256": "592b0dc4f1dfe3b772386b03be0a0bdfda8ede3862b5b8b3b1d6180ec596787c"
+    },
+    "full": {
+      "file": "edge-full.json",
+      "sha256": "1cb2a79ddf73dda5d2c797bf745c3c666267cea6cff2e719f16e8903239cbe3e"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "repo": "https://github.com/sickn33/agentic-awesome-skills.git",
+  "commit": "65fcb128b1539cd95349a0bd31c1fb348f69f782",
+  "checkout": ".corpus/benchmark-aas",
+  "prefix": "bench",
+  "host": "codex-cli 0.166.0",
+  "model": "gpt-6.2-sol",
+  "mcp": "2026-07-28",
+  "sdk": {
+    "server": "2.4.0",
+    "client": "2.4.0"
+  }
+}

@@ -1,0 +1,1656 @@
+{
+  "base": "hybrid",
+  "corpusSha256": "afee4d08dabd1f1e76e6bdcb78d94fc218167719197fe79530480893fc45da5f",
+  "casesSha256": "e85f98c1e4c4fd740c215de30701c429b90120d54a8aa74af7ed411c8c9c3ddb",
+  "catalog": 3089,
+  "queries": 17,
+  "templates": 8,
+  "neutral": 76,
+  "metrics": {
+    "plain": {
+      "hit1": 8,
+      "hit5": 15,
+      "mrr5": 0.6392156862745099
+    },
+    "appended": {
+      "hit1": 13,
+      "hit5": 17,
+      "mrr5": 0.872549019607843
+    },
+    "adaptive": {
+      "hit1": 13,
+      "hit5": 17,
+      "mrr5": 0.857843137254902
+    }
+  },
+  "results": [
+    {
+      "query": "Set up global state management for component stores",
+      "context": "React",
+      "gold": "skill://bench/react-state-management/SKILL.md",
+      "plain": [
+        "skill://bench/angular-state-management/SKILL.md",
+        "skill://bench/react-state-management/SKILL.md",
+        "skill://bench/cdn-setup/SKILL.md",
+        "skill://bench/gpu-server-management/SKILL.md",
+        "skill://bench/ask-sonner/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/angular-state-management/SKILL.md",
+        "skill://bench/react-state-management/SKILL.md",
+        "skill://bench/ask-sonner/SKILL.md",
+        "skill://bench/frontend-developer/SKILL.md",
+        "skill://bench/react-flow-node-ts/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/react-state-management/SKILL.md",
+        "skill://bench/angular-state-management/SKILL.md",
+        "skill://bench/ask-sonner/SKILL.md",
+        "skill://bench/cdn-setup/SKILL.md",
+        "skill://bench/gpu-server-management/SKILL.md"
+      ]
+    },
+    {
+      "query": "Set up global state management for component stores",
+      "context": "Angular",
+      "gold": "skill://bench/angular-state-management/SKILL.md",
+      "plain": [
+        "skill://bench/angular-state-management/SKILL.md",
+        "skill://bench/react-state-management/SKILL.md",
+        "skill://bench/cdn-setup/SKILL.md",
+        "skill://bench/gpu-server-management/SKILL.md",
+        "skill://bench/ask-sonner/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/angular-state-management/SKILL.md",
+        "skill://bench/react-state-management/SKILL.md",
+        "skill://bench/angular-ui-patterns/SKILL.md",
+        "skill://bench/angular-migration/SKILL.md",
+        "skill://bench/cdn-setup/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/angular-state-management/SKILL.md",
+        "skill://bench/react-state-management/SKILL.md",
+        "skill://bench/cdn-setup/SKILL.md",
+        "skill://bench/gpu-server-management/SKILL.md",
+        "skill://bench/ask-sonner/SKILL.md"
+      ]
+    },
+    {
+      "query": "UI patterns for loading states and error handling",
+      "context": "Angular",
+      "gold": "skill://bench/angular-ui-patterns/SKILL.md",
+      "plain": [
+        "skill://bench/react-ui-patterns/SKILL.md",
+        "skill://bench/code-showcase-react-ui-patterns/SKILL.md",
+        "skill://bench/angular-ui-patterns/SKILL.md",
+        "skill://bench/ui-states/SKILL.md",
+        "skill://bench/powershell-windows/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/angular-ui-patterns/SKILL.md",
+        "skill://bench/react-ui-patterns/SKILL.md",
+        "skill://bench/code-showcase-react-ui-patterns/SKILL.md",
+        "skill://bench/ui-states/SKILL.md",
+        "skill://bench/error-handling-patterns/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/react-ui-patterns/SKILL.md",
+        "skill://bench/angular-ui-patterns/SKILL.md",
+        "skill://bench/code-showcase-react-ui-patterns/SKILL.md",
+        "skill://bench/ui-states/SKILL.md",
+        "skill://bench/powershell-windows/SKILL.md"
+      ]
+    },
+    {
+      "query": "UI patterns for loading states and error handling",
+      "context": "React",
+      "gold": "skill://bench/react-ui-patterns/SKILL.md",
+      "plain": [
+        "skill://bench/react-ui-patterns/SKILL.md",
+        "skill://bench/code-showcase-react-ui-patterns/SKILL.md",
+        "skill://bench/angular-ui-patterns/SKILL.md",
+        "skill://bench/ui-states/SKILL.md",
+        "skill://bench/powershell-windows/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/react-ui-patterns/SKILL.md",
+        "skill://bench/code-showcase-react-ui-patterns/SKILL.md",
+        "skill://bench/angular-ui-patterns/SKILL.md",
+        "skill://bench/ui-states/SKILL.md",
+        "skill://bench/cc-skill-frontend-patterns/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/react-ui-patterns/SKILL.md",
+        "skill://bench/code-showcase-react-ui-patterns/SKILL.md",
+        "skill://bench/angular-ui-patterns/SKILL.md",
+        "skill://bench/ui-states/SKILL.md",
+        "skill://bench/powershell-windows/SKILL.md"
+      ]
+    },
+    {
+      "query": "Provision infrastructure with Terraform and manage state",
+      "context": "AWS",
+      "gold": "skill://bench/terraform-aws/SKILL.md",
+      "plain": [
+        "skill://bench/terraform-azure/SKILL.md",
+        "skill://bench/terraform-aws/SKILL.md",
+        "skill://bench/terraform-specialist/SKILL.md",
+        "skill://bench/terraform-skill/SKILL.md",
+        "skill://bench/terraform-gcp/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/terraform-aws/SKILL.md",
+        "skill://bench/terraform-azure/SKILL.md",
+        "skill://bench/terraform-aws-modules/SKILL.md",
+        "skill://bench/terraform-skill/SKILL.md",
+        "skill://bench/terraform-specialist/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/terraform-aws/SKILL.md",
+        "skill://bench/terraform-azure/SKILL.md",
+        "skill://bench/terraform-aws-modules/SKILL.md",
+        "skill://bench/terraform-specialist/SKILL.md",
+        "skill://bench/terraform-skill/SKILL.md"
+      ]
+    },
+    {
+      "query": "Provision infrastructure with Terraform and manage state",
+      "context": "Azure",
+      "gold": "skill://bench/terraform-azure/SKILL.md",
+      "plain": [
+        "skill://bench/terraform-azure/SKILL.md",
+        "skill://bench/terraform-aws/SKILL.md",
+        "skill://bench/terraform-specialist/SKILL.md",
+        "skill://bench/terraform-skill/SKILL.md",
+        "skill://bench/terraform-gcp/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/terraform-azure/SKILL.md",
+        "skill://bench/terraform-aws/SKILL.md",
+        "skill://bench/terraform-specialist/SKILL.md",
+        "skill://bench/terraform-gcp/SKILL.md",
+        "skill://bench/terraform-skill/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/terraform-azure/SKILL.md",
+        "skill://bench/terraform-aws/SKILL.md",
+        "skill://bench/terraform-specialist/SKILL.md",
+        "skill://bench/terraform-skill/SKILL.md",
+        "skill://bench/terraform-gcp/SKILL.md"
+      ]
+    },
+    {
+      "query": "Provision infrastructure with Terraform and manage state",
+      "context": "GCP",
+      "gold": "skill://bench/terraform-gcp/SKILL.md",
+      "plain": [
+        "skill://bench/terraform-azure/SKILL.md",
+        "skill://bench/terraform-aws/SKILL.md",
+        "skill://bench/terraform-specialist/SKILL.md",
+        "skill://bench/terraform-skill/SKILL.md",
+        "skill://bench/terraform-gcp/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/terraform-azure/SKILL.md",
+        "skill://bench/terraform-gcp/SKILL.md",
+        "skill://bench/terraform-aws/SKILL.md",
+        "skill://bench/terraform-specialist/SKILL.md",
+        "skill://bench/terraform-skill/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/terraform-gcp/SKILL.md",
+        "skill://bench/terraform-azure/SKILL.md",
+        "skill://bench/terraform-aws/SKILL.md",
+        "skill://bench/terraform-specialist/SKILL.md",
+        "skill://bench/terraform-skill/SKILL.md"
+      ]
+    },
+    {
+      "query": "Handle recurring billing and refunds in our payment integration",
+      "context": "Stripe",
+      "gold": "skill://bench/stripe-integration/SKILL.md",
+      "plain": [
+        "skill://bench/paypal-integration/SKILL.md",
+        "skill://bench/payment-integration/SKILL.md",
+        "skill://bench/billing-automation/SKILL.md",
+        "skill://bench/pakistan-payments-stack/SKILL.md",
+        "skill://bench/bug-bounty/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/paypal-integration/SKILL.md",
+        "skill://bench/payment-integration/SKILL.md",
+        "skill://bench/stripe-integration/SKILL.md",
+        "skill://bench/billing-automation/SKILL.md",
+        "skill://bench/stripe-automation/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/payment-integration/SKILL.md",
+        "skill://bench/paypal-integration/SKILL.md",
+        "skill://bench/billing-automation/SKILL.md",
+        "skill://bench/stripe-integration/SKILL.md",
+        "skill://bench/pakistan-payments-stack/SKILL.md"
+      ]
+    },
+    {
+      "query": "Handle recurring billing and refunds in our payment integration",
+      "context": "PayPal",
+      "gold": "skill://bench/paypal-integration/SKILL.md",
+      "plain": [
+        "skill://bench/paypal-integration/SKILL.md",
+        "skill://bench/payment-integration/SKILL.md",
+        "skill://bench/billing-automation/SKILL.md",
+        "skill://bench/pakistan-payments-stack/SKILL.md",
+        "skill://bench/bug-bounty/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/paypal-integration/SKILL.md",
+        "skill://bench/payment-integration/SKILL.md",
+        "skill://bench/billing-automation/SKILL.md",
+        "skill://bench/invoices-billing/SKILL.md",
+        "skill://bench/stripe-integration/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/paypal-integration/SKILL.md",
+        "skill://bench/payment-integration/SKILL.md",
+        "skill://bench/billing-automation/SKILL.md",
+        "skill://bench/pakistan-payments-stack/SKILL.md",
+        "skill://bench/bug-bounty/SKILL.md"
+      ]
+    },
+    {
+      "query": "Provision managed databases with backups and replication",
+      "context": "AWS",
+      "gold": "skill://bench/aws-rds/SKILL.md",
+      "plain": [
+        "skill://bench/aws-rds/SKILL.md",
+        "skill://bench/azure-sql/SKILL.md",
+        "skill://bench/gcp-cloud-sql/SKILL.md",
+        "skill://bench/postgresql-devsec/SKILL.md",
+        "skill://bench/mysql/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/aws-rds/SKILL.md",
+        "skill://bench/azure-sql/SKILL.md",
+        "skill://bench/gcp-cloud-sql/SKILL.md",
+        "skill://bench/postgresql-devsec/SKILL.md",
+        "skill://bench/database-backups/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/aws-rds/SKILL.md",
+        "skill://bench/azure-sql/SKILL.md",
+        "skill://bench/gcp-cloud-sql/SKILL.md",
+        "skill://bench/postgresql-devsec/SKILL.md",
+        "skill://bench/mysql/SKILL.md"
+      ]
+    },
+    {
+      "query": "Provision managed databases with backups and replication",
+      "context": "GCP",
+      "gold": "skill://bench/gcp-cloud-sql/SKILL.md",
+      "plain": [
+        "skill://bench/aws-rds/SKILL.md",
+        "skill://bench/azure-sql/SKILL.md",
+        "skill://bench/gcp-cloud-sql/SKILL.md",
+        "skill://bench/postgresql-devsec/SKILL.md",
+        "skill://bench/mysql/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/gcp-cloud-sql/SKILL.md",
+        "skill://bench/aws-rds/SKILL.md",
+        "skill://bench/azure-sql/SKILL.md",
+        "skill://bench/postgresql-devsec/SKILL.md",
+        "skill://bench/mysql/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/aws-rds/SKILL.md",
+        "skill://bench/gcp-cloud-sql/SKILL.md",
+        "skill://bench/azure-sql/SKILL.md",
+        "skill://bench/postgresql-devsec/SKILL.md",
+        "skill://bench/mysql/SKILL.md"
+      ]
+    },
+    {
+      "query": "Implement automated testing strategies and mocking in our application",
+      "context": "Python",
+      "gold": "skill://bench/python-testing-patterns/SKILL.md",
+      "plain": [
+        "skill://bench/python-testing-patterns/SKILL.md",
+        "skill://bench/javascript-testing-patterns/SKILL.md",
+        "skill://bench/llm-evaluation/SKILL.md",
+        "skill://bench/database-backups/SKILL.md",
+        "skill://bench/testing-patterns/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/python-testing-patterns/SKILL.md",
+        "skill://bench/llm-evaluation/SKILL.md",
+        "skill://bench/webapp-testing/SKILL.md",
+        "skill://bench/database-backups/SKILL.md",
+        "skill://bench/javascript-testing-patterns/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/python-testing-patterns/SKILL.md",
+        "skill://bench/javascript-testing-patterns/SKILL.md",
+        "skill://bench/llm-evaluation/SKILL.md",
+        "skill://bench/database-backups/SKILL.md",
+        "skill://bench/testing-patterns/SKILL.md"
+      ]
+    },
+    {
+      "query": "Implement automated testing strategies and mocking in our application",
+      "context": "JavaScript",
+      "gold": "skill://bench/javascript-testing-patterns/SKILL.md",
+      "plain": [
+        "skill://bench/python-testing-patterns/SKILL.md",
+        "skill://bench/javascript-testing-patterns/SKILL.md",
+        "skill://bench/llm-evaluation/SKILL.md",
+        "skill://bench/database-backups/SKILL.md",
+        "skill://bench/testing-patterns/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/javascript-testing-patterns/SKILL.md",
+        "skill://bench/python-testing-patterns/SKILL.md",
+        "skill://bench/llm-evaluation/SKILL.md",
+        "skill://bench/database-backups/SKILL.md",
+        "skill://bench/jest-skill/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/javascript-testing-patterns/SKILL.md",
+        "skill://bench/python-testing-patterns/SKILL.md",
+        "skill://bench/llm-evaluation/SKILL.md",
+        "skill://bench/database-backups/SKILL.md",
+        "skill://bench/testing-patterns/SKILL.md"
+      ]
+    },
+    {
+      "query": "Manage secrets for a cloud service in a secret manager",
+      "context": "AWS",
+      "gold": "skill://bench/aws-secrets-manager/SKILL.md",
+      "plain": [
+        "skill://bench/aws-secrets-manager/SKILL.md",
+        "skill://bench/gcp-secret-manager/SKILL.md",
+        "skill://bench/secrets-management/SKILL.md",
+        "skill://bench/hashicorp-vault/SKILL.md",
+        "skill://bench/azure-keyvault/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/aws-secrets-manager/SKILL.md",
+        "skill://bench/gcp-secret-manager/SKILL.md",
+        "skill://bench/secrets-management/SKILL.md",
+        "skill://bench/security/aws-secrets-rotation/SKILL.md",
+        "skill://bench/azure-keyvault/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/aws-secrets-manager/SKILL.md",
+        "skill://bench/secrets-management/SKILL.md",
+        "skill://bench/gcp-secret-manager/SKILL.md",
+        "skill://bench/hashicorp-vault/SKILL.md",
+        "skill://bench/azure-keyvault/SKILL.md"
+      ]
+    },
+    {
+      "query": "Manage secrets for a cloud service in a secret manager",
+      "context": "GCP",
+      "gold": "skill://bench/gcp-secret-manager/SKILL.md",
+      "plain": [
+        "skill://bench/aws-secrets-manager/SKILL.md",
+        "skill://bench/gcp-secret-manager/SKILL.md",
+        "skill://bench/secrets-management/SKILL.md",
+        "skill://bench/hashicorp-vault/SKILL.md",
+        "skill://bench/azure-keyvault/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/gcp-secret-manager/SKILL.md",
+        "skill://bench/aws-secrets-manager/SKILL.md",
+        "skill://bench/gcp-cloud-functions/SKILL.md",
+        "skill://bench/secrets-management/SKILL.md",
+        "skill://bench/azure-keyvault/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/gcp-secret-manager/SKILL.md",
+        "skill://bench/aws-secrets-manager/SKILL.md",
+        "skill://bench/secrets-management/SKILL.md",
+        "skill://bench/hashicorp-vault/SKILL.md",
+        "skill://bench/azure-keyvault/SKILL.md"
+      ]
+    },
+    {
+      "query": "Review and fix concurrency issues in the application",
+      "context": "Go",
+      "gold": "skill://bench/go-concurrency-patterns/SKILL.md",
+      "plain": [
+        "skill://bench/swift-concurrency-expert/SKILL.md",
+        "skill://bench/code-review-sensei/SKILL.md",
+        "skill://bench/fix-review/SKILL.md",
+        "skill://bench/ios-review/SKILL.md",
+        "skill://bench/code-reviewer/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/swift-concurrency-expert/SKILL.md",
+        "skill://bench/go-concurrency-patterns/SKILL.md",
+        "skill://bench/dbos-golang/SKILL.md",
+        "skill://bench/code-review-sensei/SKILL.md",
+        "skill://bench/code-reviewer/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/swift-concurrency-expert/SKILL.md",
+        "skill://bench/code-review-sensei/SKILL.md",
+        "skill://bench/go-concurrency-patterns/SKILL.md",
+        "skill://bench/fix-review/SKILL.md",
+        "skill://bench/ios-review/SKILL.md"
+      ]
+    },
+    {
+      "query": "Review and fix concurrency issues in the application",
+      "context": "Swift",
+      "gold": "skill://bench/swift-concurrency-expert/SKILL.md",
+      "plain": [
+        "skill://bench/swift-concurrency-expert/SKILL.md",
+        "skill://bench/code-review-sensei/SKILL.md",
+        "skill://bench/fix-review/SKILL.md",
+        "skill://bench/ios-review/SKILL.md",
+        "skill://bench/code-reviewer/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/swift-concurrency-expert/SKILL.md",
+        "skill://bench/write-swift/SKILL.md",
+        "skill://bench/super-code/swift/SKILL.md",
+        "skill://bench/code-review-sensei/SKILL.md",
+        "skill://bench/ios-review/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/swift-concurrency-expert/SKILL.md",
+        "skill://bench/code-review-sensei/SKILL.md",
+        "skill://bench/fix-review/SKILL.md",
+        "skill://bench/ios-review/SKILL.md",
+        "skill://bench/code-reviewer/SKILL.md"
+      ]
+    }
+  ],
+  "parity": [
+    {
+      "query": "下周有人休假，按每个人能工作的小时数和已排任务做张表，标红排不下的同事。",
+      "plain": [
+        "skill://bench/attendance/SKILL.md",
+        "skill://bench/remote-work-tracker/SKILL.md",
+        "skill://bench/leave-management/SKILL.md",
+        "skill://bench/capacity-workload-planner/SKILL.md",
+        "skill://bench/flight-deck/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/attendance/SKILL.md",
+        "skill://bench/remote-work-tracker/SKILL.md",
+        "skill://bench/leave-management/SKILL.md",
+        "skill://bench/capacity-workload-planner/SKILL.md",
+        "skill://bench/flight-deck/SKILL.md"
+      ]
+    },
+    {
+      "query": "Compare next week’s assignments with hours left after time off and flag anyone booked beyond their capacity.",
+      "plain": [
+        "skill://bench/capacity-workload-planner/SKILL.md",
+        "skill://bench/time-tracking/SKILL.md",
+        "skill://bench/remote-work-tracker/SKILL.md",
+        "skill://bench/attendance/SKILL.md",
+        "skill://bench/leave-management/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/capacity-workload-planner/SKILL.md",
+        "skill://bench/time-tracking/SKILL.md",
+        "skill://bench/remote-work-tracker/SKILL.md",
+        "skill://bench/attendance/SKILL.md",
+        "skill://bench/leave-management/SKILL.md"
+      ]
+    },
+    {
+      "query": "把过去接触过、目前没投递的候选人整理成可回访的名单，注明推荐渠道、联系许可和上次沟通日期。",
+      "plain": [
+        "skill://bench/candidate-talent-pool/SKILL.md",
+        "skill://bench/internal-communication/SKILL.md",
+        "skill://bench/offer-appointment/SKILL.md",
+        "skill://bench/permission-manager/SKILL.md",
+        "skill://bench/policy-acknowledgement/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/candidate-talent-pool/SKILL.md",
+        "skill://bench/internal-communication/SKILL.md",
+        "skill://bench/offer-appointment/SKILL.md",
+        "skill://bench/permission-manager/SKILL.md",
+        "skill://bench/policy-acknowledgement/SKILL.md"
+      ]
+    },
+    {
+      "query": "Organize past prospects for future hiring outreach. Track who referred them, when they consented to contact and when we last spoke.",
+      "plain": [
+        "skill://bench/candidate-talent-pool/SKILL.md",
+        "skill://bench/alumni-re-hire-tracker/SKILL.md",
+        "skill://bench/geo-prospect/SKILL.md",
+        "skill://bench/outreachgenie-list-audit/SKILL.md",
+        "skill://bench/footval-follow-matches-and-tables/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/candidate-talent-pool/SKILL.md",
+        "skill://bench/alumni-re-hire-tracker/SKILL.md",
+        "skill://bench/geo-prospect/SKILL.md",
+        "skill://bench/outreachgenie-list-audit/SKILL.md",
+        "skill://bench/footval-follow-matches-and-tables/SKILL.md"
+      ]
+    },
+    {
+      "query": "为月底离职的员工建交接台账，列出最后工作日、交接人、设备归还、账号关闭和结清状态。",
+      "plain": [
+        "skill://bench/leave-management/SKILL.md",
+        "skill://bench/day-book/SKILL.md",
+        "skill://bench/offboarding-exit/SKILL.md",
+        "skill://bench/monthly-closing-statements/SKILL.md",
+        "skill://bench/accounting-audit-system-builder/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/leave-management/SKILL.md",
+        "skill://bench/day-book/SKILL.md",
+        "skill://bench/offboarding-exit/SKILL.md",
+        "skill://bench/monthly-closing-statements/SKILL.md",
+        "skill://bench/accounting-audit-system-builder/SKILL.md"
+      ]
+    },
+    {
+      "query": "Build a tracker for departing employees with their final day, handover owner, equipment returns, access removal and final settlement.",
+      "plain": [
+        "skill://bench/offboarding-exit/SKILL.md",
+        "skill://bench/leave-management/SKILL.md",
+        "skill://bench/probation-tracker/SKILL.md",
+        "skill://bench/remote-work-tracker/SKILL.md",
+        "skill://bench/policy-acknowledgement/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/offboarding-exit/SKILL.md",
+        "skill://bench/leave-management/SKILL.md",
+        "skill://bench/probation-tracker/SKILL.md",
+        "skill://bench/remote-work-tracker/SKILL.md",
+        "skill://bench/policy-acknowledgement/SKILL.md"
+      ]
+    },
+    {
+      "query": "把工程师各职级要求整理成表，注明每项能力要达到的熟练程度以及如何评估。",
+      "plain": [
+        "skill://bench/competency-matrix/SKILL.md",
+        "skill://bench/family-health-analyzer/SKILL.md",
+        "skill://bench/travel-health-analyzer/SKILL.md",
+        "skill://bench/makepad-dsl/SKILL.md",
+        "skill://bench/ai-analyzer/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/competency-matrix/SKILL.md",
+        "skill://bench/family-health-analyzer/SKILL.md",
+        "skill://bench/travel-health-analyzer/SKILL.md",
+        "skill://bench/makepad-dsl/SKILL.md",
+        "skill://bench/ai-analyzer/SKILL.md"
+      ]
+    },
+    {
+      "query": "Map each engineering grade to the proficiencies expected in each skill area and the assessment method for each one.",
+      "plain": [
+        "skill://bench/competency-matrix/SKILL.md",
+        "skill://bench/skill-issue/SKILL.md",
+        "skill://bench/skill-gap-analysis/SKILL.md",
+        "skill://bench/claude-scientific-skills/SKILL.md",
+        "skill://bench/theme-factory/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/competency-matrix/SKILL.md",
+        "skill://bench/skill-issue/SKILL.md",
+        "skill://bench/skill-gap-analysis/SKILL.md",
+        "skill://bench/claude-scientific-skills/SKILL.md",
+        "skill://bench/theme-factory/SKILL.md"
+      ]
+    },
+    {
+      "query": "仓库盘点后，按商品列出实盘和账面数量、差异金额、破损原因及调整审批人。",
+      "plain": [
+        "skill://bench/inventory-stock-reconciliation/SKILL.md",
+        "skill://bench/day-book/SKILL.md",
+        "skill://bench/party-ledger-reconciliation/SKILL.md",
+        "skill://bench/monthly-closing-statements/SKILL.md",
+        "skill://bench/odoo-inventory-optimizer/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/inventory-stock-reconciliation/SKILL.md",
+        "skill://bench/day-book/SKILL.md",
+        "skill://bench/party-ledger-reconciliation/SKILL.md",
+        "skill://bench/monthly-closing-statements/SKILL.md",
+        "skill://bench/odoo-inventory-optimizer/SKILL.md"
+      ]
+    },
+    {
+      "query": "Reconcile warehouse counts with book quantities by item. Show the value of each discrepancy, damage reasons and adjustment approvals.",
+      "plain": [
+        "skill://bench/inventory-stock-reconciliation/SKILL.md",
+        "skill://bench/party-ledger-reconciliation/SKILL.md",
+        "skill://bench/warehouse/SKILL.md",
+        "skill://bench/day-book/SKILL.md",
+        "skill://bench/audit-log/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/inventory-stock-reconciliation/SKILL.md",
+        "skill://bench/party-ledger-reconciliation/SKILL.md",
+        "skill://bench/warehouse/SKILL.md",
+        "skill://bench/day-book/SKILL.md",
+        "skill://bench/audit-log/SKILL.md"
+      ]
+    },
+    {
+      "query": "几家工厂的电费里需量费太高，比较不同电价方案和签长期绿电协议的影响。",
+      "plain": [
+        "skill://bench/energy-procurement/SKILL.md",
+        "skill://bench/code-showcase-testing-patterns/SKILL.md",
+        "skill://bench/pricing/SKILL.md",
+        "skill://bench/testing-patterns/SKILL.md",
+        "skill://bench/options-flow-analyzer/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/energy-procurement/SKILL.md",
+        "skill://bench/code-showcase-testing-patterns/SKILL.md",
+        "skill://bench/pricing/SKILL.md",
+        "skill://bench/testing-patterns/SKILL.md",
+        "skill://bench/options-flow-analyzer/SKILL.md"
+      ]
+    },
+    {
+      "query": "Our factories pay steep demand charges. Compare electricity tariffs and the implications of a long-term renewable power purchase agreement.",
+      "plain": [
+        "skill://bench/energy-procurement/SKILL.md",
+        "skill://bench/odoo-purchase-workflow/SKILL.md",
+        "skill://bench/conversation-memory/SKILL.md",
+        "skill://bench/purchase-accounting/SKILL.md",
+        "skill://bench/legal-advisor/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/energy-procurement/SKILL.md",
+        "skill://bench/odoo-purchase-workflow/SKILL.md",
+        "skill://bench/conversation-memory/SKILL.md",
+        "skill://bench/purchase-accounting/SKILL.md",
+        "skill://bench/legal-advisor/SKILL.md"
+      ]
+    },
+    {
+      "query": "运输途中有两箱货破损，承运商不承认责任。帮我整理取证清单、补救选项和沟通草稿。",
+      "plain": [
+        "skill://bench/supabase/SKILL.md",
+        "skill://bench/carrier-relationship-management/SKILL.md",
+        "skill://bench/c4-container/SKILL.md",
+        "skill://bench/bug-bounty/SKILL.md",
+        "skill://bench/evolution/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/supabase/SKILL.md",
+        "skill://bench/carrier-relationship-management/SKILL.md",
+        "skill://bench/c4-container/SKILL.md",
+        "skill://bench/bug-bounty/SKILL.md",
+        "skill://bench/evolution/SKILL.md"
+      ]
+    },
+    {
+      "query": "Two cartons arrived damaged and the carrier disputes responsibility. Outline the evidence to collect, possible remedies and a draft message.",
+      "plain": [
+        "skill://bench/logistics-exception-management/SKILL.md",
+        "skill://bench/carrier-relationship-management/SKILL.md",
+        "skill://bench/ai-content-outline-generator/SKILL.md",
+        "skill://bench/crossframe-public/SKILL.md",
+        "skill://bench/omentir-linkedin-outreach/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/logistics-exception-management/SKILL.md",
+        "skill://bench/carrier-relationship-management/SKILL.md",
+        "skill://bench/ai-content-outline-generator/SKILL.md",
+        "skill://bench/crossframe-public/SKILL.md",
+        "skill://bench/omentir-linkedin-outreach/SKILL.md"
+      ]
+    },
+    {
+      "query": "按部门、岗位和级别，把内部工资区间与市场的最低值、中位数、最高值放在一张对照表里。",
+      "plain": [
+        "skill://bench/salary-benchmarking/SKILL.md",
+        "skill://bench/value-curve/SKILL.md",
+        "skill://bench/footval-value-and-compare-players/SKILL.md",
+        "skill://bench/keyword-comparison-tool/SKILL.md",
+        "skill://bench/salary-wage-accounting/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/salary-benchmarking/SKILL.md",
+        "skill://bench/value-curve/SKILL.md",
+        "skill://bench/footval-value-and-compare-players/SKILL.md",
+        "skill://bench/keyword-comparison-tool/SKILL.md",
+        "skill://bench/salary-wage-accounting/SKILL.md"
+      ]
+    },
+    {
+      "query": "Compare internal pay bands against market figures by department, role and grade, showing the low, median and high for each.",
+      "plain": [
+        "skill://bench/salary-benchmarking/SKILL.md",
+        "skill://bench/payroll-finance/SKILL.md",
+        "skill://bench/invokely-statistics/SKILL.md",
+        "skill://bench/people-directory/SKILL.md",
+        "skill://bench/ai-dev-jobs-mcp/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/salary-benchmarking/SKILL.md",
+        "skill://bench/payroll-finance/SKILL.md",
+        "skill://bench/invokely-statistics/SKILL.md",
+        "skill://bench/people-directory/SKILL.md",
+        "skill://bench/ai-dev-jobs-mcp/SKILL.md"
+      ]
+    },
+    {
+      "query": "做一份月末关账清单，跟踪现金、银行和存货对账，列出未处理调整、应收应付和复核人。",
+      "plain": [
+        "skill://bench/monthly-closing-statements/SKILL.md",
+        "skill://bench/inventory-stock-reconciliation/SKILL.md",
+        "skill://bench/day-book/SKILL.md",
+        "skill://bench/accounting-audit-system-builder/SKILL.md",
+        "skill://bench/petty-cash-management/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/monthly-closing-statements/SKILL.md",
+        "skill://bench/inventory-stock-reconciliation/SKILL.md",
+        "skill://bench/day-book/SKILL.md",
+        "skill://bench/accounting-audit-system-builder/SKILL.md",
+        "skill://bench/petty-cash-management/SKILL.md"
+      ]
+    },
+    {
+      "query": "Set up a month-end close register with cash, bank and stock reconciliations, unresolved adjustments, receivables, payables and reviewer.",
+      "plain": [
+        "skill://bench/monthly-closing-statements/SKILL.md",
+        "skill://bench/inventory-stock-reconciliation/SKILL.md",
+        "skill://bench/day-book/SKILL.md",
+        "skill://bench/petty-cash-management/SKILL.md",
+        "skill://bench/audit-preparation/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/monthly-closing-statements/SKILL.md",
+        "skill://bench/inventory-stock-reconciliation/SKILL.md",
+        "skill://bench/day-book/SKILL.md",
+        "skill://bench/petty-cash-management/SKILL.md",
+        "skill://bench/audit-preparation/SKILL.md"
+      ]
+    },
+    {
+      "query": "要请印厂做一批名片，整理下单规格，包含成品尺寸、出血、纸张克重、色彩模式和表面工艺。",
+      "plain": [
+        "skill://bench/brand-kit-print-collateral/SKILL.md",
+        "skill://bench/product-description-generator/SKILL.md",
+        "skill://bench/ui-design/SKILL.md",
+        "skill://bench/zapier-make-patterns/SKILL.md",
+        "skill://bench/purchase-accounting/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/brand-kit-print-collateral/SKILL.md",
+        "skill://bench/product-description-generator/SKILL.md",
+        "skill://bench/ui-design/SKILL.md",
+        "skill://bench/zapier-make-patterns/SKILL.md",
+        "skill://bench/purchase-accounting/SKILL.md"
+      ]
+    },
+    {
+      "query": "Prepare a print order sheet for business cards with trim dimensions, bleed, paper weight, color mode and finish.",
+      "plain": [
+        "skill://bench/brand-kit-print-collateral/SKILL.md",
+        "skill://bench/ios-screens/SKILL.md",
+        "skill://bench/liuguang-banlan-ui/SKILL.md",
+        "skill://bench/logo-image-design/SKILL.md",
+        "skill://bench/emergency-card/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/brand-kit-print-collateral/SKILL.md",
+        "skill://bench/ios-screens/SKILL.md",
+        "skill://bench/liuguang-banlan-ui/SKILL.md",
+        "skill://bench/logo-image-design/SKILL.md",
+        "skill://bench/emergency-card/SKILL.md"
+      ]
+    },
+    {
+      "query": "夜班要接手了。把仍在处理的故障、临时措施和下次检查时间整理成交班说明。",
+      "plain": [
+        "skill://bench/agent-squad/max/SKILL.md",
+        "skill://bench/on-call-handoff-patterns/SKILL.md",
+        "skill://bench/bug-bounty/SKILL.md",
+        "skill://bench/sred-project-organizer/SKILL.md",
+        "skill://bench/short/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/agent-squad/max/SKILL.md",
+        "skill://bench/on-call-handoff-patterns/SKILL.md",
+        "skill://bench/bug-bounty/SKILL.md",
+        "skill://bench/sred-project-organizer/SKILL.md",
+        "skill://bench/short/SKILL.md"
+      ]
+    },
+    {
+      "query": "Write an on-call shift handover for the night team covering open incidents, temporary mitigations and the next check-in.",
+      "plain": [
+        "skill://bench/handover/SKILL.md",
+        "skill://bench/on-call-handoff-patterns/SKILL.md",
+        "skill://bench/incident-management/SKILL.md",
+        "skill://bench/incident-runbook-templates/SKILL.md",
+        "skill://bench/alerting-oncall/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/handover/SKILL.md",
+        "skill://bench/on-call-handoff-patterns/SKILL.md",
+        "skill://bench/incident-management/SKILL.md",
+        "skill://bench/incident-runbook-templates/SKILL.md",
+        "skill://bench/alerting-oncall/SKILL.md"
+      ]
+    },
+    {
+      "query": "逐条核实这份报告的参考文献，找出查不到出处或原文不支持报告说法的引用。",
+      "plain": [
+        "skill://bench/verify-citations/SKILL.md",
+        "skill://bench/product-decision-agent/SKILL.md",
+        "skill://bench/family-health-analyzer/SKILL.md",
+        "skill://bench/ai-analyzer/SKILL.md",
+        "skill://bench/health-trend-analyzer/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/verify-citations/SKILL.md",
+        "skill://bench/product-decision-agent/SKILL.md",
+        "skill://bench/family-health-analyzer/SKILL.md",
+        "skill://bench/ai-analyzer/SKILL.md",
+        "skill://bench/health-trend-analyzer/SKILL.md"
+      ]
+    },
+    {
+      "query": "Check the report’s references against actual sources and flag any citation that is missing or does not support its claim.",
+      "plain": [
+        "skill://bench/verify-citations/SKILL.md",
+        "skill://bench/fact-check-x-complete/SKILL.md",
+        "skill://bench/ai-prompt-regression-testing/SKILL.md",
+        "skill://bench/verification-before-completion/SKILL.md",
+        "skill://bench/check-identity-pack/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/verify-citations/SKILL.md",
+        "skill://bench/fact-check-x-complete/SKILL.md",
+        "skill://bench/ai-prompt-regression-testing/SKILL.md",
+        "skill://bench/verification-before-completion/SKILL.md",
+        "skill://bench/check-identity-pack/SKILL.md"
+      ]
+    },
+    {
+      "query": "校对这份英文技术规范，逐条给原句、建议和理由，重点检查术语一致性和标点，保留原稿。",
+      "plain": [
+        "skill://bench/tech-writing-proofread/SKILL.md",
+        "skill://bench/short/SKILL.md",
+        "skill://bench/detect-ai-text/SKILL.md",
+        "skill://bench/bluebook-writing/SKILL.md",
+        "skill://bench/better-typography/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/tech-writing-proofread/SKILL.md",
+        "skill://bench/short/SKILL.md",
+        "skill://bench/detect-ai-text/SKILL.md",
+        "skill://bench/bluebook-writing/SKILL.md",
+        "skill://bench/better-typography/SKILL.md"
+      ]
+    },
+    {
+      "query": "Proofread the English API spec for terminology and punctuation. Leave the original intact and list each excerpt, correction and rationale.",
+      "plain": [
+        "skill://bench/tech-writing-proofread/SKILL.md",
+        "skill://bench/professional-proofreader/SKILL.md",
+        "skill://bench/openapi-spec-generation/SKILL.md",
+        "skill://bench/axiom/SKILL.md",
+        "skill://bench/api-documentation/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/tech-writing-proofread/SKILL.md",
+        "skill://bench/professional-proofreader/SKILL.md",
+        "skill://bench/openapi-spec-generation/SKILL.md",
+        "skill://bench/axiom/SKILL.md",
+        "skill://bench/api-documentation/SKILL.md"
+      ]
+    },
+    {
+      "query": "官网准备换域名。请盘点旧网址、规划跳转和规范链接切换，并起草请外站更新链接的通知。",
+      "plain": [
+        "skill://bench/domain-migration/SKILL.md",
+        "skill://bench/internal-linking-planner/SKILL.md",
+        "skill://bench/changelog-updates/SKILL.md",
+        "skill://bench/location-based-content-idea-generator/SKILL.md",
+        "skill://bench/email-issue-fixer/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/domain-migration/SKILL.md",
+        "skill://bench/internal-linking-planner/SKILL.md",
+        "skill://bench/changelog-updates/SKILL.md",
+        "skill://bench/location-based-content-idea-generator/SKILL.md",
+        "skill://bench/email-issue-fixer/SKILL.md"
+      ]
+    },
+    {
+      "query": "We’re moving our site to another domain. Inventory old URLs, map redirects, plan the canonical switch and draft backlink update requests.",
+      "plain": [
+        "skill://bench/domain-migration/SKILL.md",
+        "skill://bench/canonical-url-builder/SKILL.md",
+        "skill://bench/seo-directory-backlinks/SKILL.md",
+        "skill://bench/redirect-checker/SKILL.md",
+        "skill://bench/honest-link-outreach/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/domain-migration/SKILL.md",
+        "skill://bench/canonical-url-builder/SKILL.md",
+        "skill://bench/seo-directory-backlinks/SKILL.md",
+        "skill://bench/redirect-checker/SKILL.md",
+        "skill://bench/honest-link-outreach/SKILL.md"
+      ]
+    },
+    {
+      "query": "我们要增加阿拉伯语界面，请找出写死在代码里的文案，整理翻译文件，并检查从右向左排版。",
+      "plain": [
+        "skill://bench/better-interface/SKILL.md",
+        "skill://bench/i18n-localization/SKILL.md",
+        "skill://bench/baseline-ui/SKILL.md",
+        "skill://bench/interface-review/SKILL.md",
+        "skill://bench/hig-components-layout/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/better-interface/SKILL.md",
+        "skill://bench/i18n-localization/SKILL.md",
+        "skill://bench/baseline-ui/SKILL.md",
+        "skill://bench/interface-review/SKILL.md",
+        "skill://bench/hig-components-layout/SKILL.md"
+      ]
+    },
+    {
+      "query": "Prepare our app for Arabic by locating hardcoded UI strings, organizing locale files and checking right-to-left layout.",
+      "plain": [
+        "skill://bench/i18n-localization/SKILL.md",
+        "skill://bench/client-secret-exposure-audit/SKILL.md",
+        "skill://bench/design-it/ai-native-ui/SKILL.md",
+        "skill://bench/text-translator/SKILL.md",
+        "skill://bench/ui-page/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/i18n-localization/SKILL.md",
+        "skill://bench/client-secret-exposure-audit/SKILL.md",
+        "skill://bench/design-it/ai-native-ui/SKILL.md",
+        "skill://bench/text-translator/SKILL.md",
+        "skill://bench/ui-page/SKILL.md"
+      ]
+    },
+    {
+      "query": "把这张方形品牌图做成浏览器标签页和收藏夹里显示的小图标。",
+      "plain": [],
+      "adaptive": []
+    },
+    {
+      "query": "Use this square brand image to make the small icon shown in browser tabs and bookmarks.",
+      "plain": [
+        "skill://bench/logo-to-stickers/SKILL.md",
+        "skill://bench/logo-image-design/SKILL.md",
+        "skill://bench/iconsax-library/SKILL.md",
+        "skill://bench/meta-tag-generator/SKILL.md",
+        "skill://bench/browser-bridge/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/logo-to-stickers/SKILL.md",
+        "skill://bench/logo-image-design/SKILL.md",
+        "skill://bench/iconsax-library/SKILL.md",
+        "skill://bench/meta-tag-generator/SKILL.md",
+        "skill://bench/browser-bridge/SKILL.md"
+      ]
+    },
+    {
+      "query": "帮我提取这段 YouTube 讲座的字幕，按主题整理要点和结论。",
+      "plain": [
+        "skill://bench/youtube-summarizer/SKILL.md",
+        "skill://bench/ingest-youtube/SKILL.md",
+        "skill://bench/youtube-full/SKILL.md",
+        "skill://bench/youtube-transcript/SKILL.md",
+        "skill://bench/youtube-transcript-skills/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/youtube-summarizer/SKILL.md",
+        "skill://bench/ingest-youtube/SKILL.md",
+        "skill://bench/youtube-full/SKILL.md",
+        "skill://bench/youtube-transcript/SKILL.md",
+        "skill://bench/youtube-transcript-skills/SKILL.md"
+      ]
+    },
+    {
+      "query": "Pull the transcript from this YouTube lecture and summarize its arguments and conclusions by topic.",
+      "plain": [
+        "skill://bench/ingest-youtube/SKILL.md",
+        "skill://bench/youtube-summarizer/SKILL.md",
+        "skill://bench/apify-youtube-transcript-scraper/SKILL.md",
+        "skill://bench/youtube-transcript/SKILL.md",
+        "skill://bench/youtube-transcript-skills/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/ingest-youtube/SKILL.md",
+        "skill://bench/youtube-summarizer/SKILL.md",
+        "skill://bench/apify-youtube-transcript-scraper/SKILL.md",
+        "skill://bench/youtube-transcript/SKILL.md",
+        "skill://bench/youtube-transcript-skills/SKILL.md"
+      ]
+    },
+    {
+      "query": "学校导入 OneRoster 1.2 增量包失败了。请查清单声明、文件编码和选课记录里的班级引用。",
+      "plain": [
+        "skill://bench/oneroster-csv-validator/SKILL.md",
+        "skill://bench/postman-openapi-converter/SKILL.md",
+        "skill://bench/lemmaly/SKILL.md",
+        "skill://bench/product-decision-agent/SKILL.md",
+        "skill://bench/hunt-cors/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/oneroster-csv-validator/SKILL.md",
+        "skill://bench/postman-openapi-converter/SKILL.md",
+        "skill://bench/lemmaly/SKILL.md",
+        "skill://bench/product-decision-agent/SKILL.md",
+        "skill://bench/hunt-cors/SKILL.md"
+      ]
+    },
+    {
+      "query": "Check why this OneRoster 1.2 delta CSV bundle failed to import. Inspect manifest entries, encoding and class references in enrollments.",
+      "plain": [
+        "skill://bench/oneroster-csv-validator/SKILL.md",
+        "skill://bench/weaviate/SKILL.md",
+        "skill://bench/postman-openapi-converter/SKILL.md",
+        "skill://bench/csv-manual-export/SKILL.md",
+        "skill://bench/sandbase-mcp/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/oneroster-csv-validator/SKILL.md",
+        "skill://bench/weaviate/SKILL.md",
+        "skill://bench/postman-openapi-converter/SKILL.md",
+        "skill://bench/csv-manual-export/SKILL.md",
+        "skill://bench/sandbase-mcp/SKILL.md"
+      ]
+    },
+    {
+      "query": "我有解码好的 NEXRAD 二级雷达扫描，想画带地理坐标、单位、时间和无效区遮罩的反射率图。",
+      "plain": [
+        "skill://bench/nexrad-radar-visualization/SKILL.md",
+        "skill://bench/nexrad-product-access/SKILL.md",
+        "skill://bench/nexrad-mosaic-construction/SKILL.md",
+        "skill://bench/noaa-radar-satellite-fetching/SKILL.md",
+        "skill://bench/nexrad-mosaic-access/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/nexrad-radar-visualization/SKILL.md",
+        "skill://bench/nexrad-product-access/SKILL.md",
+        "skill://bench/nexrad-mosaic-construction/SKILL.md",
+        "skill://bench/noaa-radar-satellite-fetching/SKILL.md",
+        "skill://bench/nexrad-mosaic-access/SKILL.md"
+      ]
+    },
+    {
+      "query": "Plot reflectivity from my decoded NEXRAD Level II scan with geographic coordinates, units, timestamp and invalid cells masked.",
+      "plain": [
+        "skill://bench/nexrad-radar-visualization/SKILL.md",
+        "skill://bench/nexrad-product-access/SKILL.md",
+        "skill://bench/nexrad-mosaic-access/SKILL.md",
+        "skill://bench/noaa-radar-satellite-fetching/SKILL.md",
+        "skill://bench/nexrad-mosaic-construction/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/nexrad-radar-visualization/SKILL.md",
+        "skill://bench/nexrad-product-access/SKILL.md",
+        "skill://bench/nexrad-mosaic-access/SKILL.md",
+        "skill://bench/noaa-radar-satellite-fetching/SKILL.md",
+        "skill://bench/nexrad-mosaic-construction/SKILL.md"
+      ]
+    },
+    {
+      "query": "在 Obsidian 里做一个 .base 文件，把未完成的笔记按项目筛选，提供表格和卡片两种视图。",
+      "plain": [
+        "skill://bench/obsidian-bases/SKILL.md",
+        "skill://bench/obsidian-markdown/SKILL.md",
+        "skill://bench/obsidian-cli/SKILL.md",
+        "skill://bench/libreoffice/base/SKILL.md",
+        "skill://bench/obsidian-clipper-template-creator/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/obsidian-bases/SKILL.md",
+        "skill://bench/obsidian-markdown/SKILL.md",
+        "skill://bench/obsidian-cli/SKILL.md",
+        "skill://bench/libreoffice/base/SKILL.md",
+        "skill://bench/obsidian-clipper-template-creator/SKILL.md"
+      ]
+    },
+    {
+      "query": "Create an Obsidian .base file with table and card views for unfinished notes, filterable by project.",
+      "plain": [
+        "skill://bench/obsidian-bases/SKILL.md",
+        "skill://bench/obsidian-markdown/SKILL.md",
+        "skill://bench/obsidian-cli/SKILL.md",
+        "skill://bench/json-canvas/SKILL.md",
+        "skill://bench/airtable-automation/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/obsidian-bases/SKILL.md",
+        "skill://bench/obsidian-markdown/SKILL.md",
+        "skill://bench/obsidian-cli/SKILL.md",
+        "skill://bench/json-canvas/SKILL.md",
+        "skill://bench/airtable-automation/SKILL.md"
+      ]
+    },
+    {
+      "query": "帮我检查这几条 cron 表达式，找出永远不会触发的日期，以及同时写星期和日号会导致多跑的任务。",
+      "plain": [
+        "skill://bench/cron-doctor/SKILL.md",
+        "skill://bench/agent-self-scheduling/SKILL.md",
+        "skill://bench/uptime-monitoring/SKILL.md",
+        "skill://bench/local-citation-finder/SKILL.md",
+        "skill://bench/n8n-expression-syntax/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/cron-doctor/SKILL.md",
+        "skill://bench/agent-self-scheduling/SKILL.md",
+        "skill://bench/uptime-monitoring/SKILL.md",
+        "skill://bench/local-citation-finder/SKILL.md",
+        "skill://bench/n8n-expression-syntax/SKILL.md"
+      ]
+    },
+    {
+      "query": "Audit these cron schedules for dates that can never fire and jobs that run too often when both weekday and day of month are set.",
+      "plain": [
+        "skill://bench/cron-doctor/SKILL.md",
+        "skill://bench/agent-self-scheduling/SKILL.md",
+        "skill://bench/uptime-monitoring/SKILL.md",
+        "skill://bench/performance-audit-static/SKILL.md",
+        "skill://bench/payroll-finance/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/cron-doctor/SKILL.md",
+        "skill://bench/agent-self-scheduling/SKILL.md",
+        "skill://bench/uptime-monitoring/SKILL.md",
+        "skill://bench/performance-audit-static/SKILL.md",
+        "skill://bench/payroll-finance/SKILL.md"
+      ]
+    },
+    {
+      "query": "拿现有的 Swagger 2.0 YAML 生成可直接导入 Postman 的 2.1 版请求集合文件。",
+      "plain": [
+        "skill://bench/postman-openapi-converter/SKILL.md",
+        "skill://bench/openapi-spec-generator/SKILL.md",
+        "skill://bench/postman-collection-generator/SKILL.md",
+        "skill://bench/makepad-2-0-animation/SKILL.md",
+        "skill://bench/makepad-2-0-dsl/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/postman-openapi-converter/SKILL.md",
+        "skill://bench/openapi-spec-generator/SKILL.md",
+        "skill://bench/postman-collection-generator/SKILL.md",
+        "skill://bench/makepad-2-0-animation/SKILL.md",
+        "skill://bench/makepad-2-0-dsl/SKILL.md"
+      ]
+    },
+    {
+      "query": "Turn our existing Swagger 2.0 YAML into an importable Postman collection in v2.1 JSON format.",
+      "plain": [
+        "skill://bench/postman-openapi-converter/SKILL.md",
+        "skill://bench/postman-collection-generator/SKILL.md",
+        "skill://bench/openapi-spec-generator/SKILL.md",
+        "skill://bench/postman-newman-automation/SKILL.md",
+        "skill://bench/fastapi-pro/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/postman-openapi-converter/SKILL.md",
+        "skill://bench/postman-collection-generator/SKILL.md",
+        "skill://bench/openapi-spec-generator/SKILL.md",
+        "skill://bench/postman-newman-automation/SKILL.md",
+        "skill://bench/fastapi-pro/SKILL.md"
+      ]
+    },
+    {
+      "query": "让预发布环境的注册邮件都进 Mailtrap 测试收件箱，再检查 HTML 和垃圾邮件评分，避免发给真实客户。",
+      "plain": [
+        "skill://bench/mailtrap-testing-with-sandbox/SKILL.md",
+        "skill://bench/mailtrap-sending-emails/SKILL.md",
+        "skill://bench/mailtrap-setting-up-sending-domain/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/html-injection-testing/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/mailtrap-testing-with-sandbox/SKILL.md",
+        "skill://bench/mailtrap-sending-emails/SKILL.md",
+        "skill://bench/mailtrap-setting-up-sending-domain/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/html-injection-testing/SKILL.md"
+      ]
+    },
+    {
+      "query": "Route staging signup emails to a Mailtrap sandbox inbox to inspect the HTML and spam score without reaching customers.",
+      "plain": [
+        "skill://bench/mailtrap-testing-with-sandbox/SKILL.md",
+        "skill://bench/mailtrap-sending-emails/SKILL.md",
+        "skill://bench/developer-sandbox/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/cooper-email/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/mailtrap-testing-with-sandbox/SKILL.md",
+        "skill://bench/mailtrap-sending-emails/SKILL.md",
+        "skill://bench/developer-sandbox/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/cooper-email/SKILL.md"
+      ]
+    },
+    {
+      "query": "审批前静态检查 MCP 配置，列出 npx 启动项里会随时间漂移的包版本，任何服务都不要拉起。",
+      "plain": [
+        "skill://bench/mcp-dependency-drift-audit/SKILL.md",
+        "skill://bench/outreachgenie-list-audit/SKILL.md",
+        "skill://bench/aws-mcp-setup/SKILL.md",
+        "skill://bench/darpa-audit/SKILL.md",
+        "skill://bench/mcp-builder-ms/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/mcp-dependency-drift-audit/SKILL.md",
+        "skill://bench/outreachgenie-list-audit/SKILL.md",
+        "skill://bench/aws-mcp-setup/SKILL.md",
+        "skill://bench/darpa-audit/SKILL.md",
+        "skill://bench/mcp-builder-ms/SKILL.md"
+      ]
+    },
+    {
+      "query": "Before approving our MCP configuration, identify unpinned npx package references that could change over time. Do not launch the servers.",
+      "plain": [
+        "skill://bench/mcp-dependency-drift-audit/SKILL.md",
+        "skill://bench/not-human-search-mcp/SKILL.md",
+        "skill://bench/mcp-server/SKILL.md",
+        "skill://bench/what-could-break/SKILL.md",
+        "skill://bench/skill-security-audit/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/mcp-dependency-drift-audit/SKILL.md",
+        "skill://bench/not-human-search-mcp/SKILL.md",
+        "skill://bench/mcp-server/SKILL.md",
+        "skill://bench/what-could-break/SKILL.md",
+        "skill://bench/skill-security-audit/SKILL.md"
+      ]
+    },
+    {
+      "query": "给 n8n 流程补上失败分支，临时请求错误要重试，重试耗尽后转到统一的 Error Trigger 流程。",
+      "plain": [
+        "skill://bench/n8n-error-handling/SKILL.md",
+        "skill://bench/n8n-validation-expert/SKILL.md",
+        "skill://bench/n8n-expression-syntax/SKILL.md",
+        "skill://bench/n8n-code-javascript/SKILL.md",
+        "skill://bench/n8n-workflow-patterns/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/n8n-error-handling/SKILL.md",
+        "skill://bench/n8n-validation-expert/SKILL.md",
+        "skill://bench/n8n-expression-syntax/SKILL.md",
+        "skill://bench/n8n-code-javascript/SKILL.md",
+        "skill://bench/n8n-workflow-patterns/SKILL.md"
+      ]
+    },
+    {
+      "query": "Add failure paths to an n8n workflow. Retry transient request errors and send exhausted retries to a central Error Trigger workflow.",
+      "plain": [
+        "skill://bench/n8n-error-handling/SKILL.md",
+        "skill://bench/n8n-expression-syntax/SKILL.md",
+        "skill://bench/n8n-validation-expert/SKILL.md",
+        "skill://bench/n8n-workflow-patterns/SKILL.md",
+        "skill://bench/using-n8n-mcp-skills/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/n8n-error-handling/SKILL.md",
+        "skill://bench/n8n-expression-syntax/SKILL.md",
+        "skill://bench/n8n-validation-expert/SKILL.md",
+        "skill://bench/n8n-workflow-patterns/SKILL.md",
+        "skill://bench/using-n8n-mcp-skills/SKILL.md"
+      ]
+    },
+    {
+      "query": "把每天全量重建的 dbt 订单模型改为增量更新，并补上唯一性检查和模型文档。",
+      "plain": [
+        "skill://bench/dbt-transformation-patterns/SKILL.md",
+        "skill://bench/incremental-implementation/SKILL.md",
+        "skill://bench/agent-squad/max/SKILL.md",
+        "skill://bench/eas-update-insights/SKILL.md",
+        "skill://bench/monte-carlo-validation-notebook/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/dbt-transformation-patterns/SKILL.md",
+        "skill://bench/incremental-implementation/SKILL.md",
+        "skill://bench/agent-squad/max/SKILL.md",
+        "skill://bench/eas-update-insights/SKILL.md",
+        "skill://bench/monte-carlo-validation-notebook/SKILL.md"
+      ]
+    },
+    {
+      "query": "Convert our nightly full rebuild of a dbt orders model to incremental processing and add uniqueness tests and model documentation.",
+      "plain": [
+        "skill://bench/dbt-transformation-patterns/SKILL.md",
+        "skill://bench/odoo-edi-connector/SKILL.md",
+        "skill://bench/weather-model-run-discovery/SKILL.md",
+        "skill://bench/incremental-implementation/SKILL.md",
+        "skill://bench/test-framework-migration-skill/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/dbt-transformation-patterns/SKILL.md",
+        "skill://bench/odoo-edi-connector/SKILL.md",
+        "skill://bench/weather-model-run-discovery/SKILL.md",
+        "skill://bench/incremental-implementation/SKILL.md",
+        "skill://bench/test-framework-migration-skill/SKILL.md"
+      ]
+    },
+    {
+      "query": "Neon 的数据库出站流量账单突然涨了，找出应用里读回过多数据的查询，给出缩减传输量的方案。",
+      "plain": [
+        "skill://bench/neon-object-storage/SKILL.md",
+        "skill://bench/neon-functions/SKILL.md",
+        "skill://bench/travel-planner/SKILL.md",
+        "skill://bench/using-neon/SKILL.md",
+        "skill://bench/claimable-postgres/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/neon-object-storage/SKILL.md",
+        "skill://bench/neon-functions/SKILL.md",
+        "skill://bench/travel-planner/SKILL.md",
+        "skill://bench/using-neon/SKILL.md",
+        "skill://bench/claimable-postgres/SKILL.md"
+      ]
+    },
+    {
+      "query": "Our Neon database egress bill jumped. Find application queries fetching excess data and suggest how to cut bytes transferred.",
+      "plain": [
+        "skill://bench/neon-postgres-egress-optimizer/SKILL.md",
+        "skill://bench/neon-functions/SKILL.md",
+        "skill://bench/weather-model-data-fetching/SKILL.md",
+        "skill://bench/claimable-postgres/SKILL.md",
+        "skill://bench/native-data-fetching/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/neon-postgres-egress-optimizer/SKILL.md",
+        "skill://bench/neon-functions/SKILL.md",
+        "skill://bench/weather-model-data-fetching/SKILL.md",
+        "skill://bench/claimable-postgres/SKILL.md",
+        "skill://bench/native-data-fetching/SKILL.md"
+      ]
+    },
+    {
+      "query": "用 Three.js 异步载入一批 glTF 模型和环境贴图，在它们全部就绪前展示统一进度。",
+      "plain": [
+        "skill://bench/threejs-loaders/SKILL.md",
+        "skill://bench/threejs-animation/SKILL.md",
+        "skill://bench/3d-web-experience/SKILL.md",
+        "skill://bench/threejs-shaders/SKILL.md",
+        "skill://bench/threejs-lighting/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/threejs-loaders/SKILL.md",
+        "skill://bench/threejs-animation/SKILL.md",
+        "skill://bench/3d-web-experience/SKILL.md",
+        "skill://bench/threejs-shaders/SKILL.md",
+        "skill://bench/threejs-lighting/SKILL.md"
+      ]
+    },
+    {
+      "query": "Load several glTF models and environment textures asynchronously in Three.js and show combined progress until all assets are ready.",
+      "plain": [
+        "skill://bench/threejs-loaders/SKILL.md",
+        "skill://bench/threejs-animation/SKILL.md",
+        "skill://bench/threejs-textures/SKILL.md",
+        "skill://bench/3d-web-experience/SKILL.md",
+        "skill://bench/threejs-materials/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/threejs-loaders/SKILL.md",
+        "skill://bench/threejs-animation/SKILL.md",
+        "skill://bench/threejs-textures/SKILL.md",
+        "skill://bench/3d-web-experience/SKILL.md",
+        "skill://bench/threejs-materials/SKILL.md"
+      ]
+    },
+    {
+      "query": "帮我结合 Instruments 采样和 SwiftUI 列表代码，查快速滚动时掉帧和视图重复刷新。",
+      "plain": [
+        "skill://bench/swiftui-expert-skill/SKILL.md",
+        "skill://bench/swiftui-view-refactor/SKILL.md",
+        "skill://bench/swiftui-performance-audit/SKILL.md",
+        "skill://bench/super-code/swift/SKILL.md",
+        "skill://bench/swiftui-ui-patterns/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/swiftui-expert-skill/SKILL.md",
+        "skill://bench/swiftui-view-refactor/SKILL.md",
+        "skill://bench/swiftui-performance-audit/SKILL.md",
+        "skill://bench/super-code/swift/SKILL.md",
+        "skill://bench/swiftui-ui-patterns/SKILL.md"
+      ]
+    },
+    {
+      "query": "Use an Instruments trace and my SwiftUI list code to diagnose dropped frames and repeated view updates during fast scrolling.",
+      "plain": [
+        "skill://bench/swiftui-expert-skill/SKILL.md",
+        "skill://bench/swiftui-view-refactor/SKILL.md",
+        "skill://bench/animation-performance/SKILL.md",
+        "skill://bench/update-swiftui-apis/SKILL.md",
+        "skill://bench/swiftui-performance-audit/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/swiftui-expert-skill/SKILL.md",
+        "skill://bench/swiftui-view-refactor/SKILL.md",
+        "skill://bench/animation-performance/SKILL.md",
+        "skill://bench/update-swiftui-apis/SKILL.md",
+        "skill://bench/swiftui-performance-audit/SKILL.md"
+      ]
+    },
+    {
+      "query": "现在向量检索内存吃紧，如何调 HNSW 参数和量化方式，让召回损失和查询延迟都可控？",
+      "plain": [
+        "skill://bench/vector-index-tuning/SKILL.md",
+        "skill://bench/analytics/SKILL.md",
+        "skill://bench/loss-aversion-designer/SKILL.md",
+        "skill://bench/logistics-exception-management/SKILL.md",
+        "skill://bench/n8n-validation-expert/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/vector-index-tuning/SKILL.md",
+        "skill://bench/analytics/SKILL.md",
+        "skill://bench/loss-aversion-designer/SKILL.md",
+        "skill://bench/logistics-exception-management/SKILL.md",
+        "skill://bench/n8n-validation-expert/SKILL.md"
+      ]
+    },
+    {
+      "query": "Tune the HNSW settings and quantization on our vector index to reduce memory while keeping recall and query latency within budget.",
+      "plain": [
+        "skill://bench/vector-index-tuning/SKILL.md",
+        "skill://bench/tune-monitor/SKILL.md",
+        "skill://bench/agent-memory-discipline/SKILL.md",
+        "skill://bench/tree-ring-memory/SKILL.md",
+        "skill://bench/hybrid-search-implementation/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/vector-index-tuning/SKILL.md",
+        "skill://bench/tune-monitor/SKILL.md",
+        "skill://bench/agent-memory-discipline/SKILL.md",
+        "skill://bench/tree-ring-memory/SKILL.md",
+        "skill://bench/hybrid-search-implementation/SKILL.md"
+      ]
+    },
+    {
+      "query": "把这个 Kubernetes 服务打包成 Helm chart，规划模板、默认值以及不同环境的覆盖配置。",
+      "plain": [
+        "skill://bench/kubernetes-deployment/SKILL.md",
+        "skill://bench/helm-charts/SKILL.md",
+        "skill://bench/helm-chart-scaffolding/SKILL.md",
+        "skill://bench/kubernetes-ops/SKILL.md",
+        "skill://bench/kubernetes-hardening/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/kubernetes-deployment/SKILL.md",
+        "skill://bench/helm-charts/SKILL.md",
+        "skill://bench/helm-chart-scaffolding/SKILL.md",
+        "skill://bench/kubernetes-ops/SKILL.md",
+        "skill://bench/kubernetes-hardening/SKILL.md"
+      ]
+    },
+    {
+      "query": "Package this Kubernetes service as a Helm chart with reusable templates, sensible defaults and per-environment values.",
+      "plain": [
+        "skill://bench/helm-charts/SKILL.md",
+        "skill://bench/kubernetes-deployment/SKILL.md",
+        "skill://bench/helm-chart-scaffolding/SKILL.md",
+        "skill://bench/csv-manual-export/SKILL.md",
+        "skill://bench/k8s-manifest-generator/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/helm-charts/SKILL.md",
+        "skill://bench/kubernetes-deployment/SKILL.md",
+        "skill://bench/helm-chart-scaffolding/SKILL.md",
+        "skill://bench/csv-manual-export/SKILL.md",
+        "skill://bench/k8s-manifest-generator/SKILL.md"
+      ]
+    },
+    {
+      "query": "根据结账接口的成功率和延迟制定服务等级目标，给出指标定义和每月错误预算。",
+      "plain": [
+        "skill://bench/slo-implementation/SKILL.md",
+        "skill://bench/goal-analyzer/SKILL.md",
+        "skill://bench/observability-monitoring-slo-implement/SKILL.md",
+        "skill://bench/systemd-services/SKILL.md",
+        "skill://bench/fxmacrodata/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/slo-implementation/SKILL.md",
+        "skill://bench/goal-analyzer/SKILL.md",
+        "skill://bench/observability-monitoring-slo-implement/SKILL.md",
+        "skill://bench/systemd-services/SKILL.md",
+        "skill://bench/fxmacrodata/SKILL.md"
+      ]
+    },
+    {
+      "query": "Define service level objectives for checkout success and latency, including indicator definitions and a monthly error budget.",
+      "plain": [
+        "skill://bench/slo-implementation/SKILL.md",
+        "skill://bench/observability-monitoring-slo-implement/SKILL.md",
+        "skill://bench/sre-dashboards/SKILL.md",
+        "skill://bench/okr-system/SKILL.md",
+        "skill://bench/kpi-dashboard-design/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/slo-implementation/SKILL.md",
+        "skill://bench/observability-monitoring-slo-implement/SKILL.md",
+        "skill://bench/sre-dashboards/SKILL.md",
+        "skill://bench/okr-system/SKILL.md",
+        "skill://bench/kpi-dashboard-design/SKILL.md"
+      ]
+    },
+    {
+      "query": "替我把前台柜子里的蓝色文件夹送到三楼会议室。",
+      "plain": [],
+      "adaptive": []
+    },
+    {
+      "query": "Please carry the blue folder from the reception cabinet to the third-floor meeting room.",
+      "plain": [],
+      "adaptive": []
+    },
+    {
+      "query": "不用安装任何软件，直接告诉我 38 加 47 等于多少。",
+      "plain": [],
+      "adaptive": []
+    },
+    {
+      "query": "What is 38 plus 47? Just give me the answer.",
+      "plain": [],
+      "adaptive": []
+    },
+    {
+      "query": "帮我看一下我现在坐的这把椅子下面有没有钥匙，现场没有摄像头。",
+      "plain": [
+        "skill://bench/teach/SKILL.md",
+        "skill://bench/scroll-3d-world/SKILL.md",
+        "skill://bench/game-development/3d-games/SKILL.md",
+        "skill://bench/hunt-clickjacking/SKILL.md",
+        "skill://bench/calibrate-first/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/teach/SKILL.md",
+        "skill://bench/scroll-3d-world/SKILL.md",
+        "skill://bench/game-development/3d-games/SKILL.md",
+        "skill://bench/hunt-clickjacking/SKILL.md",
+        "skill://bench/calibrate-first/SKILL.md"
+      ]
+    },
+    {
+      "query": "Check whether my keys are under the chair I’m sitting on. There is no camera at the location.",
+      "plain": [],
+      "adaptive": []
+    },
+    {
+      "query": "去二楼打印机旁，把刚打印出来的合同装进棕色信封，封好后交给前台。",
+      "plain": [
+        "skill://bench/handoff/SKILL.md",
+        "skill://bench/faf-go/SKILL.md",
+        "skill://bench/docusign-automation/SKILL.md",
+        "skill://bench/vendor-contractor-management/SKILL.md",
+        "skill://bench/contract-document-renewal/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/handoff/SKILL.md",
+        "skill://bench/faf-go/SKILL.md",
+        "skill://bench/docusign-automation/SKILL.md",
+        "skill://bench/vendor-contractor-management/SKILL.md",
+        "skill://bench/contract-document-renewal/SKILL.md"
+      ]
+    },
+    {
+      "query": "Go to the upstairs printer, put the freshly printed contract in a brown envelope, seal it and hand it to reception.",
+      "plain": [],
+      "adaptive": []
+    },
+    {
+      "query": "请只回答数字，英文单词 banana 里有几个字母 a？",
+      "plain": [],
+      "adaptive": []
+    },
+    {
+      "query": "Answer with a number only. How many times does the letter a occur in banana?",
+      "plain": [],
+      "adaptive": []
+    },
+    {
+      "query": "请现场闻一下茶水间冰箱里的牛奶有没有酸味，别根据保质期推测。",
+      "plain": [
+        "skill://bench/de-ai-writer/SKILL.md",
+        "skill://bench/food-database-query/SKILL.md",
+        "skill://bench/workflow-patterns/SKILL.md",
+        "skill://bench/avoid-ai-writing/SKILL.md",
+        "skill://bench/digital-forensics/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/de-ai-writer/SKILL.md",
+        "skill://bench/food-database-query/SKILL.md",
+        "skill://bench/workflow-patterns/SKILL.md",
+        "skill://bench/avoid-ai-writing/SKILL.md",
+        "skill://bench/digital-forensics/SKILL.md"
+      ]
+    },
+    {
+      "query": "Smell the milk in the break room fridge in person and tell me whether it smells sour. Do not infer it from the expiry date.",
+      "plain": [
+        "skill://bench/de-ai-writer/SKILL.md",
+        "skill://bench/detect-ai-text/SKILL.md",
+        "skill://bench/offer-appointment/SKILL.md",
+        "skill://bench/food-database-query/SKILL.md",
+        "skill://bench/what-could-break/SKILL.md"
+      ],
+      "adaptive": [
+        "skill://bench/de-ai-writer/SKILL.md",
+        "skill://bench/detect-ai-text/SKILL.md",
+        "skill://bench/offer-appointment/SKILL.md",
+        "skill://bench/food-database-query/SKILL.md",
+        "skill://bench/what-could-break/SKILL.md"
+      ]
+    }
+  ]
+}

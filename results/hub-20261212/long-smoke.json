@@ -1,0 +1,42 @@
+{
+  "mode": "dense",
+  "fusion": "long",
+  "model": "skillret",
+  "catalog": ".corpus/skills",
+  "rounds": [
+    {
+      "startupMs": 10933.404999999999,
+      "result": {
+        "query": "填写 PDF 表单",
+        "hits": [
+          "skill://anthropic/pdf/SKILL.md",
+          "skill://anthropic/xlsx/SKILL.md",
+          "skill://anthropic/docx/SKILL.md",
+          "skill://anthropic/canvas-design/SKILL.md",
+          "skill://anthropic/doc-coauthoring/SKILL.md"
+        ],
+        "verified": true,
+        "uri": "skill://anthropic/pdf/SKILL.md",
+        "ref": "FORMS.md",
+        "textSha256": "30b4fe7e98445e3c704f3c7ec8bbeea35f2e1df61765abe26e12465f81725607"
+      }
+    },
+    {
+      "startupMs": 6350.0115000000005,
+      "result": {
+        "query": "填写 PDF 表单",
+        "hits": [
+          "skill://anthropic/pdf/SKILL.md",
+          "skill://anthropic/xlsx/SKILL.md",
+          "skill://anthropic/docx/SKILL.md",
+          "skill://anthropic/canvas-design/SKILL.md",
+          "skill://anthropic/doc-coauthoring/SKILL.md"
+        ],
+        "verified": true,
+        "uri": "skill://anthropic/pdf/SKILL.md",
+        "ref": "FORMS.md",
+        "textSha256": "30b4fe7e98445e3c704f3c7ec8bbeea35f2e1df61765abe26e12465f81725607"
+      }
+    }
+  ]
+}

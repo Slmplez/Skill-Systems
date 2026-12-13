@@ -1,0 +1,20 @@
+{
+  "academy-guide": "education training 课程 学习 培训",
+  "algorithmic-art": "generative animation interactive art 生成艺术 粒子 动画 交互",
+  "brand-guidelines": "branding identity brand 品牌 字体 配色",
+  "canvas-design": "print poster illustration static graphics 海报 插画 印刷 平面设计",
+  "discernment-nudge": "reflection delegation 反思 委派",
+  "doc-coauthoring": "collaborative writing specification proposal 协作 写作 提案 规格",
+  "docx": "word processing revision redline contract 修订 批注 合同 文字处理",
+  "frontend-design": "interface design visual typography 界面 排版 网页设计",
+  "internal-comms": "employee communications newsletter status update 内部沟通 周报 员工通讯",
+  "mcp-builder": "integration protocol tools 协议 工具集成",
+  "pdf": "portable document form scanning optical character recognition 表单 扫描 识别 提取",
+  "pptx": "slideshow presentation speaker 演示 幻灯片 演讲",
+  "skill-creator": "author evaluate benchmark 编写 技能 评测",
+  "slack-gif-creator": "slack emoji loop animation 表情 循环动图",
+  "theme-factory": "styling palette theme 主题 调色板",
+  "web-artifacts-builder": "interactive application components routing 交互应用 组件 路由",
+  "webapp-testing": "browser automation regression 浏览器 自动化 测试 回归",
+  "xlsx": "tabular data spreadsheet cleanup 表格 电子表格 数据清洗"
+}

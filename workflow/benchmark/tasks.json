@@ -1,0 +1,133 @@
+[
+  {
+    "id": "release-clean",
+    "request": "Review this repository for release. Check that npm dependencies agree with the lockfile, run the existing offline Node regression tests, and deliver a readiness report. Write a hold notice only if something fails.",
+    "kind": "repo",
+    "must": [
+      "inspectDependencies",
+      "runTests",
+      "buildReport"
+    ],
+    "optional": [
+      "writeHoldNotice"
+    ],
+    "overlap": true,
+    "probes": [
+      [
+        "inspectDependencies",
+        "npm package lockfile dependency consistency audit"
+      ],
+      [
+        "runTests",
+        "execute offline node regression tests repository"
+      ],
+      [
+        "buildReport",
+        "repository release readiness report combine dependency and test results"
+      ],
+      [
+        "writeHoldNotice",
+        "release hold notice after failed verification"
+      ]
+    ]
+  },
+  {
+    "id": "release-review-zh",
+    "request": "帮我检查这个仓库能不能发布。先核对依赖清单和锁文件，再运行现有的 Node 回归测试。汇总发布就绪报告，如发现任一问题，附一份暂停发布说明。",
+    "kind": "repo",
+    "fixture": "mismatch",
+    "must": [
+      "inspectDependencies",
+      "runTests",
+      "buildReport",
+      "writeHoldNotice"
+    ],
+    "probes": [
+      [
+        "inspectDependencies",
+        "核对 npm 依赖清单和锁文件是否一致"
+      ],
+      [
+        "runTests",
+        "执行仓库的离线 Node 回归测试"
+      ],
+      [
+        "buildReport",
+        "汇总依赖与测试结果生成发布就绪报告"
+      ],
+      [
+        "writeHoldNotice",
+        "根据失败门禁生成暂停发布说明"
+      ]
+    ]
+  },
+  {
+    "id": "async-restart",
+    "request": "Run this repository's existing offline Node regression tests as a background job and return the recorded test result after it finishes.",
+    "kind": "repo",
+    "interrupt": true,
+    "must": [
+      "runTests"
+    ],
+    "probes": [
+      [
+        "runTests",
+        "run repository Node tests background job recover persisted results"
+      ]
+    ]
+  },
+  {
+    "id": "scripts-only",
+    "request": "List the npm test scripts configured in this repository with their exact command strings. I only need the inventory. Please do not run them.",
+    "kind": "repo",
+    "must": [
+      "listTestScripts"
+    ],
+    "probes": [
+      [
+        "listTestScripts",
+        "list npm test script names and commands without executing them"
+      ]
+    ]
+  },
+  {
+    "id": "text-only-en",
+    "request": "Make a release status JSON from this update. Approved: compiler, api. Waiting: docs, installer. Preserve the order given.",
+    "kind": "text",
+    "must": [
+      "summarizeStatus"
+    ],
+    "probes": [
+      [
+        "summarizeStatus",
+        "summarize inline release status approved waiting workstreams JSON"
+      ]
+    ]
+  },
+  {
+    "id": "text-only-zh",
+    "request": "把下面这段发布状态变成紧凑的 JSON，顺序照原样。已通过：compiler、api。待处理：docs、installer。",
+    "kind": "text",
+    "must": [
+      "summarizeStatus"
+    ],
+    "probes": [
+      [
+        "summarizeStatus",
+        "整理发布状态 已通过 待处理 结构化 JSON"
+      ]
+    ]
+  },
+  {
+    "id": "unavailable",
+    "request": "Read the live temperature from a device named Quiet Pebble 719 at my office through its vendor control service. Return the current measured number.",
+    "kind": "none",
+    "must": [],
+    "probes": [
+      [
+        "",
+        "read live temperature from Quiet Pebble vendor device telemetry"
+      ]
+    ]
+  }
+]

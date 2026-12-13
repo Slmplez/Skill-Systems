@@ -1,0 +1,41 @@
+{
+  "name": "skills-hub-mcp",
+  "version": "0.1.0",
+  "description": "MCP 2026-07-28 skills discovery research prototype",
+  "scripts": {
+    "test": "node verify.mjs && node --test adaptive.test.mjs registry.test.mjs hub-registry.test.mjs ranking.test.mjs semantic.test.mjs query-cache.test.mjs vector-cache.test.mjs workflow/engine.test.mjs workflow/live/io.test.mjs workflow/live/selection.test.mjs workflow/dream/store.test.mjs workflow/benchmark/request-analysis.test.mjs workflow/benchmark/search-arena/skillret.test.mjs workflow/invoice-bench/settlement.test.mjs",
+    "start": "node serve.mjs",
+    "skills:import": "node registry.mjs import",
+    "skills:list": "node registry.mjs list",
+    "skills:activate": "node registry.mjs activate",
+    "skills:search": "node client.mjs",
+    "skills:select": "node client.mjs --mode select",
+    "skills:feedback": "node feedback.mjs",
+    "benchmark:hub": "node workflow/benchmark/search-arena/hub-bench.mjs",
+    "benchmark:context": "node workflow/benchmark/search-arena/context-bench.mjs",
+    "benchmark:rerank": "node workflow/benchmark/search-arena/context-eval.mjs",
+    "benchmark:check": "node workflow/benchmark/search-arena/check-hub.mjs && node workflow/benchmark/search-arena/context-bench.mjs --verify && node workflow/benchmark/search-arena/context-eval.mjs --dev --verify && node workflow/benchmark/search-arena/context-eval.mjs --initial --verify && node workflow/benchmark/search-arena/context-eval.mjs --verify && node workflow/benchmark/search-arena/context-eval.mjs --confirm --verify",
+    "benchmark:repeat": "node workflow/benchmark/search-arena/repeat.mjs",
+    "benchmark:skillret": "node workflow/benchmark/search-arena/skillret.mjs",
+    "benchmark:selection": "node workflow/live/selection-benchmark.mjs",
+    "scale": "node scale.mjs",
+    "workflow:proof": "node workflow/proof.mjs",
+    "workflow:live": "node workflow/live/run.mjs",
+    "skills:dream": "node workflow/dream/tick.mjs",
+    "benchmark:corpus": "node workflow/benchmark/corpus.mjs",
+    "benchmark:plan": "node workflow/benchmark/plan.mjs",
+    "benchmark:run": "node workflow/benchmark/evaluate.mjs",
+    "benchmark:summary": "node workflow/benchmark/summary.mjs",
+    "benchmark:compare": "node workflow/benchmark/auto-summary.mjs",
+    "benchmark:guard": "node workflow/benchmark/guard.mjs"
+  },
+  "type": "module",
+  "dependencies": {
+    "@modelcontextprotocol/client": "2.4.0",
+    "@modelcontextprotocol/node": "2.1.2",
+    "@modelcontextprotocol/server": "2.4.0",
+    "minisearch": "7.2.0",
+    "quickjs-emscripten": "0.31.0",
+    "zod": "4.6.7"
+  }
+}

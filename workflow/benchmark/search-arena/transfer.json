@@ -1,0 +1,10 @@
+[
+  {"id":"mermaid-en","query":"Turn our checkout flow into a Mermaid sequence diagram that can live in the README.","target":"mermaid-expert"},
+  {"id":"mermaid-zh","query":"把付款时前端、订单服务和银行的交互画成时序图，给我能放进 Markdown 的图表源码。","target":"mermaid-expert"},
+  {"id":"azure-en","query":"Provision an Azure subscription's networking with reusable Terraform configuration.","target":"terraform-azure"},
+  {"id":"azure-zh","query":"用基础设施即代码在微软云上创建虚拟网络和子网。","target":"terraform-azure"},
+  {"id":"audit-en","query":"Audit the checkout journey for keyboard and screen reader accessibility against WCAG.","target":"accessibility-compliance-accessibility-audit"},
+  {"id":"audit-zh","query":"替我检查结账页用键盘和读屏器能不能走完，把无障碍问题按标准列出来。","target":"accessibility-compliance-accessibility-audit"},
+  {"id":"csv-en","query":"Give me a UTF-8 CSV template using my confirmed field list for a manual export.","target":"csv-manual-export"},
+  {"id":"csv-zh","query":"按我确认过的字段顺序做一份手工导出的逗号分隔模板，中文打开要正常。","target":"csv-manual-export"}
+]

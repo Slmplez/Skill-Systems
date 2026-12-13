@@ -1,0 +1,4624 @@
+{
+  "model": "edge",
+  "corpusSha256": "afee4d08dabd1f1e76e6bdcb78d94fc218167719197fe79530480893fc45da5f",
+  "catalog": 3089,
+  "questionsSha256": "c175153442bcce7f4e1940541285f3c777b01ef9d1c60b6533454fbbc2883b3e",
+  "queries": 112,
+  "neutral": 76,
+  "metrics": {
+    "literal": {
+      "hit1": 0,
+      "hit5": 0,
+      "mrr5": 0,
+      "firstByLanguage": {
+        "zh": 0,
+        "en": 0
+      },
+      "firstByDomain": {
+        "cloud": 0,
+        "sdk": 0,
+        "development": 0,
+        "operations": 0
+      },
+      "perfectGroups": 0,
+      "negativeWithHits": 0,
+      "exactFirst": 7
+    },
+    "hybrid": {
+      "hit1": 21,
+      "hit5": 47,
+      "mrr5": 0.356060606060606,
+      "firstByLanguage": {
+        "zh": 10,
+        "en": 11
+      },
+      "firstByDomain": {
+        "cloud": 3,
+        "sdk": 6,
+        "development": 7,
+        "operations": 5
+      },
+      "perfectGroups": 0,
+      "negativeWithHits": 0,
+      "exactFirst": 8
+    },
+    "appended": {
+      "hit1": 54,
+      "hit5": 70,
+      "mrr5": 0.6901515151515153,
+      "firstByLanguage": {
+        "zh": 19,
+        "en": 35
+      },
+      "firstByDomain": {
+        "cloud": 7,
+        "sdk": 11,
+        "development": 15,
+        "operations": 21
+      },
+      "perfectGroups": 3,
+      "negativeWithHits": 0,
+      "exactFirst": 2
+    },
+    "classic": {
+      "hit1": 38,
+      "hit5": 51,
+      "mrr5": 0.47727272727272735,
+      "firstByLanguage": {
+        "zh": 18,
+        "en": 20
+      },
+      "firstByDomain": {
+        "cloud": 5,
+        "sdk": 13,
+        "development": 13,
+        "operations": 7
+      },
+      "perfectGroups": 6,
+      "negativeWithHits": 0,
+      "exactFirst": 8
+    },
+    "semantic": {
+      "hit1": 59,
+      "hit5": 64,
+      "mrr5": 0.6897727272727273,
+      "firstByLanguage": {
+        "zh": 28,
+        "en": 31
+      },
+      "firstByDomain": {
+        "cloud": 7,
+        "sdk": 14,
+        "development": 20,
+        "operations": 18
+      },
+      "perfectGroups": 12,
+      "negativeWithHits": 0,
+      "exactFirst": 8
+    }
+  },
+  "results": [
+    {
+      "group": 0,
+      "kind": "task",
+      "domain": "cloud",
+      "language": "zh",
+      "query": "给一批虚拟机准备可重复使用的镜像或模板，并让同组实例自动扩容。",
+      "context": "AWS",
+      "gold": "skill://bench/aws-ec2/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/emergency-card/SKILL.md",
+        "skill://bench/robius-widget-patterns/SKILL.md",
+        "skill://bench/health-trend-analyzer/SKILL.md",
+        "skill://bench/remotion-create/SKILL.md",
+        "skill://bench/fact-check-x-unified/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/emergency-card/SKILL.md",
+        "skill://bench/robius-widget-patterns/SKILL.md",
+        "skill://bench/health-trend-analyzer/SKILL.md",
+        "skill://bench/composition-patterns/SKILL.md",
+        "skill://bench/fact-check-x-unified/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/emergency-card/SKILL.md",
+        "skill://bench/robius-widget-patterns/SKILL.md",
+        "skill://bench/health-trend-analyzer/SKILL.md",
+        "skill://bench/remotion-create/SKILL.md",
+        "skill://bench/fact-check-x-unified/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/aws-vpc/SKILL.md",
+        "skill://bench/terraform-aws-modules/SKILL.md",
+        "skill://bench/aws-ec2/SKILL.md",
+        "skill://bench/cloudformation/SKILL.md",
+        "skill://bench/aws-cost-cleanup/SKILL.md"
+      ]
+    },
+    {
+      "group": 0,
+      "kind": "task",
+      "domain": "cloud",
+      "language": "en",
+      "query": "Prepare reusable machine images or templates and scale a group of virtual machines automatically.",
+      "context": "AWS",
+      "gold": "skill://bench/aws-ec2/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/azure-vms/SKILL.md",
+        "skill://bench/cc-skill-continuous-learning/SKILL.md",
+        "skill://bench/gcp-compute/SKILL.md",
+        "skill://bench/app-builder/templates/SKILL.md",
+        "skill://bench/terraform-infrastructure/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/aws-ec2/SKILL.md",
+        "skill://bench/azure-vms/SKILL.md",
+        "skill://bench/aws-vpc/SKILL.md",
+        "skill://bench/aws-cost-cleanup/SKILL.md",
+        "skill://bench/terraform-aws-modules/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/azure-vms/SKILL.md",
+        "skill://bench/cc-skill-continuous-learning/SKILL.md",
+        "skill://bench/gcp-compute/SKILL.md",
+        "skill://bench/app-builder/templates/SKILL.md",
+        "skill://bench/terraform-infrastructure/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/aws-ec2/SKILL.md",
+        "skill://bench/aws-cost-cleanup/SKILL.md",
+        "skill://bench/azure-vms/SKILL.md",
+        "skill://bench/aws-vpc/SKILL.md",
+        "skill://bench/terraform-aws-modules/SKILL.md"
+      ]
+    },
+    {
+      "group": 0,
+      "kind": "task",
+      "domain": "cloud",
+      "language": "zh",
+      "query": "给一批虚拟机准备可重复使用的镜像或模板，并让同组实例自动扩容。",
+      "context": "Google Cloud",
+      "gold": "skill://bench/gcp-compute/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/emergency-card/SKILL.md",
+        "skill://bench/robius-widget-patterns/SKILL.md",
+        "skill://bench/health-trend-analyzer/SKILL.md",
+        "skill://bench/remotion-create/SKILL.md",
+        "skill://bench/fact-check-x-unified/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/emergency-card/SKILL.md",
+        "skill://bench/robius-widget-patterns/SKILL.md",
+        "skill://bench/health-trend-analyzer/SKILL.md",
+        "skill://bench/composition-patterns/SKILL.md",
+        "skill://bench/app-builder/templates/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/emergency-card/SKILL.md",
+        "skill://bench/robius-widget-patterns/SKILL.md",
+        "skill://bench/health-trend-analyzer/SKILL.md",
+        "skill://bench/remotion-create/SKILL.md",
+        "skill://bench/fact-check-x-unified/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/terraform-gcp/SKILL.md",
+        "skill://bench/gcp-compute/SKILL.md",
+        "skill://bench/gcp-networking/SKILL.md",
+        "skill://bench/remotion-create/SKILL.md",
+        "skill://bench/cloud-penetration-testing/SKILL.md"
+      ]
+    },
+    {
+      "group": 0,
+      "kind": "task",
+      "domain": "cloud",
+      "language": "en",
+      "query": "Prepare reusable machine images or templates and scale a group of virtual machines automatically.",
+      "context": "Google Cloud",
+      "gold": "skill://bench/gcp-compute/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/azure-vms/SKILL.md",
+        "skill://bench/cc-skill-continuous-learning/SKILL.md",
+        "skill://bench/gcp-compute/SKILL.md",
+        "skill://bench/app-builder/templates/SKILL.md",
+        "skill://bench/terraform-infrastructure/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/azure-vms/SKILL.md",
+        "skill://bench/gcp-compute/SKILL.md",
+        "skill://bench/terraform-infrastructure/SKILL.md",
+        "skill://bench/cc-skill-continuous-learning/SKILL.md",
+        "skill://bench/google-code-review/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/azure-vms/SKILL.md",
+        "skill://bench/terraform-infrastructure/SKILL.md",
+        "skill://bench/cc-skill-continuous-learning/SKILL.md",
+        "skill://bench/gcp-compute/SKILL.md",
+        "skill://bench/app-builder/templates/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/gcp-compute/SKILL.md",
+        "skill://bench/azure-vms/SKILL.md",
+        "skill://bench/terraform-infrastructure/SKILL.md",
+        "skill://bench/terraform-gcp/SKILL.md",
+        "skill://bench/kubernetes-ops/SKILL.md"
+      ]
+    },
+    {
+      "group": 1,
+      "kind": "task",
+      "domain": "cloud",
+      "language": "zh",
+      "query": "设计一个隔离的云上网络，规划私有子网和进出流量规则。",
+      "context": "Amazon Web Services",
+      "gold": "skill://bench/aws-vpc/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/gcp-networking/SKILL.md",
+        "skill://bench/network-engineer/SKILL.md",
+        "skill://bench/vpn-setup/SKILL.md",
+        "skill://bench/azure-networking/SKILL.md",
+        "skill://bench/aws-vpc/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/gcp-networking/SKILL.md",
+        "skill://bench/aws-vpc/SKILL.md",
+        "skill://bench/network-engineer/SKILL.md",
+        "skill://bench/azure-networking/SKILL.md",
+        "skill://bench/hybrid-cloud-architect/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/gcp-networking/SKILL.md",
+        "skill://bench/network-engineer/SKILL.md",
+        "skill://bench/vpn-setup/SKILL.md",
+        "skill://bench/azure-networking/SKILL.md",
+        "skill://bench/aws-vpc/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/gcp-networking/SKILL.md",
+        "skill://bench/network-engineer/SKILL.md",
+        "skill://bench/aws-vpc/SKILL.md",
+        "skill://bench/cloud-penetration-testing/SKILL.md",
+        "skill://bench/azure-networking/SKILL.md"
+      ]
+    },
+    {
+      "group": 1,
+      "kind": "task",
+      "domain": "cloud",
+      "language": "en",
+      "query": "Plan a private virtual cloud with isolated subnets and rules for inbound and outbound traffic.",
+      "context": "Amazon Web Services",
+      "gold": "skill://bench/aws-vpc/SKILL.md",
+      "literal": [],
+      "hybrid": [],
+      "appended": [
+        "skill://bench/gcp-networking/SKILL.md",
+        "skill://bench/cloud-penetration-testing/SKILL.md",
+        "skill://bench/hybrid-cloud-architect/SKILL.md",
+        "skill://bench/aws-vpc/SKILL.md",
+        "skill://bench/pangolinfo-amazon-data-research/SKILL.md"
+      ],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "group": 1,
+      "kind": "task",
+      "domain": "cloud",
+      "language": "zh",
+      "query": "设计一个隔离的云上网络，规划私有子网和进出流量规则。",
+      "context": "GCP",
+      "gold": "skill://bench/gcp-networking/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/gcp-networking/SKILL.md",
+        "skill://bench/network-engineer/SKILL.md",
+        "skill://bench/vpn-setup/SKILL.md",
+        "skill://bench/azure-networking/SKILL.md",
+        "skill://bench/aws-vpc/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/gcp-networking/SKILL.md",
+        "skill://bench/aws-vpc/SKILL.md",
+        "skill://bench/azure-networking/SKILL.md",
+        "skill://bench/network-engineer/SKILL.md",
+        "skill://bench/hybrid-cloud-architect/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/gcp-networking/SKILL.md",
+        "skill://bench/network-engineer/SKILL.md",
+        "skill://bench/vpn-setup/SKILL.md",
+        "skill://bench/hybrid-cloud-architect/SKILL.md",
+        "skill://bench/azure-networking/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/gcp-networking/SKILL.md",
+        "skill://bench/multi-cloud-architecture/SKILL.md",
+        "skill://bench/network-engineer/SKILL.md",
+        "skill://bench/hybrid-cloud-architect/SKILL.md",
+        "skill://bench/terraform-gcp/SKILL.md"
+      ]
+    },
+    {
+      "group": 1,
+      "kind": "task",
+      "domain": "cloud",
+      "language": "en",
+      "query": "Plan a private virtual cloud with isolated subnets and rules for inbound and outbound traffic.",
+      "context": "GCP",
+      "gold": "skill://bench/gcp-networking/SKILL.md",
+      "literal": [],
+      "hybrid": [],
+      "appended": [
+        "skill://bench/gcp-networking/SKILL.md",
+        "skill://bench/hybrid-cloud-architect/SKILL.md",
+        "skill://bench/gcp-cloud-sql/SKILL.md",
+        "skill://bench/gcp-cloud-run/SKILL.md",
+        "skill://bench/aws-vpc/SKILL.md"
+      ],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "group": 2,
+      "kind": "task",
+      "domain": "cloud",
+      "language": "zh",
+      "query": "想追溯谁改了云资源，如何集中收集审计事件并分析记录？",
+      "context": "AWS",
+      "gold": "skill://bench/aws-cloudtrail/SKILL.md",
+      "literal": [],
+      "hybrid": [],
+      "appended": [],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "group": 2,
+      "kind": "task",
+      "domain": "cloud",
+      "language": "en",
+      "query": "Collect cloud audit events centrally so we can analyze who changed each resource.",
+      "context": "AWS",
+      "gold": "skill://bench/aws-cloudtrail/SKILL.md",
+      "literal": [],
+      "hybrid": [],
+      "appended": [],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "group": 2,
+      "kind": "task",
+      "domain": "cloud",
+      "language": "zh",
+      "query": "想追溯谁改了云资源，如何集中收集审计事件并分析记录？",
+      "context": "GCP",
+      "gold": "skill://bench/gcp-audit-logs/SKILL.md",
+      "literal": [],
+      "hybrid": [],
+      "appended": [],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "group": 2,
+      "kind": "task",
+      "domain": "cloud",
+      "language": "en",
+      "query": "Collect cloud audit events centrally so we can analyze who changed each resource.",
+      "context": "GCP",
+      "gold": "skill://bench/gcp-audit-logs/SKILL.md",
+      "literal": [],
+      "hybrid": [],
+      "appended": [
+        "skill://bench/gcp-audit-logs/SKILL.md",
+        "skill://bench/gcp-cloud-run/SKILL.md",
+        "skill://bench/terraform-gcp/SKILL.md",
+        "skill://bench/database-cloud-optimization-cost-optimize/SKILL.md",
+        "skill://bench/cloud-iam-deep/SKILL.md"
+      ],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "group": 3,
+      "kind": "task",
+      "domain": "cloud",
+      "language": "zh",
+      "query": "给托管的 Kubernetes 集群增加一组节点，配置集群网络。",
+      "context": "Azure",
+      "gold": "skill://bench/azure-aks/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/azure-aks/SKILL.md",
+        "skill://bench/gcp-gke/SKILL.md",
+        "skill://bench/kubernetes-ops/SKILL.md",
+        "skill://bench/gpu-kubernetes-operations/SKILL.md",
+        "skill://bench/kubernetes-hardening/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/azure-aks/SKILL.md",
+        "skill://bench/gcp-gke/SKILL.md",
+        "skill://bench/kubernetes-ops/SKILL.md",
+        "skill://bench/kubernetes-hardening/SKILL.md",
+        "skill://bench/gpu-kubernetes-operations/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/azure-aks/SKILL.md",
+        "skill://bench/gcp-gke/SKILL.md",
+        "skill://bench/kubernetes-ops/SKILL.md",
+        "skill://bench/gpu-kubernetes-operations/SKILL.md",
+        "skill://bench/kubernetes-hardening/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/azure-aks/SKILL.md",
+        "skill://bench/gcp-gke/SKILL.md",
+        "skill://bench/azure-networking/SKILL.md",
+        "skill://bench/kubernetes-ops/SKILL.md",
+        "skill://bench/openshift/SKILL.md"
+      ]
+    },
+    {
+      "group": 3,
+      "kind": "task",
+      "domain": "cloud",
+      "language": "en",
+      "query": "Set up another node pool and networking for our managed Kubernetes cluster.",
+      "context": "Azure",
+      "gold": "skill://bench/azure-aks/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/azure-aks/SKILL.md",
+        "skill://bench/gcp-gke/SKILL.md",
+        "skill://bench/gpu-kubernetes-operations/SKILL.md",
+        "skill://bench/web3-transaction-relayer-pool/SKILL.md",
+        "skill://bench/kubestellar-console/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/azure-aks/SKILL.md",
+        "skill://bench/gcp-gke/SKILL.md",
+        "skill://bench/azure-vms/SKILL.md",
+        "skill://bench/gpu-kubernetes-operations/SKILL.md",
+        "skill://bench/azure-compute-batch-java/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/azure-aks/SKILL.md",
+        "skill://bench/gcp-gke/SKILL.md",
+        "skill://bench/gpu-kubernetes-operations/SKILL.md",
+        "skill://bench/azure-vms/SKILL.md",
+        "skill://bench/web3-transaction-relayer-pool/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/azure-aks/SKILL.md",
+        "skill://bench/gcp-gke/SKILL.md",
+        "skill://bench/azure-vms/SKILL.md",
+        "skill://bench/azure-compute-batch-java/SKILL.md",
+        "skill://bench/azure-networking/SKILL.md"
+      ]
+    },
+    {
+      "group": 3,
+      "kind": "task",
+      "domain": "cloud",
+      "language": "zh",
+      "query": "给托管的 Kubernetes 集群增加一组节点，配置集群网络。",
+      "context": "Google Cloud",
+      "gold": "skill://bench/gcp-gke/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/azure-aks/SKILL.md",
+        "skill://bench/gcp-gke/SKILL.md",
+        "skill://bench/kubernetes-ops/SKILL.md",
+        "skill://bench/gpu-kubernetes-operations/SKILL.md",
+        "skill://bench/kubernetes-hardening/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/azure-aks/SKILL.md",
+        "skill://bench/gcp-gke/SKILL.md",
+        "skill://bench/kubernetes-ops/SKILL.md",
+        "skill://bench/gpu-kubernetes-operations/SKILL.md",
+        "skill://bench/kubernetes-hardening/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/gcp-gke/SKILL.md",
+        "skill://bench/azure-aks/SKILL.md",
+        "skill://bench/kubernetes-ops/SKILL.md",
+        "skill://bench/gpu-kubernetes-operations/SKILL.md",
+        "skill://bench/kubernetes-hardening/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/gcp-gke/SKILL.md",
+        "skill://bench/azure-aks/SKILL.md",
+        "skill://bench/terraform-gcp/SKILL.md",
+        "skill://bench/gcp-cloud-functions/SKILL.md",
+        "skill://bench/gcp-secret-manager/SKILL.md"
+      ]
+    },
+    {
+      "group": 3,
+      "kind": "task",
+      "domain": "cloud",
+      "language": "en",
+      "query": "Set up another node pool and networking for our managed Kubernetes cluster.",
+      "context": "Google Cloud",
+      "gold": "skill://bench/gcp-gke/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/azure-aks/SKILL.md",
+        "skill://bench/gcp-gke/SKILL.md",
+        "skill://bench/gpu-kubernetes-operations/SKILL.md",
+        "skill://bench/web3-transaction-relayer-pool/SKILL.md",
+        "skill://bench/kubestellar-console/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/gcp-gke/SKILL.md",
+        "skill://bench/azure-aks/SKILL.md",
+        "skill://bench/gpu-kubernetes-operations/SKILL.md",
+        "skill://bench/cloud-k8s/SKILL.md",
+        "skill://bench/gcp-networking/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/gcp-gke/SKILL.md",
+        "skill://bench/azure-aks/SKILL.md",
+        "skill://bench/gpu-kubernetes-operations/SKILL.md",
+        "skill://bench/web3-transaction-relayer-pool/SKILL.md",
+        "skill://bench/kubestellar-console/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/gcp-gke/SKILL.md",
+        "skill://bench/azure-aks/SKILL.md",
+        "skill://bench/kubernetes-ops/SKILL.md",
+        "skill://bench/gcp-networking/SKILL.md",
+        "skill://bench/gpu-kubernetes-operations/SKILL.md"
+      ]
+    },
+    {
+      "group": 4,
+      "kind": "task",
+      "domain": "sdk",
+      "language": "zh",
+      "query": "用 Azure Event Hubs 的客户端持续写入遥测事件并在另一端消费。",
+      "context": "Rust",
+      "gold": "skill://bench/azure-eventhub-rust/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/azure-eventhub-dotnet/SKILL.md",
+        "skill://bench/azure-eventhub-rust/SKILL.md",
+        "skill://bench/azure-eventhub-py/SKILL.md",
+        "skill://bench/azure-eventhub-java/SKILL.md",
+        "skill://bench/robius-matrix-integration/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/azure-eventhub-rust/SKILL.md",
+        "skill://bench/azure-eventhub-dotnet/SKILL.md",
+        "skill://bench/azure-eventhub-py/SKILL.md",
+        "skill://bench/azure-eventhub-java/SKILL.md",
+        "skill://bench/azure-eventhub-ts/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/azure-eventhub-rust/SKILL.md",
+        "skill://bench/azure-eventhub-dotnet/SKILL.md",
+        "skill://bench/azure-eventhub-py/SKILL.md",
+        "skill://bench/azure-eventhub-java/SKILL.md",
+        "skill://bench/robius-matrix-integration/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/azure-eventhub-rust/SKILL.md",
+        "skill://bench/azure-servicebus-rust/SKILL.md",
+        "skill://bench/azure-storage-queue-rust/SKILL.md",
+        "skill://bench/azure-eventhub-dotnet/SKILL.md",
+        "skill://bench/azure-eventhub-py/SKILL.md"
+      ]
+    },
+    {
+      "group": 4,
+      "kind": "task",
+      "domain": "sdk",
+      "language": "en",
+      "query": "Stream telemetry through Azure Event Hubs and receive it in a separate consumer.",
+      "context": "Rust",
+      "gold": "skill://bench/azure-eventhub-rust/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/azure-eventhub-py/SKILL.md",
+        "skill://bench/azure-eventhub-dotnet/SKILL.md",
+        "skill://bench/azure-eventhub-rust/SKILL.md",
+        "skill://bench/azure-eventhub-java/SKILL.md",
+        "skill://bench/azure-eventhub-ts/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/azure-eventhub-rust/SKILL.md",
+        "skill://bench/azure-eventhub-py/SKILL.md",
+        "skill://bench/azure-storage-queue-rust/SKILL.md",
+        "skill://bench/azure-eventhub-dotnet/SKILL.md",
+        "skill://bench/azure-servicebus-rust/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/azure-eventhub-py/SKILL.md",
+        "skill://bench/azure-eventhub-rust/SKILL.md",
+        "skill://bench/azure-eventhub-dotnet/SKILL.md",
+        "skill://bench/azure-eventhub-java/SKILL.md",
+        "skill://bench/azure-eventhub-ts/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/azure-eventhub-rust/SKILL.md",
+        "skill://bench/azure-storage-queue-rust/SKILL.md",
+        "skill://bench/azure-servicebus-rust/SKILL.md",
+        "skill://bench/azure-eventhub-py/SKILL.md",
+        "skill://bench/azure-eventhub-dotnet/SKILL.md"
+      ]
+    },
+    {
+      "group": 4,
+      "kind": "task",
+      "domain": "sdk",
+      "language": "zh",
+      "query": "用 Azure Event Hubs 的客户端持续写入遥测事件并在另一端消费。",
+      "context": "TypeScript",
+      "gold": "skill://bench/azure-eventhub-ts/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/azure-eventhub-dotnet/SKILL.md",
+        "skill://bench/azure-eventhub-rust/SKILL.md",
+        "skill://bench/azure-eventhub-py/SKILL.md",
+        "skill://bench/azure-eventhub-java/SKILL.md",
+        "skill://bench/robius-matrix-integration/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/azure-eventhub-dotnet/SKILL.md",
+        "skill://bench/azure-eventhub-rust/SKILL.md",
+        "skill://bench/azure-eventhub-py/SKILL.md",
+        "skill://bench/azure-eventhub-java/SKILL.md",
+        "skill://bench/robius-matrix-integration/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/azure-eventhub-dotnet/SKILL.md",
+        "skill://bench/azure-eventhub-rust/SKILL.md",
+        "skill://bench/azure-eventhub-py/SKILL.md",
+        "skill://bench/azure-eventhub-java/SKILL.md",
+        "skill://bench/robius-matrix-integration/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/azure-eventhub-dotnet/SKILL.md",
+        "skill://bench/azure-eventhub-rust/SKILL.md",
+        "skill://bench/azure-storage-queue-ts/SKILL.md",
+        "skill://bench/azure-eventhub-py/SKILL.md",
+        "skill://bench/azure-eventhub-ts/SKILL.md"
+      ]
+    },
+    {
+      "group": 4,
+      "kind": "task",
+      "domain": "sdk",
+      "language": "en",
+      "query": "Stream telemetry through Azure Event Hubs and receive it in a separate consumer.",
+      "context": "TypeScript",
+      "gold": "skill://bench/azure-eventhub-ts/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/azure-eventhub-py/SKILL.md",
+        "skill://bench/azure-eventhub-dotnet/SKILL.md",
+        "skill://bench/azure-eventhub-rust/SKILL.md",
+        "skill://bench/azure-eventhub-java/SKILL.md",
+        "skill://bench/azure-eventhub-ts/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/azure-eventhub-py/SKILL.md",
+        "skill://bench/azure-eventhub-dotnet/SKILL.md",
+        "skill://bench/azure-eventhub-rust/SKILL.md",
+        "skill://bench/azure-eventhub-java/SKILL.md",
+        "skill://bench/azure-eventhub-ts/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/azure-eventhub-py/SKILL.md",
+        "skill://bench/azure-eventhub-dotnet/SKILL.md",
+        "skill://bench/azure-eventhub-rust/SKILL.md",
+        "skill://bench/azure-eventhub-java/SKILL.md",
+        "skill://bench/azure-eventhub-ts/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/azure-eventhub-py/SKILL.md",
+        "skill://bench/azure-eventhub-dotnet/SKILL.md",
+        "skill://bench/azure-eventhub-ts/SKILL.md",
+        "skill://bench/azure-eventhub-rust/SKILL.md",
+        "skill://bench/azure-eventhub-java/SKILL.md"
+      ]
+    },
+    {
+      "group": 5,
+      "kind": "task",
+      "domain": "sdk",
+      "language": "zh",
+      "query": "用 Azure Queue Storage 把耗时任务分发给后台进程，处理完再删除消息。",
+      "context": "Python",
+      "gold": "skill://bench/azure-storage-queue-py/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/azure-storage-queue-py/SKILL.md",
+        "skill://bench/azure-storage-queue-ts/SKILL.md",
+        "skill://bench/azure-storage-queue-rust/SKILL.md",
+        "skill://bench/azure-servicebus-ts/SKILL.md",
+        "skill://bench/azure-servicebus-rust/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/azure-storage-queue-py/SKILL.md",
+        "skill://bench/azure-storage-queue-ts/SKILL.md",
+        "skill://bench/azure-storage-queue-rust/SKILL.md",
+        "skill://bench/azure-servicebus-py/SKILL.md",
+        "skill://bench/azure-servicebus-ts/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/azure-storage-queue-py/SKILL.md",
+        "skill://bench/azure-storage-queue-ts/SKILL.md",
+        "skill://bench/azure-storage-queue-rust/SKILL.md",
+        "skill://bench/azure-servicebus-py/SKILL.md",
+        "skill://bench/azure-servicebus-ts/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/azure-storage-queue-py/SKILL.md",
+        "skill://bench/azure-servicebus-py/SKILL.md",
+        "skill://bench/azure-storage-queue-ts/SKILL.md",
+        "skill://bench/azure-messaging-webpubsubservice-py/SKILL.md",
+        "skill://bench/azure-storage-queue-rust/SKILL.md"
+      ]
+    },
+    {
+      "group": 5,
+      "kind": "task",
+      "domain": "sdk",
+      "language": "en",
+      "query": "Use Azure Queue Storage to dispatch work to background processes and delete each completed message.",
+      "context": "Python",
+      "gold": "skill://bench/azure-storage-queue-py/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/azure-storage-queue-ts/SKILL.md",
+        "skill://bench/azure-storage-queue-py/SKILL.md",
+        "skill://bench/azure-storage-queue-rust/SKILL.md",
+        "skill://bench/azure-servicebus-rust/SKILL.md",
+        "skill://bench/azure-storage-blob-ts/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/azure-storage-queue-py/SKILL.md",
+        "skill://bench/azure-storage-queue-ts/SKILL.md",
+        "skill://bench/azure-storage-queue-rust/SKILL.md",
+        "skill://bench/azure-servicebus-py/SKILL.md",
+        "skill://bench/azure-storage-blob-py/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/azure-storage-queue-py/SKILL.md",
+        "skill://bench/azure-storage-queue-ts/SKILL.md",
+        "skill://bench/azure-storage-queue-rust/SKILL.md",
+        "skill://bench/azure-storage-blob-py/SKILL.md",
+        "skill://bench/azure-servicebus-py/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/azure-storage-queue-py/SKILL.md",
+        "skill://bench/azure-servicebus-py/SKILL.md",
+        "skill://bench/azure-storage-blob-py/SKILL.md",
+        "skill://bench/azure-storage-queue-ts/SKILL.md",
+        "skill://bench/azure-storage-file-share-py/SKILL.md"
+      ]
+    },
+    {
+      "group": 5,
+      "kind": "task",
+      "domain": "sdk",
+      "language": "zh",
+      "query": "用 Azure Queue Storage 把耗时任务分发给后台进程，处理完再删除消息。",
+      "context": "TypeScript",
+      "gold": "skill://bench/azure-storage-queue-ts/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/azure-storage-queue-py/SKILL.md",
+        "skill://bench/azure-storage-queue-ts/SKILL.md",
+        "skill://bench/azure-storage-queue-rust/SKILL.md",
+        "skill://bench/azure-servicebus-ts/SKILL.md",
+        "skill://bench/azure-servicebus-rust/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/azure-storage-queue-ts/SKILL.md",
+        "skill://bench/azure-storage-queue-py/SKILL.md",
+        "skill://bench/azure-storage-queue-rust/SKILL.md",
+        "skill://bench/azure-servicebus-ts/SKILL.md",
+        "skill://bench/azure-servicebus-rust/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/azure-storage-queue-ts/SKILL.md",
+        "skill://bench/azure-storage-queue-py/SKILL.md",
+        "skill://bench/azure-storage-queue-rust/SKILL.md",
+        "skill://bench/azure-storage-blob-ts/SKILL.md",
+        "skill://bench/azure-servicebus-ts/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/azure-storage-queue-ts/SKILL.md",
+        "skill://bench/azure-storage-queue-py/SKILL.md",
+        "skill://bench/azure-storage-blob-ts/SKILL.md",
+        "skill://bench/azure-storage-file-share-ts/SKILL.md",
+        "skill://bench/azure-servicebus-ts/SKILL.md"
+      ]
+    },
+    {
+      "group": 5,
+      "kind": "task",
+      "domain": "sdk",
+      "language": "en",
+      "query": "Use Azure Queue Storage to dispatch work to background processes and delete each completed message.",
+      "context": "TypeScript",
+      "gold": "skill://bench/azure-storage-queue-ts/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/azure-storage-queue-ts/SKILL.md",
+        "skill://bench/azure-storage-queue-py/SKILL.md",
+        "skill://bench/azure-storage-queue-rust/SKILL.md",
+        "skill://bench/azure-servicebus-rust/SKILL.md",
+        "skill://bench/azure-storage-blob-ts/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/azure-storage-queue-ts/SKILL.md",
+        "skill://bench/azure-storage-queue-rust/SKILL.md",
+        "skill://bench/azure-storage-queue-py/SKILL.md",
+        "skill://bench/azure-storage-blob-ts/SKILL.md",
+        "skill://bench/azure-servicebus-rust/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/azure-storage-queue-ts/SKILL.md",
+        "skill://bench/azure-storage-queue-py/SKILL.md",
+        "skill://bench/azure-storage-queue-rust/SKILL.md",
+        "skill://bench/azure-storage-blob-ts/SKILL.md",
+        "skill://bench/azure-servicebus-rust/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/azure-storage-queue-ts/SKILL.md",
+        "skill://bench/azure-storage-blob-ts/SKILL.md",
+        "skill://bench/azure-storage-queue-py/SKILL.md",
+        "skill://bench/azure-storage-file-share-ts/SKILL.md",
+        "skill://bench/azure-storage-queue-rust/SKILL.md"
+      ]
+    },
+    {
+      "group": 6,
+      "kind": "task",
+      "domain": "sdk",
+      "language": "zh",
+      "query": "用 Azure AI Content Safety 客户端审核用户提交的文字。",
+      "context": "Java",
+      "gold": "skill://bench/azure-ai-contentsafety-java/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/azure-ai-contentsafety-py/SKILL.md",
+        "skill://bench/azure-ai-contentsafety-java/SKILL.md",
+        "skill://bench/azure-ai-translation-text-py/SKILL.md",
+        "skill://bench/ai-content-detector/SKILL.md",
+        "skill://bench/azure-ai-contentsafety-ts/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/azure-ai-contentsafety-py/SKILL.md",
+        "skill://bench/azure-ai-contentsafety-java/SKILL.md",
+        "skill://bench/ai-content-detector/SKILL.md",
+        "skill://bench/azure-ai-translation-text-py/SKILL.md",
+        "skill://bench/ai-content-improver/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/azure-ai-contentsafety-java/SKILL.md",
+        "skill://bench/azure-ai-contentsafety-py/SKILL.md",
+        "skill://bench/azure-ai-translation-text-py/SKILL.md",
+        "skill://bench/ai-content-detector/SKILL.md",
+        "skill://bench/azure-ai-contentsafety-ts/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/azure-ai-contentsafety-java/SKILL.md",
+        "skill://bench/azure-ai-formrecognizer-java/SKILL.md",
+        "skill://bench/azure-communication-common-java/SKILL.md",
+        "skill://bench/ai-content-detector/SKILL.md",
+        "skill://bench/azure-ai-contentsafety-py/SKILL.md"
+      ]
+    },
+    {
+      "group": 6,
+      "kind": "task",
+      "domain": "sdk",
+      "language": "en",
+      "query": "Moderate user-submitted text through the Azure AI Content Safety client library.",
+      "context": "Java",
+      "gold": "skill://bench/azure-ai-contentsafety-java/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/azure-ai-contentsafety-py/SKILL.md",
+        "skill://bench/azure-ai-contentsafety-java/SKILL.md",
+        "skill://bench/azure-ai-translation-ts/SKILL.md",
+        "skill://bench/azure-ai-translation-text-py/SKILL.md",
+        "skill://bench/azure-ai-contentsafety-ts/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/azure-ai-contentsafety-java/SKILL.md",
+        "skill://bench/azure-ai-contentsafety-py/SKILL.md",
+        "skill://bench/azure-ai-translation-ts/SKILL.md",
+        "skill://bench/azure-ai-vision-imageanalysis-java/SKILL.md",
+        "skill://bench/azure-ai-contentsafety-ts/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/azure-ai-contentsafety-java/SKILL.md",
+        "skill://bench/azure-ai-contentsafety-py/SKILL.md",
+        "skill://bench/azure-ai-translation-ts/SKILL.md",
+        "skill://bench/azure-ai-translation-text-py/SKILL.md",
+        "skill://bench/azure-ai-contentsafety-ts/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/azure-ai-contentsafety-java/SKILL.md",
+        "skill://bench/azure-ai-contentsafety-py/SKILL.md",
+        "skill://bench/azure-ai-formrecognizer-java/SKILL.md",
+        "skill://bench/azure-ai-agents-persistent-java/SKILL.md",
+        "skill://bench/azure-communication-common-java/SKILL.md"
+      ]
+    },
+    {
+      "group": 6,
+      "kind": "task",
+      "domain": "sdk",
+      "language": "zh",
+      "query": "用 Azure AI Content Safety 客户端审核用户提交的文字。",
+      "context": "Python",
+      "gold": "skill://bench/azure-ai-contentsafety-py/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/azure-ai-contentsafety-py/SKILL.md",
+        "skill://bench/azure-ai-contentsafety-java/SKILL.md",
+        "skill://bench/azure-ai-translation-text-py/SKILL.md",
+        "skill://bench/ai-content-detector/SKILL.md",
+        "skill://bench/azure-ai-contentsafety-ts/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/azure-ai-contentsafety-py/SKILL.md",
+        "skill://bench/azure-ai-contentsafety-java/SKILL.md",
+        "skill://bench/azure-ai-contentunderstanding-py/SKILL.md",
+        "skill://bench/azure-ai-translation-text-py/SKILL.md",
+        "skill://bench/ai-content-detector/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/azure-ai-contentsafety-py/SKILL.md",
+        "skill://bench/azure-ai-contentsafety-java/SKILL.md",
+        "skill://bench/azure-ai-contentunderstanding-py/SKILL.md",
+        "skill://bench/azure-ai-translation-text-py/SKILL.md",
+        "skill://bench/ai-content-detector/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/azure-ai-contentsafety-py/SKILL.md",
+        "skill://bench/azure-ai-contentunderstanding-py/SKILL.md",
+        "skill://bench/ai-content-detector/SKILL.md",
+        "skill://bench/azure-ai-contentsafety-java/SKILL.md",
+        "skill://bench/azure-ai-translation-text-py/SKILL.md"
+      ]
+    },
+    {
+      "group": 6,
+      "kind": "task",
+      "domain": "sdk",
+      "language": "en",
+      "query": "Moderate user-submitted text through the Azure AI Content Safety client library.",
+      "context": "Python",
+      "gold": "skill://bench/azure-ai-contentsafety-py/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/azure-ai-contentsafety-py/SKILL.md",
+        "skill://bench/azure-ai-contentsafety-java/SKILL.md",
+        "skill://bench/azure-ai-translation-ts/SKILL.md",
+        "skill://bench/azure-ai-translation-text-py/SKILL.md",
+        "skill://bench/azure-ai-contentsafety-ts/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/azure-ai-contentsafety-py/SKILL.md",
+        "skill://bench/azure-ai-contentsafety-java/SKILL.md",
+        "skill://bench/azure-ai-translation-text-py/SKILL.md",
+        "skill://bench/azure-ai-translation-ts/SKILL.md",
+        "skill://bench/azure-ai-contentunderstanding-py/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/azure-ai-contentsafety-py/SKILL.md",
+        "skill://bench/azure-ai-contentsafety-java/SKILL.md",
+        "skill://bench/azure-ai-translation-ts/SKILL.md",
+        "skill://bench/azure-ai-translation-text-py/SKILL.md",
+        "skill://bench/azure-ai-contentsafety-ts/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/azure-ai-contentsafety-py/SKILL.md",
+        "skill://bench/azure-ai-contentsafety-java/SKILL.md",
+        "skill://bench/azure-ai-contentunderstanding-py/SKILL.md",
+        "skill://bench/ai-content-detector/SKILL.md",
+        "skill://bench/ai-content-improver/SKILL.md"
+      ]
+    },
+    {
+      "group": 7,
+      "kind": "task",
+      "domain": "sdk",
+      "language": "zh",
+      "query": "从程序里向 Azure Monitor 的日志工作区提交 Kusto 查询并读取指标。",
+      "context": "Java",
+      "gold": "skill://bench/azure-monitor-query-java/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/azure-monitor-query-java/SKILL.md",
+        "skill://bench/azure-monitor-query-py/SKILL.md",
+        "skill://bench/azure-monitor-opentelemetry-exporter-java/SKILL.md",
+        "skill://bench/azure-monitor-audit/SKILL.md",
+        "skill://bench/azure-monitor-ingestion-py/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/azure-monitor-query-java/SKILL.md",
+        "skill://bench/azure-monitor-query-py/SKILL.md",
+        "skill://bench/azure-monitor-opentelemetry-exporter-java/SKILL.md",
+        "skill://bench/azure-monitor-ingestion-java/SKILL.md",
+        "skill://bench/azure-monitor-audit/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/azure-monitor-query-java/SKILL.md",
+        "skill://bench/azure-monitor-opentelemetry-exporter-java/SKILL.md",
+        "skill://bench/azure-monitor-query-py/SKILL.md",
+        "skill://bench/azure-monitor-ingestion-java/SKILL.md",
+        "skill://bench/azure-monitor-audit/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/azure-monitor-query-java/SKILL.md",
+        "skill://bench/azure-monitor-opentelemetry-exporter-java/SKILL.md",
+        "skill://bench/azure-monitor-ingestion-java/SKILL.md",
+        "skill://bench/azure-monitor-query-py/SKILL.md",
+        "skill://bench/azure-monitor-ingestion-py/SKILL.md"
+      ]
+    },
+    {
+      "group": 7,
+      "kind": "task",
+      "domain": "sdk",
+      "language": "en",
+      "query": "Run Kusto against a Log Analytics workspace and fetch Azure Monitor metrics from our app.",
+      "context": "Java",
+      "gold": "skill://bench/azure-monitor-query-java/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/azure-monitor-query-java/SKILL.md",
+        "skill://bench/azure-monitor-query-py/SKILL.md",
+        "skill://bench/azure-monitor-ingestion-py/SKILL.md",
+        "skill://bench/azure-monitor-audit/SKILL.md",
+        "skill://bench/azure-monitor-opentelemetry-exporter-java/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/azure-monitor-query-java/SKILL.md",
+        "skill://bench/azure-monitor-query-py/SKILL.md",
+        "skill://bench/azure-monitor-ingestion-py/SKILL.md",
+        "skill://bench/azure-monitor-opentelemetry-exporter-java/SKILL.md",
+        "skill://bench/azure-monitor-audit/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/azure-monitor-query-java/SKILL.md",
+        "skill://bench/azure-monitor-query-py/SKILL.md",
+        "skill://bench/azure-monitor-opentelemetry-exporter-java/SKILL.md",
+        "skill://bench/azure-monitor-ingestion-py/SKILL.md",
+        "skill://bench/azure-monitor-audit/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/azure-monitor-query-java/SKILL.md",
+        "skill://bench/azure-monitor-opentelemetry-exporter-java/SKILL.md",
+        "skill://bench/azure-monitor-ingestion-java/SKILL.md",
+        "skill://bench/azure-monitor-query-py/SKILL.md",
+        "skill://bench/azure-monitor-ingestion-py/SKILL.md"
+      ]
+    },
+    {
+      "group": 7,
+      "kind": "task",
+      "domain": "sdk",
+      "language": "zh",
+      "query": "从程序里向 Azure Monitor 的日志工作区提交 Kusto 查询并读取指标。",
+      "context": "Python",
+      "gold": "skill://bench/azure-monitor-query-py/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/azure-monitor-query-java/SKILL.md",
+        "skill://bench/azure-monitor-query-py/SKILL.md",
+        "skill://bench/azure-monitor-opentelemetry-exporter-java/SKILL.md",
+        "skill://bench/azure-monitor-audit/SKILL.md",
+        "skill://bench/azure-monitor-ingestion-py/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/azure-monitor-query-java/SKILL.md",
+        "skill://bench/azure-monitor-query-py/SKILL.md",
+        "skill://bench/azure-monitor-ingestion-py/SKILL.md",
+        "skill://bench/azure-monitor-opentelemetry-py/SKILL.md",
+        "skill://bench/azure-monitor-audit/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/azure-monitor-query-py/SKILL.md",
+        "skill://bench/azure-monitor-query-java/SKILL.md",
+        "skill://bench/azure-monitor-ingestion-py/SKILL.md",
+        "skill://bench/azure-monitor-opentelemetry-py/SKILL.md",
+        "skill://bench/azure-monitor-opentelemetry-exporter-java/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/azure-monitor-query-py/SKILL.md",
+        "skill://bench/azure-monitor-ingestion-py/SKILL.md",
+        "skill://bench/azure-monitor-query-java/SKILL.md",
+        "skill://bench/azure-monitor-opentelemetry-py/SKILL.md",
+        "skill://bench/azure-monitor-opentelemetry-exporter-py/SKILL.md"
+      ]
+    },
+    {
+      "group": 7,
+      "kind": "task",
+      "domain": "sdk",
+      "language": "en",
+      "query": "Run Kusto against a Log Analytics workspace and fetch Azure Monitor metrics from our app.",
+      "context": "Python",
+      "gold": "skill://bench/azure-monitor-query-py/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/azure-monitor-query-java/SKILL.md",
+        "skill://bench/azure-monitor-query-py/SKILL.md",
+        "skill://bench/azure-monitor-ingestion-py/SKILL.md",
+        "skill://bench/azure-monitor-audit/SKILL.md",
+        "skill://bench/azure-monitor-opentelemetry-exporter-java/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/azure-monitor-query-java/SKILL.md",
+        "skill://bench/azure-monitor-query-py/SKILL.md",
+        "skill://bench/azure-monitor-ingestion-py/SKILL.md",
+        "skill://bench/azure-monitor-audit/SKILL.md",
+        "skill://bench/azure-monitor-opentelemetry-exporter-java/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/azure-monitor-query-py/SKILL.md",
+        "skill://bench/azure-monitor-query-java/SKILL.md",
+        "skill://bench/azure-monitor-ingestion-py/SKILL.md",
+        "skill://bench/azure-monitor-audit/SKILL.md",
+        "skill://bench/azure-monitor-opentelemetry-exporter-java/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/azure-monitor-query-py/SKILL.md",
+        "skill://bench/azure-monitor-ingestion-py/SKILL.md",
+        "skill://bench/azure-monitor-query-java/SKILL.md",
+        "skill://bench/azure-monitor-opentelemetry-py/SKILL.md",
+        "skill://bench/azure-ai-ml-py/SKILL.md"
+      ]
+    },
+    {
+      "group": 8,
+      "kind": "task",
+      "domain": "development",
+      "language": "zh",
+      "query": "接入 Markstream 渲染聊天时逐字返回的 Markdown，并正确加载样式。",
+      "context": "Vue 3",
+      "gold": "skill://bench/markstream-vue/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/markstream-install/SKILL.md",
+        "skill://bench/markstream-migration/SKILL.md",
+        "skill://bench/heading-analyzer/SKILL.md",
+        "skill://bench/ai-content-improver/SKILL.md",
+        "skill://bench/keyword-density-checker/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/markstream-install/SKILL.md",
+        "skill://bench/markstream-vue/SKILL.md",
+        "skill://bench/markstream-migration/SKILL.md",
+        "skill://bench/markstream-nuxt/SKILL.md",
+        "skill://bench/heading-analyzer/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/markstream-install/SKILL.md",
+        "skill://bench/markstream-migration/SKILL.md",
+        "skill://bench/heading-analyzer/SKILL.md",
+        "skill://bench/ai-content-improver/SKILL.md",
+        "skill://bench/markstream-nuxt/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/markstream-vue/SKILL.md",
+        "skill://bench/markstream-install/SKILL.md",
+        "skill://bench/markstream-nuxt/SKILL.md",
+        "skill://bench/markstream-vue2-vite/SKILL.md",
+        "skill://bench/markstream-custom-components/SKILL.md"
+      ]
+    },
+    {
+      "group": 8,
+      "kind": "task",
+      "domain": "development",
+      "language": "en",
+      "query": "Integrate Markstream to render streaming chat Markdown with the right stylesheet.",
+      "context": "Vue 3",
+      "gold": "skill://bench/markstream-vue/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/markstream-install/SKILL.md",
+        "skill://bench/markstream-svelte/SKILL.md",
+        "skill://bench/markstream-react/SKILL.md",
+        "skill://bench/markstream-vue2-vite/SKILL.md",
+        "skill://bench/markstream-vue/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/markstream-vue/SKILL.md",
+        "skill://bench/markstream-install/SKILL.md",
+        "skill://bench/markstream-nuxt/SKILL.md",
+        "skill://bench/markstream-vue2-vite/SKILL.md",
+        "skill://bench/markstream-vue2/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/markstream-install/SKILL.md",
+        "skill://bench/markstream-svelte/SKILL.md",
+        "skill://bench/markstream-vue/SKILL.md",
+        "skill://bench/markstream-react/SKILL.md",
+        "skill://bench/markstream-nuxt/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/markstream-vue/SKILL.md",
+        "skill://bench/markstream-install/SKILL.md",
+        "skill://bench/markstream-nuxt/SKILL.md",
+        "skill://bench/markstream-vue2-vite/SKILL.md",
+        "skill://bench/markstream-vue2/SKILL.md"
+      ]
+    },
+    {
+      "group": 8,
+      "kind": "task",
+      "domain": "development",
+      "language": "zh",
+      "query": "接入 Markstream 渲染聊天时逐字返回的 Markdown，并正确加载样式。",
+      "context": "SvelteKit",
+      "gold": "skill://bench/markstream-svelte/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/markstream-install/SKILL.md",
+        "skill://bench/markstream-migration/SKILL.md",
+        "skill://bench/heading-analyzer/SKILL.md",
+        "skill://bench/ai-content-improver/SKILL.md",
+        "skill://bench/keyword-density-checker/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/markstream-install/SKILL.md",
+        "skill://bench/markstream-svelte/SKILL.md",
+        "skill://bench/markstream-migration/SKILL.md",
+        "skill://bench/markdown-rendering/SKILL.md",
+        "skill://bench/markstream-react/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/markstream-install/SKILL.md",
+        "skill://bench/markstream-migration/SKILL.md",
+        "skill://bench/heading-analyzer/SKILL.md",
+        "skill://bench/ai-content-improver/SKILL.md",
+        "skill://bench/markstream-svelte/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/markstream-svelte/SKILL.md",
+        "skill://bench/markstream-install/SKILL.md",
+        "skill://bench/heading-analyzer/SKILL.md",
+        "skill://bench/markstream-migration/SKILL.md",
+        "skill://bench/keyword-density-checker/SKILL.md"
+      ]
+    },
+    {
+      "group": 8,
+      "kind": "task",
+      "domain": "development",
+      "language": "en",
+      "query": "Integrate Markstream to render streaming chat Markdown with the right stylesheet.",
+      "context": "SvelteKit",
+      "gold": "skill://bench/markstream-svelte/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/markstream-install/SKILL.md",
+        "skill://bench/markstream-svelte/SKILL.md",
+        "skill://bench/markstream-react/SKILL.md",
+        "skill://bench/markstream-vue2-vite/SKILL.md",
+        "skill://bench/markstream-vue/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/markstream-svelte/SKILL.md",
+        "skill://bench/markstream-install/SKILL.md",
+        "skill://bench/markstream-react/SKILL.md",
+        "skill://bench/markstream-vue/SKILL.md",
+        "skill://bench/markstream-vue2-vite/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/markstream-svelte/SKILL.md",
+        "skill://bench/markstream-install/SKILL.md",
+        "skill://bench/markstream-react/SKILL.md",
+        "skill://bench/markstream-vue2-vite/SKILL.md",
+        "skill://bench/markstream-vue/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/markstream-svelte/SKILL.md",
+        "skill://bench/markstream-install/SKILL.md",
+        "skill://bench/markstream-react/SKILL.md",
+        "skill://bench/markstream-vue2-vite/SKILL.md",
+        "skill://bench/markstream-vue/SKILL.md"
+      ]
+    },
+    {
+      "group": 9,
+      "kind": "task",
+      "domain": "development",
+      "language": "zh",
+      "query": "想在 Expo SDK 55 页面里嵌入原生控件，处理布局和修饰符。",
+      "context": "Android",
+      "gold": "skill://bench/expo-ui-jetpack-compose/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/expo-ui-jetpack-compose/SKILL.md",
+        "skill://bench/upgrading-expo/SKILL.md",
+        "skill://bench/expo-ui-swift-ui/SKILL.md",
+        "skill://bench/expo-dev-client/SKILL.md",
+        "skill://bench/expo-ui/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/expo-ui-jetpack-compose/SKILL.md",
+        "skill://bench/expo-ui-swift-ui/SKILL.md",
+        "skill://bench/upgrading-expo/SKILL.md",
+        "skill://bench/expo-ui/SKILL.md",
+        "skill://bench/expo-dev-client/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/expo-ui-jetpack-compose/SKILL.md",
+        "skill://bench/upgrading-expo/SKILL.md",
+        "skill://bench/expo-ui-swift-ui/SKILL.md",
+        "skill://bench/expo-ui/SKILL.md",
+        "skill://bench/expo-dev-client/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/expo-ui-jetpack-compose/SKILL.md",
+        "skill://bench/expo-ui/SKILL.md",
+        "skill://bench/upgrading-expo/SKILL.md",
+        "skill://bench/expo-ui-swift-ui/SKILL.md",
+        "skill://bench/expo-deployment/SKILL.md"
+      ]
+    },
+    {
+      "group": 9,
+      "kind": "task",
+      "domain": "development",
+      "language": "en",
+      "query": "Embed native controls in Expo SDK 55 and configure view modifiers and host sizing.",
+      "context": "Android",
+      "gold": "skill://bench/expo-ui-jetpack-compose/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/expo-ui-jetpack-compose/SKILL.md",
+        "skill://bench/expo-ui-swift-ui/SKILL.md",
+        "skill://bench/expo-module/SKILL.md",
+        "skill://bench/expo-ui/SKILL.md",
+        "skill://bench/expo-brownfield/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/expo-ui-jetpack-compose/SKILL.md",
+        "skill://bench/expo-ui-swift-ui/SKILL.md",
+        "skill://bench/expo-ui/SKILL.md",
+        "skill://bench/expo-module/SKILL.md",
+        "skill://bench/expo-brownfield/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/expo-ui-jetpack-compose/SKILL.md",
+        "skill://bench/expo-ui-swift-ui/SKILL.md",
+        "skill://bench/expo-ui/SKILL.md",
+        "skill://bench/expo-brownfield/SKILL.md",
+        "skill://bench/expo-module/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/expo-ui-jetpack-compose/SKILL.md",
+        "skill://bench/expo-ui/SKILL.md",
+        "skill://bench/expo-ui-swift-ui/SKILL.md",
+        "skill://bench/expo-brownfield/SKILL.md",
+        "skill://bench/expo-deployment/SKILL.md"
+      ]
+    },
+    {
+      "group": 9,
+      "kind": "task",
+      "domain": "development",
+      "language": "zh",
+      "query": "想在 Expo SDK 55 页面里嵌入原生控件，处理布局和修饰符。",
+      "context": "iOS",
+      "gold": "skill://bench/expo-ui-swift-ui/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/expo-ui-jetpack-compose/SKILL.md",
+        "skill://bench/upgrading-expo/SKILL.md",
+        "skill://bench/expo-ui-swift-ui/SKILL.md",
+        "skill://bench/expo-dev-client/SKILL.md",
+        "skill://bench/expo-ui/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/expo-ui-swift-ui/SKILL.md",
+        "skill://bench/expo-ui-jetpack-compose/SKILL.md",
+        "skill://bench/expo-ui/SKILL.md",
+        "skill://bench/upgrading-expo/SKILL.md",
+        "skill://bench/expo-deployment/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/expo-ui-swift-ui/SKILL.md",
+        "skill://bench/expo-ui-jetpack-compose/SKILL.md",
+        "skill://bench/upgrading-expo/SKILL.md",
+        "skill://bench/expo-ui/SKILL.md",
+        "skill://bench/expo-dev-client/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/expo-ui-swift-ui/SKILL.md",
+        "skill://bench/expo-ui/SKILL.md",
+        "skill://bench/expo-ui-jetpack-compose/SKILL.md",
+        "skill://bench/upgrading-expo/SKILL.md",
+        "skill://bench/expo-deployment/SKILL.md"
+      ]
+    },
+    {
+      "group": 9,
+      "kind": "task",
+      "domain": "development",
+      "language": "en",
+      "query": "Embed native controls in Expo SDK 55 and configure view modifiers and host sizing.",
+      "context": "iOS",
+      "gold": "skill://bench/expo-ui-swift-ui/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/expo-ui-jetpack-compose/SKILL.md",
+        "skill://bench/expo-ui-swift-ui/SKILL.md",
+        "skill://bench/expo-module/SKILL.md",
+        "skill://bench/expo-ui/SKILL.md",
+        "skill://bench/expo-brownfield/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/expo-ui-jetpack-compose/SKILL.md",
+        "skill://bench/expo-ui-swift-ui/SKILL.md",
+        "skill://bench/expo-ui/SKILL.md",
+        "skill://bench/expo-module/SKILL.md",
+        "skill://bench/expo-brownfield/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/expo-ui-swift-ui/SKILL.md",
+        "skill://bench/expo-ui-jetpack-compose/SKILL.md",
+        "skill://bench/expo-ui/SKILL.md",
+        "skill://bench/expo-brownfield/SKILL.md",
+        "skill://bench/expo-module/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/expo-ui-swift-ui/SKILL.md",
+        "skill://bench/expo-ui-jetpack-compose/SKILL.md",
+        "skill://bench/expo-ui/SKILL.md",
+        "skill://bench/expo-brownfield/SKILL.md",
+        "skill://bench/expo-deployment/SKILL.md"
+      ]
+    },
+    {
+      "group": 10,
+      "kind": "task",
+      "domain": "development",
+      "language": "zh",
+      "query": "在 Temporal 里编排跨服务的持久化工作流，确保重试和回放都可靠。",
+      "context": "Go",
+      "gold": "skill://bench/temporal-golang-pro/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/temporal-python-pro/SKILL.md",
+        "skill://bench/workflow-orchestration-patterns/SKILL.md",
+        "skill://bench/temporal-golang-pro/SKILL.md",
+        "skill://bench/temporal-python-testing/SKILL.md",
+        "skill://bench/signup-flow-cro/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/temporal-golang-pro/SKILL.md",
+        "skill://bench/temporal-python-pro/SKILL.md",
+        "skill://bench/workflow-orchestration-patterns/SKILL.md",
+        "skill://bench/temporal-python-testing/SKILL.md",
+        "skill://bench/signup-flow-cro/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/temporal-golang-pro/SKILL.md",
+        "skill://bench/temporal-python-pro/SKILL.md",
+        "skill://bench/workflow-orchestration-patterns/SKILL.md",
+        "skill://bench/temporal-python-testing/SKILL.md",
+        "skill://bench/signup-flow-cro/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/temporal-golang-pro/SKILL.md",
+        "skill://bench/temporal-python-pro/SKILL.md",
+        "skill://bench/workflow-orchestration-patterns/SKILL.md",
+        "skill://bench/temporal-python-testing/SKILL.md",
+        "skill://bench/dbos-golang/SKILL.md"
+      ]
+    },
+    {
+      "group": 10,
+      "kind": "task",
+      "domain": "development",
+      "language": "en",
+      "query": "Orchestrate a durable workflow across services with Temporal and make retries and replay reliable.",
+      "context": "Go",
+      "gold": "skill://bench/temporal-golang-pro/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/temporal-python-pro/SKILL.md",
+        "skill://bench/workflow-orchestration-patterns/SKILL.md",
+        "skill://bench/workflow-automation/SKILL.md",
+        "skill://bench/temporal-golang-pro/SKILL.md",
+        "skill://bench/tool-use-guardian/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/temporal-golang-pro/SKILL.md",
+        "skill://bench/temporal-python-pro/SKILL.md",
+        "skill://bench/workflow-orchestration-patterns/SKILL.md",
+        "skill://bench/dbos-golang/SKILL.md",
+        "skill://bench/tool-use-guardian/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/temporal-python-pro/SKILL.md",
+        "skill://bench/temporal-golang-pro/SKILL.md",
+        "skill://bench/workflow-orchestration-patterns/SKILL.md",
+        "skill://bench/workflow-automation/SKILL.md",
+        "skill://bench/tool-use-guardian/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/temporal-golang-pro/SKILL.md",
+        "skill://bench/temporal-python-pro/SKILL.md",
+        "skill://bench/dbos-golang/SKILL.md",
+        "skill://bench/workflow-orchestration-patterns/SKILL.md",
+        "skill://bench/tool-use-guardian/SKILL.md"
+      ]
+    },
+    {
+      "group": 10,
+      "kind": "task",
+      "domain": "development",
+      "language": "zh",
+      "query": "在 Temporal 里编排跨服务的持久化工作流，确保重试和回放都可靠。",
+      "context": "Python",
+      "gold": "skill://bench/temporal-python-pro/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/temporal-python-pro/SKILL.md",
+        "skill://bench/workflow-orchestration-patterns/SKILL.md",
+        "skill://bench/temporal-golang-pro/SKILL.md",
+        "skill://bench/temporal-python-testing/SKILL.md",
+        "skill://bench/signup-flow-cro/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/temporal-python-pro/SKILL.md",
+        "skill://bench/workflow-orchestration-patterns/SKILL.md",
+        "skill://bench/temporal-python-testing/SKILL.md",
+        "skill://bench/temporal-golang-pro/SKILL.md",
+        "skill://bench/error-debugging-error-trace/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/temporal-python-pro/SKILL.md",
+        "skill://bench/temporal-python-testing/SKILL.md",
+        "skill://bench/workflow-orchestration-patterns/SKILL.md",
+        "skill://bench/temporal-golang-pro/SKILL.md",
+        "skill://bench/signup-flow-cro/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/temporal-python-pro/SKILL.md",
+        "skill://bench/temporal-python-testing/SKILL.md",
+        "skill://bench/workflow-orchestration-patterns/SKILL.md",
+        "skill://bench/temporal-golang-pro/SKILL.md",
+        "skill://bench/dbos-python/SKILL.md"
+      ]
+    },
+    {
+      "group": 10,
+      "kind": "task",
+      "domain": "development",
+      "language": "en",
+      "query": "Orchestrate a durable workflow across services with Temporal and make retries and replay reliable.",
+      "context": "Python",
+      "gold": "skill://bench/temporal-python-pro/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/temporal-python-pro/SKILL.md",
+        "skill://bench/workflow-orchestration-patterns/SKILL.md",
+        "skill://bench/workflow-automation/SKILL.md",
+        "skill://bench/temporal-golang-pro/SKILL.md",
+        "skill://bench/tool-use-guardian/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/temporal-python-pro/SKILL.md",
+        "skill://bench/dbos-python/SKILL.md",
+        "skill://bench/workflow-orchestration-patterns/SKILL.md",
+        "skill://bench/temporal-golang-pro/SKILL.md",
+        "skill://bench/tool-use-guardian/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/temporal-python-pro/SKILL.md",
+        "skill://bench/workflow-orchestration-patterns/SKILL.md",
+        "skill://bench/workflow-automation/SKILL.md",
+        "skill://bench/temporal-golang-pro/SKILL.md",
+        "skill://bench/tool-use-guardian/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/temporal-python-pro/SKILL.md",
+        "skill://bench/dbos-python/SKILL.md",
+        "skill://bench/workflow-orchestration-patterns/SKILL.md",
+        "skill://bench/tool-use-guardian/SKILL.md",
+        "skill://bench/temporal-python-testing/SKILL.md"
+      ]
+    },
+    {
+      "group": 11,
+      "kind": "task",
+      "domain": "development",
+      "language": "zh",
+      "query": "服务重启后希望能接着跑，用 DBOS 把几个步骤写成可恢复的工作流。",
+      "context": "Golang",
+      "gold": "skill://bench/dbos-golang/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/dbos-golang/SKILL.md",
+        "skill://bench/dbos-python/SKILL.md",
+        "skill://bench/dbos-typescript/SKILL.md",
+        "skill://bench/fact-check-x-unified/SKILL.md",
+        "skill://bench/flight-deck/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/dbos-golang/SKILL.md",
+        "skill://bench/dbos-typescript/SKILL.md",
+        "skill://bench/dbos-python/SKILL.md",
+        "skill://bench/fact-check-x-unified/SKILL.md",
+        "skill://bench/build-ui/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/dbos-golang/SKILL.md",
+        "skill://bench/dbos-python/SKILL.md",
+        "skill://bench/dbos-typescript/SKILL.md",
+        "skill://bench/fact-check-x-unified/SKILL.md",
+        "skill://bench/flight-deck/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/dbos-golang/SKILL.md",
+        "skill://bench/dbos-typescript/SKILL.md",
+        "skill://bench/dbos-python/SKILL.md",
+        "skill://bench/grpc-golang/SKILL.md",
+        "skill://bench/build-ui/SKILL.md"
+      ]
+    },
+    {
+      "group": 11,
+      "kind": "task",
+      "domain": "development",
+      "language": "en",
+      "query": "Use DBOS to make a series of steps resumable after a process restart.",
+      "context": "Golang",
+      "gold": "skill://bench/dbos-golang/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/dbos-python/SKILL.md",
+        "skill://bench/dbos-golang/SKILL.md",
+        "skill://bench/dbos-typescript/SKILL.md",
+        "skill://bench/zapier-make-patterns/SKILL.md",
+        "skill://bench/poka-yoke/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/dbos-golang/SKILL.md",
+        "skill://bench/dbos-python/SKILL.md",
+        "skill://bench/dbos-typescript/SKILL.md",
+        "skill://bench/zapier-make-patterns/SKILL.md",
+        "skill://bench/poka-yoke/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/dbos-golang/SKILL.md",
+        "skill://bench/dbos-python/SKILL.md",
+        "skill://bench/dbos-typescript/SKILL.md",
+        "skill://bench/zapier-make-patterns/SKILL.md",
+        "skill://bench/poka-yoke/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/dbos-golang/SKILL.md",
+        "skill://bench/dbos-python/SKILL.md",
+        "skill://bench/dbos-typescript/SKILL.md",
+        "skill://bench/grpc-golang/SKILL.md",
+        "skill://bench/temporal-golang-pro/SKILL.md"
+      ]
+    },
+    {
+      "group": 11,
+      "kind": "task",
+      "domain": "development",
+      "language": "zh",
+      "query": "服务重启后希望能接着跑，用 DBOS 把几个步骤写成可恢复的工作流。",
+      "context": "Python",
+      "gold": "skill://bench/dbos-python/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/dbos-golang/SKILL.md",
+        "skill://bench/dbos-python/SKILL.md",
+        "skill://bench/dbos-typescript/SKILL.md",
+        "skill://bench/fact-check-x-unified/SKILL.md",
+        "skill://bench/flight-deck/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/dbos-python/SKILL.md",
+        "skill://bench/dbos-golang/SKILL.md",
+        "skill://bench/dbos-typescript/SKILL.md",
+        "skill://bench/fact-check-x-unified/SKILL.md",
+        "skill://bench/occupational-health-analyzer/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/dbos-python/SKILL.md",
+        "skill://bench/dbos-golang/SKILL.md",
+        "skill://bench/dbos-typescript/SKILL.md",
+        "skill://bench/fact-check-x-unified/SKILL.md",
+        "skill://bench/flight-deck/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/dbos-python/SKILL.md",
+        "skill://bench/dbos-golang/SKILL.md",
+        "skill://bench/dbos-typescript/SKILL.md",
+        "skill://bench/flight-deck/SKILL.md",
+        "skill://bench/n8n-code-python/SKILL.md"
+      ]
+    },
+    {
+      "group": 11,
+      "kind": "task",
+      "domain": "development",
+      "language": "en",
+      "query": "Use DBOS to make a series of steps resumable after a process restart.",
+      "context": "Python",
+      "gold": "skill://bench/dbos-python/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/dbos-python/SKILL.md",
+        "skill://bench/dbos-golang/SKILL.md",
+        "skill://bench/dbos-typescript/SKILL.md",
+        "skill://bench/zapier-make-patterns/SKILL.md",
+        "skill://bench/poka-yoke/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/dbos-python/SKILL.md",
+        "skill://bench/dbos-golang/SKILL.md",
+        "skill://bench/dbos-typescript/SKILL.md",
+        "skill://bench/zapier-make-patterns/SKILL.md",
+        "skill://bench/poka-yoke/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/dbos-python/SKILL.md",
+        "skill://bench/dbos-golang/SKILL.md",
+        "skill://bench/dbos-typescript/SKILL.md",
+        "skill://bench/zapier-make-patterns/SKILL.md",
+        "skill://bench/poka-yoke/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/dbos-python/SKILL.md",
+        "skill://bench/dbos-golang/SKILL.md",
+        "skill://bench/dbos-typescript/SKILL.md",
+        "skill://bench/super-code/python/SKILL.md",
+        "skill://bench/zapier-make-patterns/SKILL.md"
+      ]
+    },
+    {
+      "group": 12,
+      "kind": "task",
+      "domain": "development",
+      "language": "zh",
+      "query": "给 TypeScript 模块补单元测试，模拟依赖并检查异步返回值。",
+      "context": "Jest",
+      "gold": "skill://bench/jest-skill/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/super-code/typescript/SKILL.md",
+        "skill://bench/expo-module/SKILL.md",
+        "skill://bench/javascript-testing-patterns/SKILL.md",
+        "skill://bench/asset-it-management/SKILL.md",
+        "skill://bench/m365-agents-ts/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/super-code/typescript/SKILL.md",
+        "skill://bench/expo-module/SKILL.md",
+        "skill://bench/javascript-testing-patterns/SKILL.md",
+        "skill://bench/frontend-mobile-development-component-scaffold/SKILL.md",
+        "skill://bench/code-reviewer/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/super-code/typescript/SKILL.md",
+        "skill://bench/expo-module/SKILL.md",
+        "skill://bench/javascript-testing-patterns/SKILL.md",
+        "skill://bench/asset-it-management/SKILL.md",
+        "skill://bench/m365-agents-ts/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/jest-skill/SKILL.md",
+        "skill://bench/super-code/typescript/SKILL.md",
+        "skill://bench/javascript-testing-patterns/SKILL.md",
+        "skill://bench/expo-module/SKILL.md",
+        "skill://bench/vitest-skill/SKILL.md"
+      ]
+    },
+    {
+      "group": 12,
+      "kind": "task",
+      "domain": "development",
+      "language": "en",
+      "query": "Write unit tests for a TypeScript module with mocked dependencies and asynchronous assertions.",
+      "context": "Jest",
+      "gold": "skill://bench/jest-skill/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/jest-skill/SKILL.md",
+        "skill://bench/junit-5-skill/SKILL.md",
+        "skill://bench/unit-testing-test-generate/SKILL.md",
+        "skill://bench/e2e/SKILL.md",
+        "skill://bench/super-code/typescript/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/jest-skill/SKILL.md",
+        "skill://bench/junit-5-skill/SKILL.md",
+        "skill://bench/code-showcase-testing-patterns/SKILL.md",
+        "skill://bench/unit-testing-test-generate/SKILL.md",
+        "skill://bench/testing-patterns/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/jest-skill/SKILL.md",
+        "skill://bench/junit-5-skill/SKILL.md",
+        "skill://bench/unit-testing-test-generate/SKILL.md",
+        "skill://bench/e2e/SKILL.md",
+        "skill://bench/code-showcase-testing-patterns/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/jest-skill/SKILL.md",
+        "skill://bench/testing-patterns/SKILL.md",
+        "skill://bench/code-showcase-testing-patterns/SKILL.md",
+        "skill://bench/junit-5-skill/SKILL.md",
+        "skill://bench/unit-testing-test-generate/SKILL.md"
+      ]
+    },
+    {
+      "group": 12,
+      "kind": "task",
+      "domain": "development",
+      "language": "zh",
+      "query": "给 TypeScript 模块补单元测试，模拟依赖并检查异步返回值。",
+      "context": "Vitest",
+      "gold": "skill://bench/vitest-skill/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/super-code/typescript/SKILL.md",
+        "skill://bench/expo-module/SKILL.md",
+        "skill://bench/javascript-testing-patterns/SKILL.md",
+        "skill://bench/asset-it-management/SKILL.md",
+        "skill://bench/m365-agents-ts/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/super-code/typescript/SKILL.md",
+        "skill://bench/expo-module/SKILL.md",
+        "skill://bench/javascript-testing-patterns/SKILL.md",
+        "skill://bench/frontend-mobile-development-component-scaffold/SKILL.md",
+        "skill://bench/code-reviewer/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/super-code/typescript/SKILL.md",
+        "skill://bench/expo-module/SKILL.md",
+        "skill://bench/javascript-testing-patterns/SKILL.md",
+        "skill://bench/asset-it-management/SKILL.md",
+        "skill://bench/m365-agents-ts/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/vitest-skill/SKILL.md",
+        "skill://bench/super-code/typescript/SKILL.md",
+        "skill://bench/effect-smol-test-development/SKILL.md",
+        "skill://bench/javascript-testing-patterns/SKILL.md",
+        "skill://bench/variant/SKILL.md"
+      ]
+    },
+    {
+      "group": 12,
+      "kind": "task",
+      "domain": "development",
+      "language": "en",
+      "query": "Write unit tests for a TypeScript module with mocked dependencies and asynchronous assertions.",
+      "context": "Vitest",
+      "gold": "skill://bench/vitest-skill/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/jest-skill/SKILL.md",
+        "skill://bench/junit-5-skill/SKILL.md",
+        "skill://bench/unit-testing-test-generate/SKILL.md",
+        "skill://bench/e2e/SKILL.md",
+        "skill://bench/super-code/typescript/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/vitest-skill/SKILL.md",
+        "skill://bench/junit-5-skill/SKILL.md",
+        "skill://bench/jest-skill/SKILL.md",
+        "skill://bench/unit-testing-test-generate/SKILL.md",
+        "skill://bench/effect-smol-test-development/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/jest-skill/SKILL.md",
+        "skill://bench/junit-5-skill/SKILL.md",
+        "skill://bench/unit-testing-test-generate/SKILL.md",
+        "skill://bench/e2e/SKILL.md",
+        "skill://bench/super-code/typescript/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/vitest-skill/SKILL.md",
+        "skill://bench/jest-skill/SKILL.md",
+        "skill://bench/unit-testing-test-generate/SKILL.md",
+        "skill://bench/junit-5-skill/SKILL.md",
+        "skill://bench/effect-smol-test-development/SKILL.md"
+      ]
+    },
+    {
+      "group": 13,
+      "kind": "task",
+      "domain": "operations",
+      "language": "zh",
+      "query": "在团队聊天的指定频道发消息，再给一条已有消息加表情回应。",
+      "context": "Slack",
+      "gold": "skill://bench/slack-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/microsoft-teams-automation/SKILL.md",
+        "skill://bench/incident-response-incident-response/SKILL.md",
+        "skill://bench/openhook/SKILL.md",
+        "skill://bench/embedded-agents-messages-api/SKILL.md",
+        "skill://bench/telegram-bot-messaging/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/telegram-bot-messaging/SKILL.md",
+        "skill://bench/sendblue/sendblue-api/SKILL.md",
+        "skill://bench/microsoft-teams-automation/SKILL.md",
+        "skill://bench/incident-response-incident-response/SKILL.md",
+        "skill://bench/openhook/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/microsoft-teams-automation/SKILL.md",
+        "skill://bench/incident-response-incident-response/SKILL.md",
+        "skill://bench/openhook/SKILL.md",
+        "skill://bench/embedded-agents-messages-api/SKILL.md",
+        "skill://bench/telegram-bot-messaging/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/slack-automation/SKILL.md",
+        "skill://bench/telegram-bot-messaging/SKILL.md",
+        "skill://bench/microsoft-teams-automation/SKILL.md",
+        "skill://bench/notification-reminder-hub/SKILL.md",
+        "skill://bench/incident-response-incident-response/SKILL.md"
+      ]
+    },
+    {
+      "group": 13,
+      "kind": "task",
+      "domain": "operations",
+      "language": "en",
+      "query": "Post in a team chat channel and add a reaction to an existing message.",
+      "context": "Slack",
+      "gold": "skill://bench/slack-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/microsoft-teams-automation/SKILL.md",
+        "skill://bench/slack-automation/SKILL.md",
+        "skill://bench/openhook/SKILL.md",
+        "skill://bench/discord-automation/SKILL.md",
+        "skill://bench/write-in-my-voice/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/slack-automation/SKILL.md",
+        "skill://bench/microsoft-teams-automation/SKILL.md",
+        "skill://bench/discord-automation/SKILL.md",
+        "skill://bench/openhook/SKILL.md",
+        "skill://bench/community-building/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/slack-automation/SKILL.md",
+        "skill://bench/microsoft-teams-automation/SKILL.md",
+        "skill://bench/openhook/SKILL.md",
+        "skill://bench/discord-automation/SKILL.md",
+        "skill://bench/write-in-my-voice/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/slack-automation/SKILL.md",
+        "skill://bench/microsoft-teams-automation/SKILL.md",
+        "skill://bench/community-building/SKILL.md",
+        "skill://bench/openhook/SKILL.md",
+        "skill://bench/incident-response-incident-response/SKILL.md"
+      ]
+    },
+    {
+      "group": 13,
+      "kind": "task",
+      "domain": "operations",
+      "language": "zh",
+      "query": "在团队聊天的指定频道发消息，再给一条已有消息加表情回应。",
+      "context": "Discord",
+      "gold": "skill://bench/discord-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/microsoft-teams-automation/SKILL.md",
+        "skill://bench/incident-response-incident-response/SKILL.md",
+        "skill://bench/openhook/SKILL.md",
+        "skill://bench/embedded-agents-messages-api/SKILL.md",
+        "skill://bench/telegram-bot-messaging/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/telegram-bot-messaging/SKILL.md",
+        "skill://bench/microsoft-teams-automation/SKILL.md",
+        "skill://bench/incident-response-incident-response/SKILL.md",
+        "skill://bench/openhook/SKILL.md",
+        "skill://bench/embedded-agents-messages-api/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/microsoft-teams-automation/SKILL.md",
+        "skill://bench/incident-response-incident-response/SKILL.md",
+        "skill://bench/openhook/SKILL.md",
+        "skill://bench/embedded-agents-messages-api/SKILL.md",
+        "skill://bench/telegram-bot-messaging/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/discord-automation/SKILL.md",
+        "skill://bench/telegram-bot-messaging/SKILL.md",
+        "skill://bench/incident-response-incident-response/SKILL.md",
+        "skill://bench/microsoft-teams-automation/SKILL.md",
+        "skill://bench/sendblue/sendblue-api/SKILL.md"
+      ]
+    },
+    {
+      "group": 13,
+      "kind": "task",
+      "domain": "operations",
+      "language": "en",
+      "query": "Post in a team chat channel and add a reaction to an existing message.",
+      "context": "Discord",
+      "gold": "skill://bench/discord-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/microsoft-teams-automation/SKILL.md",
+        "skill://bench/slack-automation/SKILL.md",
+        "skill://bench/openhook/SKILL.md",
+        "skill://bench/discord-automation/SKILL.md",
+        "skill://bench/write-in-my-voice/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/discord-automation/SKILL.md",
+        "skill://bench/slack-automation/SKILL.md",
+        "skill://bench/microsoft-teams-automation/SKILL.md",
+        "skill://bench/community-building/SKILL.md",
+        "skill://bench/openhook/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/discord-automation/SKILL.md",
+        "skill://bench/microsoft-teams-automation/SKILL.md",
+        "skill://bench/slack-automation/SKILL.md",
+        "skill://bench/openhook/SKILL.md",
+        "skill://bench/write-in-my-voice/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/discord-automation/SKILL.md",
+        "skill://bench/community-building/SKILL.md",
+        "skill://bench/slack-automation/SKILL.md",
+        "skill://bench/microsoft-teams-automation/SKILL.md",
+        "skill://bench/openhook/SKILL.md"
+      ]
+    },
+    {
+      "group": 14,
+      "kind": "task",
+      "domain": "operations",
+      "language": "zh",
+      "query": "列出团队的项目任务，给一位同事分派下周要完成的事项。",
+      "context": "Asana",
+      "gold": "skill://bench/asana-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [],
+      "appended": [
+        "skill://bench/linear-claude-skill/SKILL.md",
+        "skill://bench/wrike-automation/SKILL.md",
+        "skill://bench/clickup-automation/SKILL.md",
+        "skill://bench/asana-automation/SKILL.md",
+        "skill://bench/agent-squad/SKILL.md"
+      ],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "group": 14,
+      "kind": "task",
+      "domain": "operations",
+      "language": "en",
+      "query": "List the team's project tasks and assign a teammate the ones due next week.",
+      "context": "Asana",
+      "gold": "skill://bench/asana-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [],
+      "appended": [
+        "skill://bench/asana-automation/SKILL.md",
+        "skill://bench/clickup-automation/SKILL.md",
+        "skill://bench/wrike-automation/SKILL.md",
+        "skill://bench/polis-protocol/SKILL.md",
+        "skill://bench/mercury-mcp/SKILL.md"
+      ],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "group": 14,
+      "kind": "task",
+      "domain": "operations",
+      "language": "zh",
+      "query": "列出团队的项目任务，给一位同事分派下周要完成的事项。",
+      "context": "ClickUp",
+      "gold": "skill://bench/clickup-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [],
+      "appended": [
+        "skill://bench/clickup-automation/SKILL.md",
+        "skill://bench/agent-squad/SKILL.md",
+        "skill://bench/linear-claude-skill/SKILL.md",
+        "skill://bench/app-lifecycle/SKILL.md",
+        "skill://bench/conductor-status/SKILL.md"
+      ],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "group": 14,
+      "kind": "task",
+      "domain": "operations",
+      "language": "en",
+      "query": "List the team's project tasks and assign a teammate the ones due next week.",
+      "context": "ClickUp",
+      "gold": "skill://bench/clickup-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [],
+      "appended": [
+        "skill://bench/clickup-automation/SKILL.md",
+        "skill://bench/polis-protocol/SKILL.md",
+        "skill://bench/mercury-mcp/SKILL.md",
+        "skill://bench/wrike-automation/SKILL.md",
+        "skill://bench/asana-automation/SKILL.md"
+      ],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "group": 15,
+      "kind": "task",
+      "domain": "operations",
+      "language": "zh",
+      "query": "连接我的邮箱，找出客户上周发来的邮件并整理到指定位置。",
+      "context": "Gmail",
+      "gold": "skill://bench/gmail-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [],
+      "appended": [
+        "skill://bench/outlook-automation/SKILL.md",
+        "skill://bench/remote-work-tracker/SKILL.md",
+        "skill://bench/company-email-accounts/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/nitrosend-mailchimp-migration/SKILL.md"
+      ],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "group": 15,
+      "kind": "task",
+      "domain": "operations",
+      "language": "en",
+      "query": "Connect to my mailbox, find messages from a client last week and organize them.",
+      "context": "Gmail",
+      "gold": "skill://bench/gmail-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [],
+      "appended": [],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "group": 15,
+      "kind": "task",
+      "domain": "operations",
+      "language": "zh",
+      "query": "连接我的邮箱，找出客户上周发来的邮件并整理到指定位置。",
+      "context": "Outlook",
+      "gold": "skill://bench/outlook-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [],
+      "appended": [
+        "skill://bench/outlook-automation/SKILL.md",
+        "skill://bench/transactional-email/SKILL.md",
+        "skill://bench/company-email-accounts/SKILL.md",
+        "skill://bench/nitrosend-email-platform-migration/SKILL.md",
+        "skill://bench/mailtrap-sending-emails/SKILL.md"
+      ],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "group": 15,
+      "kind": "task",
+      "domain": "operations",
+      "language": "en",
+      "query": "Connect to my mailbox, find messages from a client last week and organize them.",
+      "context": "Outlook",
+      "gold": "skill://bench/outlook-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [],
+      "appended": [],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "group": 16,
+      "kind": "task",
+      "domain": "operations",
+      "language": "zh",
+      "query": "在云盘里搜索旧合同，建一个新文件夹上传修订件并分享给同事。",
+      "context": "Dropbox",
+      "gold": "skill://bench/dropbox-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [],
+      "appended": [
+        "skill://bench/dropbox-automation/SKILL.md",
+        "skill://bench/azure-storage-file-share-py/SKILL.md",
+        "skill://bench/file-organizer/SKILL.md",
+        "skill://bench/one-drive-automation/SKILL.md",
+        "skill://bench/folder-specific-claude-and-agents-md/SKILL.md"
+      ],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "group": 16,
+      "kind": "task",
+      "domain": "operations",
+      "language": "en",
+      "query": "Search cloud storage for the old contract, upload a revision to a new folder and share it with a colleague.",
+      "context": "Dropbox",
+      "gold": "skill://bench/dropbox-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/azure-storage-file-share-py/SKILL.md",
+        "skill://bench/file-uploads/SKILL.md",
+        "skill://bench/rclone-cli/SKILL.md",
+        "skill://bench/one-drive-automation/SKILL.md",
+        "skill://bench/dropbox-automation/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/dropbox-automation/SKILL.md",
+        "skill://bench/azure-storage-file-share-py/SKILL.md",
+        "skill://bench/file-uploads/SKILL.md",
+        "skill://bench/rclone-cli/SKILL.md",
+        "skill://bench/box-automation/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/azure-storage-file-share-py/SKILL.md",
+        "skill://bench/file-uploads/SKILL.md",
+        "skill://bench/dropbox-automation/SKILL.md",
+        "skill://bench/rclone-cli/SKILL.md",
+        "skill://bench/one-drive-automation/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/dropbox-automation/SKILL.md",
+        "skill://bench/azure-storage-file-share-py/SKILL.md",
+        "skill://bench/rclone-cli/SKILL.md",
+        "skill://bench/file-uploads/SKILL.md",
+        "skill://bench/box-automation/SKILL.md"
+      ]
+    },
+    {
+      "group": 16,
+      "kind": "task",
+      "domain": "operations",
+      "language": "zh",
+      "query": "在云盘里搜索旧合同，建一个新文件夹上传修订件并分享给同事。",
+      "context": "Box",
+      "gold": "skill://bench/box-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [],
+      "appended": [
+        "skill://bench/azure-storage-file-share-py/SKILL.md",
+        "skill://bench/box-automation/SKILL.md",
+        "skill://bench/dropbox-automation/SKILL.md",
+        "skill://bench/file-organizer/SKILL.md",
+        "skill://bench/one-drive-automation/SKILL.md"
+      ],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "group": 16,
+      "kind": "task",
+      "domain": "operations",
+      "language": "en",
+      "query": "Search cloud storage for the old contract, upload a revision to a new folder and share it with a colleague.",
+      "context": "Box",
+      "gold": "skill://bench/box-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/azure-storage-file-share-py/SKILL.md",
+        "skill://bench/file-uploads/SKILL.md",
+        "skill://bench/rclone-cli/SKILL.md",
+        "skill://bench/one-drive-automation/SKILL.md",
+        "skill://bench/dropbox-automation/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/box-automation/SKILL.md",
+        "skill://bench/azure-storage-file-share-py/SKILL.md",
+        "skill://bench/file-uploads/SKILL.md",
+        "skill://bench/rclone-cli/SKILL.md",
+        "skill://bench/dropbox-automation/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/azure-storage-file-share-py/SKILL.md",
+        "skill://bench/file-uploads/SKILL.md",
+        "skill://bench/rclone-cli/SKILL.md",
+        "skill://bench/one-drive-automation/SKILL.md",
+        "skill://bench/box-automation/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/box-automation/SKILL.md",
+        "skill://bench/azure-storage-file-share-py/SKILL.md",
+        "skill://bench/rclone-cli/SKILL.md",
+        "skill://bench/file-uploads/SKILL.md",
+        "skill://bench/file-organizer/SKILL.md"
+      ]
+    },
+    {
+      "group": 17,
+      "kind": "task",
+      "domain": "operations",
+      "language": "zh",
+      "query": "从客服系统找到客户还没解决的工单，补上一条回复。",
+      "context": "Freshdesk",
+      "gold": "skill://bench/freshdesk-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [],
+      "appended": [
+        "skill://bench/get-seen-in-replies/SKILL.md",
+        "skill://bench/placecall/SKILL.md",
+        "skill://bench/find-matching-tenders/SKILL.md",
+        "skill://bench/perq/SKILL.md",
+        "skill://bench/spreadsheet-manual-build/SKILL.md"
+      ],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "group": 17,
+      "kind": "task",
+      "domain": "operations",
+      "language": "en",
+      "query": "Find this customer's unresolved support tickets and add a reply.",
+      "context": "Freshdesk",
+      "gold": "skill://bench/freshdesk-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [],
+      "appended": [
+        "skill://bench/freshdesk-automation/SKILL.md",
+        "skill://bench/customer-support/SKILL.md",
+        "skill://bench/get-seen-in-replies/SKILL.md",
+        "skill://bench/zendesk-automation/SKILL.md",
+        "skill://bench/chat-widget/SKILL.md"
+      ],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "group": 17,
+      "kind": "task",
+      "domain": "operations",
+      "language": "zh",
+      "query": "从客服系统找到客户还没解决的工单，补上一条回复。",
+      "context": "Zendesk",
+      "gold": "skill://bench/zendesk-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [],
+      "appended": [
+        "skill://bench/get-seen-in-replies/SKILL.md",
+        "skill://bench/placecall/SKILL.md",
+        "skill://bench/perq/SKILL.md",
+        "skill://bench/spreadsheet-manual-build/SKILL.md",
+        "skill://bench/system-prompt-lookup/SKILL.md"
+      ],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "group": 17,
+      "kind": "task",
+      "domain": "operations",
+      "language": "en",
+      "query": "Find this customer's unresolved support tickets and add a reply.",
+      "context": "Zendesk",
+      "gold": "skill://bench/zendesk-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [],
+      "appended": [
+        "skill://bench/zendesk-automation/SKILL.md",
+        "skill://bench/customer-support/SKILL.md",
+        "skill://bench/freshdesk-automation/SKILL.md",
+        "skill://bench/get-seen-in-replies/SKILL.md",
+        "skill://bench/incident-response-incident-response/SKILL.md"
+      ],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "group": 18,
+      "kind": "task",
+      "domain": "operations",
+      "language": "zh",
+      "query": "自动同步 CRM 中的公司联系人和关联的销售机会。",
+      "context": "HubSpot",
+      "gold": "skill://bench/hubspot-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/hubspot-automation/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/odoo-sales-crm-expert/SKILL.md",
+        "skill://bench/zoho-crm-automation/SKILL.md",
+        "skill://bench/geo-prospect/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/hubspot-automation/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/hubspot-integration/SKILL.md",
+        "skill://bench/odoo-sales-crm-expert/SKILL.md",
+        "skill://bench/ppl-personal-crm/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/hubspot-automation/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/odoo-sales-crm-expert/SKILL.md",
+        "skill://bench/zoho-crm-automation/SKILL.md",
+        "skill://bench/geo-prospect/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/hubspot-automation/SKILL.md",
+        "skill://bench/hubspot-integration/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/pipedrive-automation/SKILL.md",
+        "skill://bench/zoho-crm-automation/SKILL.md"
+      ]
+    },
+    {
+      "group": 18,
+      "kind": "task",
+      "domain": "operations",
+      "language": "en",
+      "query": "Automate syncing company contacts and the corresponding sales opportunities in our CRM.",
+      "context": "HubSpot",
+      "gold": "skill://bench/hubspot-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/hubspot-automation/SKILL.md",
+        "skill://bench/zoho-crm-automation/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/pipedrive-automation/SKILL.md",
+        "skill://bench/intercom-automation/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/hubspot-automation/SKILL.md",
+        "skill://bench/hubspot-integration/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/zoho-crm-automation/SKILL.md",
+        "skill://bench/pipedrive-automation/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/hubspot-automation/SKILL.md",
+        "skill://bench/zoho-crm-automation/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/pipedrive-automation/SKILL.md",
+        "skill://bench/intercom-automation/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/hubspot-automation/SKILL.md",
+        "skill://bench/hubspot-integration/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/pipedrive-automation/SKILL.md",
+        "skill://bench/intercom-automation/SKILL.md"
+      ]
+    },
+    {
+      "group": 18,
+      "kind": "task",
+      "domain": "operations",
+      "language": "zh",
+      "query": "自动同步 CRM 中的公司联系人和关联的销售机会。",
+      "context": "Salesforce",
+      "gold": "skill://bench/salesforce-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/hubspot-automation/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/odoo-sales-crm-expert/SKILL.md",
+        "skill://bench/zoho-crm-automation/SKILL.md",
+        "skill://bench/geo-prospect/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/hubspot-automation/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/salesforce-automation/SKILL.md",
+        "skill://bench/geo-prospect/SKILL.md",
+        "skill://bench/odoo-sales-crm-expert/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/hubspot-automation/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/odoo-sales-crm-expert/SKILL.md",
+        "skill://bench/zoho-crm-automation/SKILL.md",
+        "skill://bench/salesforce-automation/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/salesforce-automation/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/hubspot-automation/SKILL.md",
+        "skill://bench/linkedin-cli/SKILL.md",
+        "skill://bench/zoho-crm-automation/SKILL.md"
+      ]
+    },
+    {
+      "group": 18,
+      "kind": "task",
+      "domain": "operations",
+      "language": "en",
+      "query": "Automate syncing company contacts and the corresponding sales opportunities in our CRM.",
+      "context": "Salesforce",
+      "gold": "skill://bench/salesforce-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/hubspot-automation/SKILL.md",
+        "skill://bench/zoho-crm-automation/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/pipedrive-automation/SKILL.md",
+        "skill://bench/intercom-automation/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/salesforce-automation/SKILL.md",
+        "skill://bench/hubspot-automation/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/zoho-crm-automation/SKILL.md",
+        "skill://bench/pipedrive-automation/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/hubspot-automation/SKILL.md",
+        "skill://bench/zoho-crm-automation/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/salesforce-automation/SKILL.md",
+        "skill://bench/pipedrive-automation/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/salesforce-automation/SKILL.md",
+        "skill://bench/hubspot-automation/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/pipedrive-automation/SKILL.md",
+        "skill://bench/bug-bounty/SKILL.md"
+      ]
+    },
+    {
+      "group": 19,
+      "kind": "task",
+      "domain": "operations",
+      "language": "zh",
+      "query": "按用户的产品使用事件筛选一批人，查看他们所在的用户群组。",
+      "context": "Amplitude",
+      "gold": "skill://bench/amplitude-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/segment-automation/SKILL.md",
+        "skill://bench/user-management/SKILL.md",
+        "skill://bench/variant/SKILL.md",
+        "skill://bench/uxkin-research/SKILL.md",
+        "skill://bench/amplitude-automation/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/user-management/SKILL.md",
+        "skill://bench/segment-automation/SKILL.md",
+        "skill://bench/uxkin-research/SKILL.md",
+        "skill://bench/variant/SKILL.md",
+        "skill://bench/amplitude-automation/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/segment-automation/SKILL.md",
+        "skill://bench/user-management/SKILL.md",
+        "skill://bench/amplitude-automation/SKILL.md",
+        "skill://bench/variant/SKILL.md",
+        "skill://bench/uxkin-research/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/amplitude-automation/SKILL.md",
+        "skill://bench/segment-automation/SKILL.md",
+        "skill://bench/user-management/SKILL.md",
+        "skill://bench/variant/SKILL.md",
+        "skill://bench/uxkin-research/SKILL.md"
+      ]
+    },
+    {
+      "group": 19,
+      "kind": "task",
+      "domain": "operations",
+      "language": "en",
+      "query": "Filter users by product usage events and inspect their cohorts.",
+      "context": "Amplitude",
+      "gold": "skill://bench/amplitude-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [],
+      "appended": [
+        "skill://bench/amplitude-automation/SKILL.md",
+        "skill://bench/mixpanel-automation/SKILL.md",
+        "skill://bench/analytics-product/SKILL.md",
+        "skill://bench/growth-loops/SKILL.md",
+        "skill://bench/google-calendar-automation/SKILL.md"
+      ],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "group": 19,
+      "kind": "task",
+      "domain": "operations",
+      "language": "zh",
+      "query": "按用户的产品使用事件筛选一批人，查看他们所在的用户群组。",
+      "context": "Mixpanel",
+      "gold": "skill://bench/mixpanel-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/segment-automation/SKILL.md",
+        "skill://bench/user-management/SKILL.md",
+        "skill://bench/variant/SKILL.md",
+        "skill://bench/uxkin-research/SKILL.md",
+        "skill://bench/amplitude-automation/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/segment-automation/SKILL.md",
+        "skill://bench/user-management/SKILL.md",
+        "skill://bench/variant/SKILL.md",
+        "skill://bench/uxkin-research/SKILL.md",
+        "skill://bench/amplitude-automation/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/segment-automation/SKILL.md",
+        "skill://bench/user-management/SKILL.md",
+        "skill://bench/variant/SKILL.md",
+        "skill://bench/uxkin-research/SKILL.md",
+        "skill://bench/amplitude-automation/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/mixpanel-automation/SKILL.md",
+        "skill://bench/segment-automation/SKILL.md",
+        "skill://bench/user-management/SKILL.md",
+        "skill://bench/analytics-product/SKILL.md",
+        "skill://bench/variant/SKILL.md"
+      ]
+    },
+    {
+      "group": 19,
+      "kind": "task",
+      "domain": "operations",
+      "language": "en",
+      "query": "Filter users by product usage events and inspect their cohorts.",
+      "context": "Mixpanel",
+      "gold": "skill://bench/mixpanel-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [],
+      "appended": [
+        "skill://bench/mixpanel-automation/SKILL.md",
+        "skill://bench/analytics-product/SKILL.md",
+        "skill://bench/amplitude-automation/SKILL.md",
+        "skill://bench/growth-loops/SKILL.md",
+        "skill://bench/google-calendar-automation/SKILL.md"
+      ],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "group": 20,
+      "kind": "task",
+      "domain": "operations",
+      "language": "zh",
+      "query": "查询下周可预约的时间，并整理已经预约的会议。",
+      "context": "Cal.com",
+      "gold": "skill://bench/cal-com-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [],
+      "appended": [
+        "skill://bench/cal-com-automation/SKILL.md",
+        "skill://bench/health-trend-analyzer/SKILL.md",
+        "skill://bench/fact-check-x-unified/SKILL.md",
+        "skill://bench/bug-bounty/SKILL.md",
+        "skill://bench/offer-appointment/SKILL.md"
+      ],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "group": 20,
+      "kind": "task",
+      "domain": "operations",
+      "language": "en",
+      "query": "Check next week's scheduling availability and list existing bookings.",
+      "context": "Cal.com",
+      "gold": "skill://bench/cal-com-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/cal-com-automation/SKILL.md",
+        "skill://bench/calendly-automation/SKILL.md",
+        "skill://bench/pick-ui-library/SKILL.md",
+        "skill://bench/bevy-ecs-expert/SKILL.md",
+        "skill://bench/team-calendar/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/cal-com-automation/SKILL.md",
+        "skill://bench/calendly-automation/SKILL.md",
+        "skill://bench/pick-ui-library/SKILL.md",
+        "skill://bench/apify-competitor-intelligence/SKILL.md",
+        "skill://bench/apify-market-research/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/cal-com-automation/SKILL.md",
+        "skill://bench/calendly-automation/SKILL.md",
+        "skill://bench/pick-ui-library/SKILL.md",
+        "skill://bench/bevy-ecs-expert/SKILL.md",
+        "skill://bench/team-calendar/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/cal-com-automation/SKILL.md",
+        "skill://bench/calendly-automation/SKILL.md",
+        "skill://bench/team-calendar/SKILL.md",
+        "skill://bench/local-citation-finder/SKILL.md",
+        "skill://bench/food-database-query/SKILL.md"
+      ]
+    },
+    {
+      "group": 20,
+      "kind": "task",
+      "domain": "operations",
+      "language": "zh",
+      "query": "查询下周可预约的时间，并整理已经预约的会议。",
+      "context": "Calendly",
+      "gold": "skill://bench/calendly-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [],
+      "appended": [
+        "skill://bench/pricing/SKILL.md",
+        "skill://bench/embedded-agents-agent-sdk/SKILL.md",
+        "skill://bench/meeting-notes/SKILL.md",
+        "skill://bench/offer-appointment/SKILL.md",
+        "skill://bench/teach/SKILL.md"
+      ],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "group": 20,
+      "kind": "task",
+      "domain": "operations",
+      "language": "en",
+      "query": "Check next week's scheduling availability and list existing bookings.",
+      "context": "Calendly",
+      "gold": "skill://bench/calendly-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/cal-com-automation/SKILL.md",
+        "skill://bench/calendly-automation/SKILL.md",
+        "skill://bench/pick-ui-library/SKILL.md",
+        "skill://bench/bevy-ecs-expert/SKILL.md",
+        "skill://bench/team-calendar/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/calendly-automation/SKILL.md",
+        "skill://bench/cal-com-automation/SKILL.md",
+        "skill://bench/pick-ui-library/SKILL.md",
+        "skill://bench/team-calendar/SKILL.md",
+        "skill://bench/bevy-ecs-expert/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/cal-com-automation/SKILL.md",
+        "skill://bench/calendly-automation/SKILL.md",
+        "skill://bench/pick-ui-library/SKILL.md",
+        "skill://bench/bevy-ecs-expert/SKILL.md",
+        "skill://bench/team-calendar/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/calendly-automation/SKILL.md",
+        "skill://bench/cal-com-automation/SKILL.md",
+        "skill://bench/team-calendar/SKILL.md",
+        "skill://bench/leave-management/SKILL.md",
+        "skill://bench/food-database-query/SKILL.md"
+      ]
+    },
+    {
+      "group": 21,
+      "kind": "task",
+      "domain": "operations",
+      "language": "zh",
+      "query": "把新联系人加入邮件订阅名单，自动更新订阅状态。",
+      "context": "ActiveCampaign",
+      "gold": "skill://bench/activecampaign-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/activecampaign-automation/SKILL.md",
+        "skill://bench/internal-comms-community/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/internal-comms-anthropic/SKILL.md",
+        "skill://bench/transactional-email/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/activecampaign-automation/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/internal-comms-community/SKILL.md",
+        "skill://bench/internal-comms-anthropic/SKILL.md",
+        "skill://bench/nitrosend-email-platform-migration/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/activecampaign-automation/SKILL.md",
+        "skill://bench/internal-comms-community/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/internal-comms-anthropic/SKILL.md",
+        "skill://bench/transactional-email/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/activecampaign-automation/SKILL.md",
+        "skill://bench/internal-comms-community/SKILL.md",
+        "skill://bench/internal-comms-anthropic/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/nitrosend-email-platform-migration/SKILL.md"
+      ]
+    },
+    {
+      "group": 21,
+      "kind": "task",
+      "domain": "operations",
+      "language": "en",
+      "query": "Add new contacts to our mailing list and automate subscription updates.",
+      "context": "ActiveCampaign",
+      "gold": "skill://bench/activecampaign-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/activecampaign-automation/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/sendgrid-automation/SKILL.md",
+        "skill://bench/zoho-crm-automation/SKILL.md",
+        "skill://bench/hubspot-automation/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/activecampaign-automation/SKILL.md",
+        "skill://bench/nitrosend-email-platform-migration/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/sendgrid-automation/SKILL.md",
+        "skill://bench/zoho-crm-automation/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/activecampaign-automation/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/sendgrid-automation/SKILL.md",
+        "skill://bench/zoho-crm-automation/SKILL.md",
+        "skill://bench/hubspot-automation/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/activecampaign-automation/SKILL.md",
+        "skill://bench/nitrosend-email-platform-migration/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/sendgrid-automation/SKILL.md",
+        "skill://bench/outlook-automation/SKILL.md"
+      ]
+    },
+    {
+      "group": 21,
+      "kind": "task",
+      "domain": "operations",
+      "language": "zh",
+      "query": "把新联系人加入邮件订阅名单，自动更新订阅状态。",
+      "context": "Mailchimp",
+      "gold": "skill://bench/mailchimp-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/activecampaign-automation/SKILL.md",
+        "skill://bench/internal-comms-community/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/internal-comms-anthropic/SKILL.md",
+        "skill://bench/transactional-email/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/activecampaign-automation/SKILL.md",
+        "skill://bench/internal-comms-community/SKILL.md",
+        "skill://bench/internal-comms-anthropic/SKILL.md",
+        "skill://bench/candidate-talent-pool/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/activecampaign-automation/SKILL.md",
+        "skill://bench/internal-comms-community/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/internal-comms-anthropic/SKILL.md",
+        "skill://bench/transactional-email/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/mailchimp-automation/SKILL.md",
+        "skill://bench/internal-comms-community/SKILL.md",
+        "skill://bench/activecampaign-automation/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/internal-comms-anthropic/SKILL.md"
+      ]
+    },
+    {
+      "group": 21,
+      "kind": "task",
+      "domain": "operations",
+      "language": "en",
+      "query": "Add new contacts to our mailing list and automate subscription updates.",
+      "context": "Mailchimp",
+      "gold": "skill://bench/mailchimp-automation/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/activecampaign-automation/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/sendgrid-automation/SKILL.md",
+        "skill://bench/zoho-crm-automation/SKILL.md",
+        "skill://bench/hubspot-automation/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/activecampaign-automation/SKILL.md",
+        "skill://bench/mailchimp-automation/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/sendgrid-automation/SKILL.md",
+        "skill://bench/zoho-crm-automation/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/activecampaign-automation/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/sendgrid-automation/SKILL.md",
+        "skill://bench/zoho-crm-automation/SKILL.md",
+        "skill://bench/hubspot-automation/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/mailchimp-automation/SKILL.md",
+        "skill://bench/activecampaign-automation/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/sendgrid-automation/SKILL.md",
+        "skill://bench/outlook-automation/SKILL.md"
+      ]
+    },
+    {
+      "kind": "negative",
+      "language": "zh",
+      "query": "把九乘以七，只给出数字。",
+      "context": "Azure",
+      "gold": null,
+      "literal": [],
+      "hybrid": [],
+      "appended": [],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "kind": "negative",
+      "language": "en",
+      "query": "Multiply nine by seven. Just give the number.",
+      "context": "Azure",
+      "gold": null,
+      "literal": [],
+      "hybrid": [],
+      "appended": [],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "kind": "negative",
+      "language": "zh",
+      "query": "把字母 b、a、c 按字母表顺序列出。",
+      "context": "Python",
+      "gold": null,
+      "literal": [],
+      "hybrid": [],
+      "appended": [],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "kind": "negative",
+      "language": "en",
+      "query": "Put b, a and c in alphabetical order.",
+      "context": "Python",
+      "gold": null,
+      "literal": [],
+      "hybrid": [],
+      "appended": [],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "kind": "negative",
+      "language": "zh",
+      "query": "请到我办公室亲手关上窗户。",
+      "context": "Slack",
+      "gold": null,
+      "literal": [],
+      "hybrid": [],
+      "appended": [],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "kind": "negative",
+      "language": "en",
+      "query": "Come to my office and physically close the window.",
+      "context": "Slack",
+      "gold": null,
+      "literal": [],
+      "hybrid": [],
+      "appended": [],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "kind": "negative",
+      "language": "zh",
+      "query": "看一下我桌上那本书实际翻到了第几页。",
+      "context": "GCP",
+      "gold": null,
+      "literal": [],
+      "hybrid": [],
+      "appended": [],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "kind": "negative",
+      "language": "en",
+      "query": "Look at the book on my desk in person and tell me which page it is open to.",
+      "context": "GCP",
+      "gold": null,
+      "literal": [],
+      "hybrid": [],
+      "appended": [],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "kind": "negative",
+      "language": "zh",
+      "query": "亲手摸一下会议室的杯子，告诉我是否还烫。",
+      "context": "Go",
+      "gold": null,
+      "literal": [],
+      "hybrid": [],
+      "appended": [],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "kind": "negative",
+      "language": "en",
+      "query": "Touch the mug in the meeting room and tell me if it still feels hot.",
+      "context": "Go",
+      "gold": null,
+      "literal": [],
+      "hybrid": [],
+      "appended": [],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "kind": "negative",
+      "language": "zh",
+      "query": "把字母串 abcd 倒过来，只返回四个字母。",
+      "context": "Java",
+      "gold": null,
+      "literal": [],
+      "hybrid": [],
+      "appended": [],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "kind": "negative",
+      "language": "en",
+      "query": "Reverse abcd and return only the four letters.",
+      "context": "Java",
+      "gold": null,
+      "literal": [],
+      "hybrid": [],
+      "appended": [],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "kind": "negative",
+      "language": "zh",
+      "query": "请现场听一下门外现在有没有脚步声。",
+      "context": "Discord",
+      "gold": null,
+      "literal": [],
+      "hybrid": [],
+      "appended": [],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "kind": "negative",
+      "language": "en",
+      "query": "In person, listen for footsteps outside the door right now.",
+      "context": "Discord",
+      "gold": null,
+      "literal": [],
+      "hybrid": [],
+      "appended": [],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "kind": "negative",
+      "language": "zh",
+      "query": "去仓库实际数一下有几把折叠椅。",
+      "context": "AWS",
+      "gold": null,
+      "literal": [],
+      "hybrid": [],
+      "appended": [],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "kind": "negative",
+      "language": "en",
+      "query": "Go to the warehouse and physically count the folding chairs.",
+      "context": "AWS",
+      "gold": null,
+      "literal": [],
+      "hybrid": [],
+      "appended": [],
+      "classic": [],
+      "semantic": []
+    },
+    {
+      "kind": "exact",
+      "query": "sveltekit",
+      "context": "React",
+      "gold": "skill://bench/sveltekit/SKILL.md",
+      "literal": [
+        "skill://bench/markstream-svelte/SKILL.md",
+        "skill://bench/sveltekit/SKILL.md"
+      ],
+      "hybrid": [
+        "skill://bench/sveltekit/SKILL.md",
+        "skill://bench/super-code/rust/SKILL.md",
+        "skill://bench/bug-bounty/SKILL.md",
+        "skill://bench/claude-scientific-skills/SKILL.md",
+        "skill://bench/supabase/SKILL.md"
+      ],
+      "appended": [],
+      "classic": [
+        "skill://bench/sveltekit/SKILL.md",
+        "skill://bench/super-code/rust/SKILL.md",
+        "skill://bench/bug-bounty/SKILL.md",
+        "skill://bench/claude-scientific-skills/SKILL.md",
+        "skill://bench/supabase/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/sveltekit/SKILL.md",
+        "skill://bench/react-component-performance/SKILL.md",
+        "skill://bench/react-patterns/SKILL.md",
+        "skill://bench/super-code/rust/SKILL.md",
+        "skill://bench/variant/SKILL.md"
+      ]
+    },
+    {
+      "kind": "exact",
+      "query": "cypress-skill",
+      "context": "Jest",
+      "gold": "skill://bench/cypress-skill/SKILL.md",
+      "literal": [
+        "skill://bench/cypress-skill/SKILL.md"
+      ],
+      "hybrid": [
+        "skill://bench/cypress-skill/SKILL.md",
+        "skill://bench/writing-skills/SKILL.md",
+        "skill://bench/bug-bounty/SKILL.md",
+        "skill://bench/hunt-xss/SKILL.md",
+        "skill://bench/cc-skill-project-guidelines-example/SKILL.md"
+      ],
+      "appended": [],
+      "classic": [
+        "skill://bench/cypress-skill/SKILL.md",
+        "skill://bench/writing-skills/SKILL.md",
+        "skill://bench/bug-bounty/SKILL.md",
+        "skill://bench/hunt-xss/SKILL.md",
+        "skill://bench/cc-skill-project-guidelines-example/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/cypress-skill/SKILL.md",
+        "skill://bench/jest-skill/SKILL.md",
+        "skill://bench/hunt-xss/SKILL.md",
+        "skill://bench/bug-bounty/SKILL.md",
+        "skill://bench/claude-scientific-skills/SKILL.md"
+      ]
+    },
+    {
+      "kind": "exact",
+      "query": "prisma-expert",
+      "context": "Drizzle",
+      "gold": "skill://bench/prisma-expert/SKILL.md",
+      "literal": [
+        "skill://bench/prisma-expert/SKILL.md"
+      ],
+      "hybrid": [
+        "skill://bench/prisma-expert/SKILL.md",
+        "skill://bench/daily/SKILL.md",
+        "skill://bench/supabase/SKILL.md",
+        "skill://bench/bug-bounty/SKILL.md",
+        "skill://bench/code-reviewer/SKILL.md"
+      ],
+      "appended": [],
+      "classic": [
+        "skill://bench/prisma-expert/SKILL.md",
+        "skill://bench/daily/SKILL.md",
+        "skill://bench/supabase/SKILL.md",
+        "skill://bench/bug-bounty/SKILL.md",
+        "skill://bench/code-reviewer/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/prisma-expert/SKILL.md",
+        "skill://bench/drizzle-orm-expert/SKILL.md",
+        "skill://bench/bug-bounty/SKILL.md",
+        "skill://bench/code-reviewer/SKILL.md",
+        "skill://bench/drizzle-migration-conflict/SKILL.md"
+      ]
+    },
+    {
+      "kind": "exact",
+      "query": "docker-compose",
+      "context": "Kubernetes",
+      "gold": "skill://bench/docker-compose/SKILL.md",
+      "literal": [
+        "skill://bench/docker-compose/SKILL.md",
+        "skill://bench/odoo-docker-deployment/SKILL.md"
+      ],
+      "hybrid": [
+        "skill://bench/docker-compose/SKILL.md",
+        "skill://bench/docker-management/SKILL.md",
+        "skill://bench/odoo-docker-deployment/SKILL.md",
+        "skill://bench/android-jetpack-compose-expert/SKILL.md",
+        "skill://bench/expo-ui-jetpack-compose/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/docker-compose/SKILL.md",
+        "skill://bench/hunt-k8s/SKILL.md",
+        "skill://bench/kubernetes-ops/SKILL.md",
+        "skill://bench/odoo-docker-deployment/SKILL.md",
+        "skill://bench/docker-management/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/docker-compose/SKILL.md",
+        "skill://bench/docker-management/SKILL.md",
+        "skill://bench/odoo-docker-deployment/SKILL.md",
+        "skill://bench/hunt-k8s/SKILL.md",
+        "skill://bench/android-jetpack-compose-expert/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/docker-compose/SKILL.md",
+        "skill://bench/hunt-k8s/SKILL.md",
+        "skill://bench/kubernetes-ops/SKILL.md",
+        "skill://bench/docker-management/SKILL.md",
+        "skill://bench/kubernetes-deployment/SKILL.md"
+      ]
+    },
+    {
+      "kind": "exact",
+      "query": "flUTter-expert",
+      "context": "Swift",
+      "gold": "skill://bench/flutter-expert/SKILL.md",
+      "literal": [
+        "skill://bench/flutter-expert/SKILL.md"
+      ],
+      "hybrid": [
+        "skill://bench/flutter-expert/SKILL.md",
+        "skill://bench/super-code/dart/SKILL.md",
+        "skill://bench/supabase/SKILL.md",
+        "skill://bench/super-code/kotlin/SKILL.md",
+        "skill://bench/code-reviewer/SKILL.md"
+      ],
+      "appended": [],
+      "classic": [
+        "skill://bench/flutter-expert/SKILL.md",
+        "skill://bench/super-code/dart/SKILL.md",
+        "skill://bench/supabase/SKILL.md",
+        "skill://bench/super-code/kotlin/SKILL.md",
+        "skill://bench/code-reviewer/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/flutter-expert/SKILL.md",
+        "skill://bench/super-code/swift/SKILL.md",
+        "skill://bench/swift-concurrency-expert/SKILL.md",
+        "skill://bench/super-code/dart/SKILL.md",
+        "skill://bench/write-swift/SKILL.md"
+      ]
+    },
+    {
+      "kind": "exact",
+      "query": "react-flow-architect",
+      "context": "Angular",
+      "gold": "skill://bench/react-flow-architect/SKILL.md",
+      "literal": [
+        "skill://bench/react-flow-architect/SKILL.md"
+      ],
+      "hybrid": [
+        "skill://bench/react-flow-architect/SKILL.md",
+        "skill://bench/react-flow-node-ts/SKILL.md",
+        "skill://bench/architect-review/SKILL.md",
+        "skill://bench/ux-flow/SKILL.md",
+        "skill://bench/backend-architect/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/react-flow-architect/SKILL.md",
+        "skill://bench/react-flow-node-ts/SKILL.md",
+        "skill://bench/angular-migration/SKILL.md",
+        "skill://bench/ux-flow/SKILL.md",
+        "skill://bench/api-integration-architect/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/react-flow-architect/SKILL.md",
+        "skill://bench/react-flow-node-ts/SKILL.md",
+        "skill://bench/architect-review/SKILL.md",
+        "skill://bench/ux-flow/SKILL.md",
+        "skill://bench/backend-architect/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/react-flow-architect/SKILL.md",
+        "skill://bench/angular-migration/SKILL.md",
+        "skill://bench/angular-ui-patterns/SKILL.md",
+        "skill://bench/react-flow-node-ts/SKILL.md",
+        "skill://bench/angular-best-practices/SKILL.md"
+      ]
+    },
+    {
+      "kind": "exact",
+      "query": "aws-lambda",
+      "context": "Azure",
+      "gold": "skill://bench/aws-lambda/SKILL.md",
+      "literal": [
+        "skill://bench/aws-lambda/SKILL.md"
+      ],
+      "hybrid": [
+        "skill://bench/aws-lambda/SKILL.md",
+        "skill://bench/bug-bounty/SKILL.md",
+        "skill://bench/terraform-skill/SKILL.md",
+        "skill://bench/super-code/python/SKILL.md",
+        "skill://bench/supabase/SKILL.md"
+      ],
+      "appended": [],
+      "classic": [
+        "skill://bench/aws-lambda/SKILL.md",
+        "skill://bench/bug-bounty/SKILL.md",
+        "skill://bench/terraform-skill/SKILL.md",
+        "skill://bench/super-code/python/SKILL.md",
+        "skill://bench/supabase/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/aws-lambda/SKILL.md",
+        "skill://bench/cloud-devops/SKILL.md",
+        "skill://bench/cloud-iam-deep/SKILL.md",
+        "skill://bench/azure-eventhub-dotnet/SKILL.md",
+        "skill://bench/multi-cloud-architecture/SKILL.md"
+      ]
+    },
+    {
+      "kind": "exact",
+      "query": "JIRA-automation",
+      "context": "Linear",
+      "gold": "skill://bench/jira-automation/SKILL.md",
+      "literal": [
+        "skill://bench/jira-automation/SKILL.md"
+      ],
+      "hybrid": [
+        "skill://bench/jira-automation/SKILL.md",
+        "skill://bench/bug-bounty/SKILL.md",
+        "skill://bench/super-code/java/SKILL.md",
+        "skill://bench/daily/SKILL.md",
+        "skill://bench/ai-keyword-explainer/SKILL.md"
+      ],
+      "appended": [],
+      "classic": [
+        "skill://bench/jira-automation/SKILL.md",
+        "skill://bench/bug-bounty/SKILL.md",
+        "skill://bench/super-code/java/SKILL.md",
+        "skill://bench/daily/SKILL.md",
+        "skill://bench/ai-keyword-explainer/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/jira-automation/SKILL.md",
+        "skill://bench/linear-claude-skill/SKILL.md",
+        "skill://bench/linear-automation/SKILL.md",
+        "skill://bench/bug-bounty/SKILL.md",
+        "skill://bench/super-code/java/SKILL.md"
+      ]
+    }
+  ],
+  "parity": [
+    {
+      "query": "下周有人休假，按每个人能工作的小时数和已排任务做张表，标红排不下的同事。",
+      "hybrid": [
+        "skill://bench/attendance/SKILL.md",
+        "skill://bench/remote-work-tracker/SKILL.md",
+        "skill://bench/leave-management/SKILL.md",
+        "skill://bench/capacity-workload-planner/SKILL.md",
+        "skill://bench/flight-deck/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/attendance/SKILL.md",
+        "skill://bench/remote-work-tracker/SKILL.md",
+        "skill://bench/leave-management/SKILL.md",
+        "skill://bench/capacity-workload-planner/SKILL.md",
+        "skill://bench/flight-deck/SKILL.md"
+      ]
+    },
+    {
+      "query": "Compare next week’s assignments with hours left after time off and flag anyone booked beyond their capacity.",
+      "hybrid": [
+        "skill://bench/capacity-workload-planner/SKILL.md",
+        "skill://bench/time-tracking/SKILL.md",
+        "skill://bench/remote-work-tracker/SKILL.md",
+        "skill://bench/attendance/SKILL.md",
+        "skill://bench/leave-management/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/capacity-workload-planner/SKILL.md",
+        "skill://bench/time-tracking/SKILL.md",
+        "skill://bench/remote-work-tracker/SKILL.md",
+        "skill://bench/attendance/SKILL.md",
+        "skill://bench/leave-management/SKILL.md"
+      ]
+    },
+    {
+      "query": "把过去接触过、目前没投递的候选人整理成可回访的名单，注明推荐渠道、联系许可和上次沟通日期。",
+      "hybrid": [
+        "skill://bench/candidate-talent-pool/SKILL.md",
+        "skill://bench/internal-communication/SKILL.md",
+        "skill://bench/offer-appointment/SKILL.md",
+        "skill://bench/permission-manager/SKILL.md",
+        "skill://bench/policy-acknowledgement/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/candidate-talent-pool/SKILL.md",
+        "skill://bench/internal-communication/SKILL.md",
+        "skill://bench/offer-appointment/SKILL.md",
+        "skill://bench/permission-manager/SKILL.md",
+        "skill://bench/policy-acknowledgement/SKILL.md"
+      ]
+    },
+    {
+      "query": "Organize past prospects for future hiring outreach. Track who referred them, when they consented to contact and when we last spoke.",
+      "hybrid": [
+        "skill://bench/candidate-talent-pool/SKILL.md",
+        "skill://bench/alumni-re-hire-tracker/SKILL.md",
+        "skill://bench/geo-prospect/SKILL.md",
+        "skill://bench/outreachgenie-list-audit/SKILL.md",
+        "skill://bench/footval-follow-matches-and-tables/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/candidate-talent-pool/SKILL.md",
+        "skill://bench/alumni-re-hire-tracker/SKILL.md",
+        "skill://bench/geo-prospect/SKILL.md",
+        "skill://bench/outreachgenie-list-audit/SKILL.md",
+        "skill://bench/footval-follow-matches-and-tables/SKILL.md"
+      ]
+    },
+    {
+      "query": "为月底离职的员工建交接台账，列出最后工作日、交接人、设备归还、账号关闭和结清状态。",
+      "hybrid": [
+        "skill://bench/leave-management/SKILL.md",
+        "skill://bench/day-book/SKILL.md",
+        "skill://bench/offboarding-exit/SKILL.md",
+        "skill://bench/monthly-closing-statements/SKILL.md",
+        "skill://bench/accounting-audit-system-builder/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/leave-management/SKILL.md",
+        "skill://bench/day-book/SKILL.md",
+        "skill://bench/offboarding-exit/SKILL.md",
+        "skill://bench/monthly-closing-statements/SKILL.md",
+        "skill://bench/accounting-audit-system-builder/SKILL.md"
+      ]
+    },
+    {
+      "query": "Build a tracker for departing employees with their final day, handover owner, equipment returns, access removal and final settlement.",
+      "hybrid": [
+        "skill://bench/offboarding-exit/SKILL.md",
+        "skill://bench/leave-management/SKILL.md",
+        "skill://bench/probation-tracker/SKILL.md",
+        "skill://bench/remote-work-tracker/SKILL.md",
+        "skill://bench/policy-acknowledgement/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/offboarding-exit/SKILL.md",
+        "skill://bench/leave-management/SKILL.md",
+        "skill://bench/probation-tracker/SKILL.md",
+        "skill://bench/remote-work-tracker/SKILL.md",
+        "skill://bench/policy-acknowledgement/SKILL.md"
+      ]
+    },
+    {
+      "query": "把工程师各职级要求整理成表，注明每项能力要达到的熟练程度以及如何评估。",
+      "hybrid": [
+        "skill://bench/competency-matrix/SKILL.md",
+        "skill://bench/family-health-analyzer/SKILL.md",
+        "skill://bench/travel-health-analyzer/SKILL.md",
+        "skill://bench/makepad-dsl/SKILL.md",
+        "skill://bench/ai-analyzer/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/competency-matrix/SKILL.md",
+        "skill://bench/family-health-analyzer/SKILL.md",
+        "skill://bench/travel-health-analyzer/SKILL.md",
+        "skill://bench/makepad-dsl/SKILL.md",
+        "skill://bench/ai-analyzer/SKILL.md"
+      ]
+    },
+    {
+      "query": "Map each engineering grade to the proficiencies expected in each skill area and the assessment method for each one.",
+      "hybrid": [
+        "skill://bench/competency-matrix/SKILL.md",
+        "skill://bench/skill-issue/SKILL.md",
+        "skill://bench/skill-gap-analysis/SKILL.md",
+        "skill://bench/claude-scientific-skills/SKILL.md",
+        "skill://bench/theme-factory/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/competency-matrix/SKILL.md",
+        "skill://bench/skill-issue/SKILL.md",
+        "skill://bench/skill-gap-analysis/SKILL.md",
+        "skill://bench/claude-scientific-skills/SKILL.md",
+        "skill://bench/theme-factory/SKILL.md"
+      ]
+    },
+    {
+      "query": "仓库盘点后，按商品列出实盘和账面数量、差异金额、破损原因及调整审批人。",
+      "hybrid": [
+        "skill://bench/inventory-stock-reconciliation/SKILL.md",
+        "skill://bench/day-book/SKILL.md",
+        "skill://bench/party-ledger-reconciliation/SKILL.md",
+        "skill://bench/monthly-closing-statements/SKILL.md",
+        "skill://bench/odoo-inventory-optimizer/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/inventory-stock-reconciliation/SKILL.md",
+        "skill://bench/day-book/SKILL.md",
+        "skill://bench/party-ledger-reconciliation/SKILL.md",
+        "skill://bench/monthly-closing-statements/SKILL.md",
+        "skill://bench/odoo-inventory-optimizer/SKILL.md"
+      ]
+    },
+    {
+      "query": "Reconcile warehouse counts with book quantities by item. Show the value of each discrepancy, damage reasons and adjustment approvals.",
+      "hybrid": [
+        "skill://bench/inventory-stock-reconciliation/SKILL.md",
+        "skill://bench/party-ledger-reconciliation/SKILL.md",
+        "skill://bench/warehouse/SKILL.md",
+        "skill://bench/day-book/SKILL.md",
+        "skill://bench/audit-log/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/inventory-stock-reconciliation/SKILL.md",
+        "skill://bench/party-ledger-reconciliation/SKILL.md",
+        "skill://bench/warehouse/SKILL.md",
+        "skill://bench/day-book/SKILL.md",
+        "skill://bench/audit-log/SKILL.md"
+      ]
+    },
+    {
+      "query": "几家工厂的电费里需量费太高，比较不同电价方案和签长期绿电协议的影响。",
+      "hybrid": [
+        "skill://bench/energy-procurement/SKILL.md",
+        "skill://bench/code-showcase-testing-patterns/SKILL.md",
+        "skill://bench/pricing/SKILL.md",
+        "skill://bench/testing-patterns/SKILL.md",
+        "skill://bench/options-flow-analyzer/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/energy-procurement/SKILL.md",
+        "skill://bench/code-showcase-testing-patterns/SKILL.md",
+        "skill://bench/pricing/SKILL.md",
+        "skill://bench/testing-patterns/SKILL.md",
+        "skill://bench/options-flow-analyzer/SKILL.md"
+      ]
+    },
+    {
+      "query": "Our factories pay steep demand charges. Compare electricity tariffs and the implications of a long-term renewable power purchase agreement.",
+      "hybrid": [
+        "skill://bench/energy-procurement/SKILL.md",
+        "skill://bench/odoo-purchase-workflow/SKILL.md",
+        "skill://bench/conversation-memory/SKILL.md",
+        "skill://bench/purchase-accounting/SKILL.md",
+        "skill://bench/legal-advisor/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/energy-procurement/SKILL.md",
+        "skill://bench/odoo-purchase-workflow/SKILL.md",
+        "skill://bench/conversation-memory/SKILL.md",
+        "skill://bench/purchase-accounting/SKILL.md",
+        "skill://bench/legal-advisor/SKILL.md"
+      ]
+    },
+    {
+      "query": "运输途中有两箱货破损，承运商不承认责任。帮我整理取证清单、补救选项和沟通草稿。",
+      "hybrid": [
+        "skill://bench/supabase/SKILL.md",
+        "skill://bench/carrier-relationship-management/SKILL.md",
+        "skill://bench/c4-container/SKILL.md",
+        "skill://bench/bug-bounty/SKILL.md",
+        "skill://bench/evolution/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/supabase/SKILL.md",
+        "skill://bench/carrier-relationship-management/SKILL.md",
+        "skill://bench/c4-container/SKILL.md",
+        "skill://bench/bug-bounty/SKILL.md",
+        "skill://bench/evolution/SKILL.md"
+      ]
+    },
+    {
+      "query": "Two cartons arrived damaged and the carrier disputes responsibility. Outline the evidence to collect, possible remedies and a draft message.",
+      "hybrid": [
+        "skill://bench/logistics-exception-management/SKILL.md",
+        "skill://bench/carrier-relationship-management/SKILL.md",
+        "skill://bench/ai-content-outline-generator/SKILL.md",
+        "skill://bench/crossframe-public/SKILL.md",
+        "skill://bench/omentir-linkedin-outreach/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/logistics-exception-management/SKILL.md",
+        "skill://bench/carrier-relationship-management/SKILL.md",
+        "skill://bench/ai-content-outline-generator/SKILL.md",
+        "skill://bench/crossframe-public/SKILL.md",
+        "skill://bench/omentir-linkedin-outreach/SKILL.md"
+      ]
+    },
+    {
+      "query": "按部门、岗位和级别，把内部工资区间与市场的最低值、中位数、最高值放在一张对照表里。",
+      "hybrid": [
+        "skill://bench/salary-benchmarking/SKILL.md",
+        "skill://bench/value-curve/SKILL.md",
+        "skill://bench/footval-value-and-compare-players/SKILL.md",
+        "skill://bench/keyword-comparison-tool/SKILL.md",
+        "skill://bench/salary-wage-accounting/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/salary-benchmarking/SKILL.md",
+        "skill://bench/value-curve/SKILL.md",
+        "skill://bench/footval-value-and-compare-players/SKILL.md",
+        "skill://bench/keyword-comparison-tool/SKILL.md",
+        "skill://bench/salary-wage-accounting/SKILL.md"
+      ]
+    },
+    {
+      "query": "Compare internal pay bands against market figures by department, role and grade, showing the low, median and high for each.",
+      "hybrid": [
+        "skill://bench/salary-benchmarking/SKILL.md",
+        "skill://bench/payroll-finance/SKILL.md",
+        "skill://bench/invokely-statistics/SKILL.md",
+        "skill://bench/people-directory/SKILL.md",
+        "skill://bench/ai-dev-jobs-mcp/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/salary-benchmarking/SKILL.md",
+        "skill://bench/payroll-finance/SKILL.md",
+        "skill://bench/invokely-statistics/SKILL.md",
+        "skill://bench/people-directory/SKILL.md",
+        "skill://bench/ai-dev-jobs-mcp/SKILL.md"
+      ]
+    },
+    {
+      "query": "做一份月末关账清单，跟踪现金、银行和存货对账，列出未处理调整、应收应付和复核人。",
+      "hybrid": [
+        "skill://bench/monthly-closing-statements/SKILL.md",
+        "skill://bench/inventory-stock-reconciliation/SKILL.md",
+        "skill://bench/day-book/SKILL.md",
+        "skill://bench/accounting-audit-system-builder/SKILL.md",
+        "skill://bench/petty-cash-management/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/monthly-closing-statements/SKILL.md",
+        "skill://bench/inventory-stock-reconciliation/SKILL.md",
+        "skill://bench/day-book/SKILL.md",
+        "skill://bench/accounting-audit-system-builder/SKILL.md",
+        "skill://bench/petty-cash-management/SKILL.md"
+      ]
+    },
+    {
+      "query": "Set up a month-end close register with cash, bank and stock reconciliations, unresolved adjustments, receivables, payables and reviewer.",
+      "hybrid": [
+        "skill://bench/monthly-closing-statements/SKILL.md",
+        "skill://bench/inventory-stock-reconciliation/SKILL.md",
+        "skill://bench/day-book/SKILL.md",
+        "skill://bench/petty-cash-management/SKILL.md",
+        "skill://bench/audit-preparation/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/monthly-closing-statements/SKILL.md",
+        "skill://bench/inventory-stock-reconciliation/SKILL.md",
+        "skill://bench/day-book/SKILL.md",
+        "skill://bench/petty-cash-management/SKILL.md",
+        "skill://bench/audit-preparation/SKILL.md"
+      ]
+    },
+    {
+      "query": "要请印厂做一批名片，整理下单规格，包含成品尺寸、出血、纸张克重、色彩模式和表面工艺。",
+      "hybrid": [
+        "skill://bench/brand-kit-print-collateral/SKILL.md",
+        "skill://bench/product-description-generator/SKILL.md",
+        "skill://bench/ui-design/SKILL.md",
+        "skill://bench/zapier-make-patterns/SKILL.md",
+        "skill://bench/purchase-accounting/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/brand-kit-print-collateral/SKILL.md",
+        "skill://bench/product-description-generator/SKILL.md",
+        "skill://bench/ui-design/SKILL.md",
+        "skill://bench/zapier-make-patterns/SKILL.md",
+        "skill://bench/purchase-accounting/SKILL.md"
+      ]
+    },
+    {
+      "query": "Prepare a print order sheet for business cards with trim dimensions, bleed, paper weight, color mode and finish.",
+      "hybrid": [
+        "skill://bench/brand-kit-print-collateral/SKILL.md",
+        "skill://bench/ios-screens/SKILL.md",
+        "skill://bench/liuguang-banlan-ui/SKILL.md",
+        "skill://bench/logo-image-design/SKILL.md",
+        "skill://bench/emergency-card/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/brand-kit-print-collateral/SKILL.md",
+        "skill://bench/ios-screens/SKILL.md",
+        "skill://bench/liuguang-banlan-ui/SKILL.md",
+        "skill://bench/logo-image-design/SKILL.md",
+        "skill://bench/emergency-card/SKILL.md"
+      ]
+    },
+    {
+      "query": "夜班要接手了。把仍在处理的故障、临时措施和下次检查时间整理成交班说明。",
+      "hybrid": [
+        "skill://bench/agent-squad/max/SKILL.md",
+        "skill://bench/on-call-handoff-patterns/SKILL.md",
+        "skill://bench/bug-bounty/SKILL.md",
+        "skill://bench/sred-project-organizer/SKILL.md",
+        "skill://bench/short/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/agent-squad/max/SKILL.md",
+        "skill://bench/on-call-handoff-patterns/SKILL.md",
+        "skill://bench/bug-bounty/SKILL.md",
+        "skill://bench/sred-project-organizer/SKILL.md",
+        "skill://bench/short/SKILL.md"
+      ]
+    },
+    {
+      "query": "Write an on-call shift handover for the night team covering open incidents, temporary mitigations and the next check-in.",
+      "hybrid": [
+        "skill://bench/handover/SKILL.md",
+        "skill://bench/on-call-handoff-patterns/SKILL.md",
+        "skill://bench/incident-management/SKILL.md",
+        "skill://bench/incident-runbook-templates/SKILL.md",
+        "skill://bench/alerting-oncall/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/handover/SKILL.md",
+        "skill://bench/on-call-handoff-patterns/SKILL.md",
+        "skill://bench/incident-management/SKILL.md",
+        "skill://bench/incident-runbook-templates/SKILL.md",
+        "skill://bench/alerting-oncall/SKILL.md"
+      ]
+    },
+    {
+      "query": "逐条核实这份报告的参考文献，找出查不到出处或原文不支持报告说法的引用。",
+      "hybrid": [
+        "skill://bench/verify-citations/SKILL.md",
+        "skill://bench/product-decision-agent/SKILL.md",
+        "skill://bench/family-health-analyzer/SKILL.md",
+        "skill://bench/ai-analyzer/SKILL.md",
+        "skill://bench/health-trend-analyzer/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/verify-citations/SKILL.md",
+        "skill://bench/product-decision-agent/SKILL.md",
+        "skill://bench/family-health-analyzer/SKILL.md",
+        "skill://bench/ai-analyzer/SKILL.md",
+        "skill://bench/health-trend-analyzer/SKILL.md"
+      ]
+    },
+    {
+      "query": "Check the report’s references against actual sources and flag any citation that is missing or does not support its claim.",
+      "hybrid": [
+        "skill://bench/verify-citations/SKILL.md",
+        "skill://bench/fact-check-x-complete/SKILL.md",
+        "skill://bench/ai-prompt-regression-testing/SKILL.md",
+        "skill://bench/verification-before-completion/SKILL.md",
+        "skill://bench/check-identity-pack/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/verify-citations/SKILL.md",
+        "skill://bench/fact-check-x-complete/SKILL.md",
+        "skill://bench/ai-prompt-regression-testing/SKILL.md",
+        "skill://bench/verification-before-completion/SKILL.md",
+        "skill://bench/check-identity-pack/SKILL.md"
+      ]
+    },
+    {
+      "query": "校对这份英文技术规范，逐条给原句、建议和理由，重点检查术语一致性和标点，保留原稿。",
+      "hybrid": [
+        "skill://bench/tech-writing-proofread/SKILL.md",
+        "skill://bench/short/SKILL.md",
+        "skill://bench/detect-ai-text/SKILL.md",
+        "skill://bench/bluebook-writing/SKILL.md",
+        "skill://bench/better-typography/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/tech-writing-proofread/SKILL.md",
+        "skill://bench/short/SKILL.md",
+        "skill://bench/detect-ai-text/SKILL.md",
+        "skill://bench/bluebook-writing/SKILL.md",
+        "skill://bench/better-typography/SKILL.md"
+      ]
+    },
+    {
+      "query": "Proofread the English API spec for terminology and punctuation. Leave the original intact and list each excerpt, correction and rationale.",
+      "hybrid": [
+        "skill://bench/tech-writing-proofread/SKILL.md",
+        "skill://bench/professional-proofreader/SKILL.md",
+        "skill://bench/openapi-spec-generation/SKILL.md",
+        "skill://bench/axiom/SKILL.md",
+        "skill://bench/api-documentation/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/tech-writing-proofread/SKILL.md",
+        "skill://bench/professional-proofreader/SKILL.md",
+        "skill://bench/openapi-spec-generation/SKILL.md",
+        "skill://bench/axiom/SKILL.md",
+        "skill://bench/api-documentation/SKILL.md"
+      ]
+    },
+    {
+      "query": "官网准备换域名。请盘点旧网址、规划跳转和规范链接切换，并起草请外站更新链接的通知。",
+      "hybrid": [
+        "skill://bench/domain-migration/SKILL.md",
+        "skill://bench/internal-linking-planner/SKILL.md",
+        "skill://bench/changelog-updates/SKILL.md",
+        "skill://bench/location-based-content-idea-generator/SKILL.md",
+        "skill://bench/email-issue-fixer/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/domain-migration/SKILL.md",
+        "skill://bench/internal-linking-planner/SKILL.md",
+        "skill://bench/changelog-updates/SKILL.md",
+        "skill://bench/location-based-content-idea-generator/SKILL.md",
+        "skill://bench/email-issue-fixer/SKILL.md"
+      ]
+    },
+    {
+      "query": "We’re moving our site to another domain. Inventory old URLs, map redirects, plan the canonical switch and draft backlink update requests.",
+      "hybrid": [
+        "skill://bench/domain-migration/SKILL.md",
+        "skill://bench/canonical-url-builder/SKILL.md",
+        "skill://bench/seo-directory-backlinks/SKILL.md",
+        "skill://bench/redirect-checker/SKILL.md",
+        "skill://bench/honest-link-outreach/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/domain-migration/SKILL.md",
+        "skill://bench/canonical-url-builder/SKILL.md",
+        "skill://bench/seo-directory-backlinks/SKILL.md",
+        "skill://bench/redirect-checker/SKILL.md",
+        "skill://bench/honest-link-outreach/SKILL.md"
+      ]
+    },
+    {
+      "query": "我们要增加阿拉伯语界面，请找出写死在代码里的文案，整理翻译文件，并检查从右向左排版。",
+      "hybrid": [
+        "skill://bench/better-interface/SKILL.md",
+        "skill://bench/i18n-localization/SKILL.md",
+        "skill://bench/baseline-ui/SKILL.md",
+        "skill://bench/interface-review/SKILL.md",
+        "skill://bench/hig-components-layout/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/better-interface/SKILL.md",
+        "skill://bench/i18n-localization/SKILL.md",
+        "skill://bench/baseline-ui/SKILL.md",
+        "skill://bench/interface-review/SKILL.md",
+        "skill://bench/hig-components-layout/SKILL.md"
+      ]
+    },
+    {
+      "query": "Prepare our app for Arabic by locating hardcoded UI strings, organizing locale files and checking right-to-left layout.",
+      "hybrid": [
+        "skill://bench/i18n-localization/SKILL.md",
+        "skill://bench/client-secret-exposure-audit/SKILL.md",
+        "skill://bench/design-it/ai-native-ui/SKILL.md",
+        "skill://bench/text-translator/SKILL.md",
+        "skill://bench/ui-page/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/i18n-localization/SKILL.md",
+        "skill://bench/client-secret-exposure-audit/SKILL.md",
+        "skill://bench/design-it/ai-native-ui/SKILL.md",
+        "skill://bench/text-translator/SKILL.md",
+        "skill://bench/ui-page/SKILL.md"
+      ]
+    },
+    {
+      "query": "把这张方形品牌图做成浏览器标签页和收藏夹里显示的小图标。",
+      "hybrid": [],
+      "semantic": []
+    },
+    {
+      "query": "Use this square brand image to make the small icon shown in browser tabs and bookmarks.",
+      "hybrid": [
+        "skill://bench/logo-to-stickers/SKILL.md",
+        "skill://bench/logo-image-design/SKILL.md",
+        "skill://bench/iconsax-library/SKILL.md",
+        "skill://bench/meta-tag-generator/SKILL.md",
+        "skill://bench/browser-bridge/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/logo-to-stickers/SKILL.md",
+        "skill://bench/logo-image-design/SKILL.md",
+        "skill://bench/iconsax-library/SKILL.md",
+        "skill://bench/meta-tag-generator/SKILL.md",
+        "skill://bench/browser-bridge/SKILL.md"
+      ]
+    },
+    {
+      "query": "帮我提取这段 YouTube 讲座的字幕，按主题整理要点和结论。",
+      "hybrid": [
+        "skill://bench/youtube-summarizer/SKILL.md",
+        "skill://bench/ingest-youtube/SKILL.md",
+        "skill://bench/youtube-full/SKILL.md",
+        "skill://bench/youtube-transcript/SKILL.md",
+        "skill://bench/youtube-transcript-skills/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/youtube-summarizer/SKILL.md",
+        "skill://bench/ingest-youtube/SKILL.md",
+        "skill://bench/youtube-full/SKILL.md",
+        "skill://bench/youtube-transcript/SKILL.md",
+        "skill://bench/youtube-transcript-skills/SKILL.md"
+      ]
+    },
+    {
+      "query": "Pull the transcript from this YouTube lecture and summarize its arguments and conclusions by topic.",
+      "hybrid": [
+        "skill://bench/ingest-youtube/SKILL.md",
+        "skill://bench/youtube-summarizer/SKILL.md",
+        "skill://bench/apify-youtube-transcript-scraper/SKILL.md",
+        "skill://bench/youtube-transcript/SKILL.md",
+        "skill://bench/youtube-transcript-skills/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/ingest-youtube/SKILL.md",
+        "skill://bench/youtube-summarizer/SKILL.md",
+        "skill://bench/apify-youtube-transcript-scraper/SKILL.md",
+        "skill://bench/youtube-transcript/SKILL.md",
+        "skill://bench/youtube-transcript-skills/SKILL.md"
+      ]
+    },
+    {
+      "query": "学校导入 OneRoster 1.2 增量包失败了。请查清单声明、文件编码和选课记录里的班级引用。",
+      "hybrid": [
+        "skill://bench/oneroster-csv-validator/SKILL.md",
+        "skill://bench/postman-openapi-converter/SKILL.md",
+        "skill://bench/lemmaly/SKILL.md",
+        "skill://bench/product-decision-agent/SKILL.md",
+        "skill://bench/hunt-cors/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/oneroster-csv-validator/SKILL.md",
+        "skill://bench/postman-openapi-converter/SKILL.md",
+        "skill://bench/lemmaly/SKILL.md",
+        "skill://bench/product-decision-agent/SKILL.md",
+        "skill://bench/hunt-cors/SKILL.md"
+      ]
+    },
+    {
+      "query": "Check why this OneRoster 1.2 delta CSV bundle failed to import. Inspect manifest entries, encoding and class references in enrollments.",
+      "hybrid": [
+        "skill://bench/oneroster-csv-validator/SKILL.md",
+        "skill://bench/weaviate/SKILL.md",
+        "skill://bench/postman-openapi-converter/SKILL.md",
+        "skill://bench/csv-manual-export/SKILL.md",
+        "skill://bench/sandbase-mcp/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/oneroster-csv-validator/SKILL.md",
+        "skill://bench/weaviate/SKILL.md",
+        "skill://bench/postman-openapi-converter/SKILL.md",
+        "skill://bench/csv-manual-export/SKILL.md",
+        "skill://bench/sandbase-mcp/SKILL.md"
+      ]
+    },
+    {
+      "query": "我有解码好的 NEXRAD 二级雷达扫描，想画带地理坐标、单位、时间和无效区遮罩的反射率图。",
+      "hybrid": [
+        "skill://bench/nexrad-radar-visualization/SKILL.md",
+        "skill://bench/nexrad-product-access/SKILL.md",
+        "skill://bench/nexrad-mosaic-construction/SKILL.md",
+        "skill://bench/noaa-radar-satellite-fetching/SKILL.md",
+        "skill://bench/nexrad-mosaic-access/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/nexrad-radar-visualization/SKILL.md",
+        "skill://bench/nexrad-product-access/SKILL.md",
+        "skill://bench/nexrad-mosaic-construction/SKILL.md",
+        "skill://bench/noaa-radar-satellite-fetching/SKILL.md",
+        "skill://bench/nexrad-mosaic-access/SKILL.md"
+      ]
+    },
+    {
+      "query": "Plot reflectivity from my decoded NEXRAD Level II scan with geographic coordinates, units, timestamp and invalid cells masked.",
+      "hybrid": [
+        "skill://bench/nexrad-radar-visualization/SKILL.md",
+        "skill://bench/nexrad-product-access/SKILL.md",
+        "skill://bench/nexrad-mosaic-access/SKILL.md",
+        "skill://bench/noaa-radar-satellite-fetching/SKILL.md",
+        "skill://bench/nexrad-mosaic-construction/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/nexrad-radar-visualization/SKILL.md",
+        "skill://bench/nexrad-product-access/SKILL.md",
+        "skill://bench/nexrad-mosaic-access/SKILL.md",
+        "skill://bench/noaa-radar-satellite-fetching/SKILL.md",
+        "skill://bench/nexrad-mosaic-construction/SKILL.md"
+      ]
+    },
+    {
+      "query": "在 Obsidian 里做一个 .base 文件，把未完成的笔记按项目筛选，提供表格和卡片两种视图。",
+      "hybrid": [
+        "skill://bench/obsidian-bases/SKILL.md",
+        "skill://bench/obsidian-markdown/SKILL.md",
+        "skill://bench/obsidian-cli/SKILL.md",
+        "skill://bench/libreoffice/base/SKILL.md",
+        "skill://bench/obsidian-clipper-template-creator/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/obsidian-bases/SKILL.md",
+        "skill://bench/obsidian-markdown/SKILL.md",
+        "skill://bench/obsidian-cli/SKILL.md",
+        "skill://bench/libreoffice/base/SKILL.md",
+        "skill://bench/obsidian-clipper-template-creator/SKILL.md"
+      ]
+    },
+    {
+      "query": "Create an Obsidian .base file with table and card views for unfinished notes, filterable by project.",
+      "hybrid": [
+        "skill://bench/obsidian-bases/SKILL.md",
+        "skill://bench/obsidian-markdown/SKILL.md",
+        "skill://bench/obsidian-cli/SKILL.md",
+        "skill://bench/json-canvas/SKILL.md",
+        "skill://bench/airtable-automation/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/obsidian-bases/SKILL.md",
+        "skill://bench/obsidian-markdown/SKILL.md",
+        "skill://bench/obsidian-cli/SKILL.md",
+        "skill://bench/json-canvas/SKILL.md",
+        "skill://bench/airtable-automation/SKILL.md"
+      ]
+    },
+    {
+      "query": "帮我检查这几条 cron 表达式，找出永远不会触发的日期，以及同时写星期和日号会导致多跑的任务。",
+      "hybrid": [
+        "skill://bench/cron-doctor/SKILL.md",
+        "skill://bench/agent-self-scheduling/SKILL.md",
+        "skill://bench/uptime-monitoring/SKILL.md",
+        "skill://bench/local-citation-finder/SKILL.md",
+        "skill://bench/n8n-expression-syntax/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/cron-doctor/SKILL.md",
+        "skill://bench/agent-self-scheduling/SKILL.md",
+        "skill://bench/uptime-monitoring/SKILL.md",
+        "skill://bench/local-citation-finder/SKILL.md",
+        "skill://bench/n8n-expression-syntax/SKILL.md"
+      ]
+    },
+    {
+      "query": "Audit these cron schedules for dates that can never fire and jobs that run too often when both weekday and day of month are set.",
+      "hybrid": [
+        "skill://bench/cron-doctor/SKILL.md",
+        "skill://bench/agent-self-scheduling/SKILL.md",
+        "skill://bench/uptime-monitoring/SKILL.md",
+        "skill://bench/performance-audit-static/SKILL.md",
+        "skill://bench/payroll-finance/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/cron-doctor/SKILL.md",
+        "skill://bench/agent-self-scheduling/SKILL.md",
+        "skill://bench/uptime-monitoring/SKILL.md",
+        "skill://bench/performance-audit-static/SKILL.md",
+        "skill://bench/payroll-finance/SKILL.md"
+      ]
+    },
+    {
+      "query": "拿现有的 Swagger 2.0 YAML 生成可直接导入 Postman 的 2.1 版请求集合文件。",
+      "hybrid": [
+        "skill://bench/postman-openapi-converter/SKILL.md",
+        "skill://bench/openapi-spec-generator/SKILL.md",
+        "skill://bench/postman-collection-generator/SKILL.md",
+        "skill://bench/makepad-2-0-animation/SKILL.md",
+        "skill://bench/makepad-2-0-dsl/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/postman-openapi-converter/SKILL.md",
+        "skill://bench/openapi-spec-generator/SKILL.md",
+        "skill://bench/postman-collection-generator/SKILL.md",
+        "skill://bench/makepad-2-0-animation/SKILL.md",
+        "skill://bench/makepad-2-0-dsl/SKILL.md"
+      ]
+    },
+    {
+      "query": "Turn our existing Swagger 2.0 YAML into an importable Postman collection in v2.1 JSON format.",
+      "hybrid": [
+        "skill://bench/postman-openapi-converter/SKILL.md",
+        "skill://bench/postman-collection-generator/SKILL.md",
+        "skill://bench/openapi-spec-generator/SKILL.md",
+        "skill://bench/postman-newman-automation/SKILL.md",
+        "skill://bench/fastapi-pro/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/postman-openapi-converter/SKILL.md",
+        "skill://bench/postman-collection-generator/SKILL.md",
+        "skill://bench/openapi-spec-generator/SKILL.md",
+        "skill://bench/postman-newman-automation/SKILL.md",
+        "skill://bench/fastapi-pro/SKILL.md"
+      ]
+    },
+    {
+      "query": "让预发布环境的注册邮件都进 Mailtrap 测试收件箱，再检查 HTML 和垃圾邮件评分，避免发给真实客户。",
+      "hybrid": [
+        "skill://bench/mailtrap-testing-with-sandbox/SKILL.md",
+        "skill://bench/mailtrap-sending-emails/SKILL.md",
+        "skill://bench/mailtrap-setting-up-sending-domain/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/html-injection-testing/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/mailtrap-testing-with-sandbox/SKILL.md",
+        "skill://bench/mailtrap-sending-emails/SKILL.md",
+        "skill://bench/mailtrap-setting-up-sending-domain/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/html-injection-testing/SKILL.md"
+      ]
+    },
+    {
+      "query": "Route staging signup emails to a Mailtrap sandbox inbox to inspect the HTML and spam score without reaching customers.",
+      "hybrid": [
+        "skill://bench/mailtrap-testing-with-sandbox/SKILL.md",
+        "skill://bench/mailtrap-sending-emails/SKILL.md",
+        "skill://bench/developer-sandbox/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/cooper-email/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/mailtrap-testing-with-sandbox/SKILL.md",
+        "skill://bench/mailtrap-sending-emails/SKILL.md",
+        "skill://bench/developer-sandbox/SKILL.md",
+        "skill://bench/mailtrap-managing-contacts/SKILL.md",
+        "skill://bench/cooper-email/SKILL.md"
+      ]
+    },
+    {
+      "query": "审批前静态检查 MCP 配置，列出 npx 启动项里会随时间漂移的包版本，任何服务都不要拉起。",
+      "hybrid": [
+        "skill://bench/mcp-dependency-drift-audit/SKILL.md",
+        "skill://bench/outreachgenie-list-audit/SKILL.md",
+        "skill://bench/aws-mcp-setup/SKILL.md",
+        "skill://bench/darpa-audit/SKILL.md",
+        "skill://bench/mcp-builder-ms/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/mcp-dependency-drift-audit/SKILL.md",
+        "skill://bench/outreachgenie-list-audit/SKILL.md",
+        "skill://bench/aws-mcp-setup/SKILL.md",
+        "skill://bench/darpa-audit/SKILL.md",
+        "skill://bench/mcp-builder-ms/SKILL.md"
+      ]
+    },
+    {
+      "query": "Before approving our MCP configuration, identify unpinned npx package references that could change over time. Do not launch the servers.",
+      "hybrid": [
+        "skill://bench/mcp-dependency-drift-audit/SKILL.md",
+        "skill://bench/not-human-search-mcp/SKILL.md",
+        "skill://bench/mcp-server/SKILL.md",
+        "skill://bench/what-could-break/SKILL.md",
+        "skill://bench/skill-security-audit/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/mcp-dependency-drift-audit/SKILL.md",
+        "skill://bench/not-human-search-mcp/SKILL.md",
+        "skill://bench/mcp-server/SKILL.md",
+        "skill://bench/what-could-break/SKILL.md",
+        "skill://bench/skill-security-audit/SKILL.md"
+      ]
+    },
+    {
+      "query": "给 n8n 流程补上失败分支，临时请求错误要重试，重试耗尽后转到统一的 Error Trigger 流程。",
+      "hybrid": [
+        "skill://bench/n8n-error-handling/SKILL.md",
+        "skill://bench/n8n-validation-expert/SKILL.md",
+        "skill://bench/n8n-expression-syntax/SKILL.md",
+        "skill://bench/n8n-code-javascript/SKILL.md",
+        "skill://bench/n8n-workflow-patterns/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/n8n-error-handling/SKILL.md",
+        "skill://bench/n8n-validation-expert/SKILL.md",
+        "skill://bench/n8n-expression-syntax/SKILL.md",
+        "skill://bench/n8n-code-javascript/SKILL.md",
+        "skill://bench/n8n-workflow-patterns/SKILL.md"
+      ]
+    },
+    {
+      "query": "Add failure paths to an n8n workflow. Retry transient request errors and send exhausted retries to a central Error Trigger workflow.",
+      "hybrid": [
+        "skill://bench/n8n-error-handling/SKILL.md",
+        "skill://bench/n8n-expression-syntax/SKILL.md",
+        "skill://bench/n8n-validation-expert/SKILL.md",
+        "skill://bench/n8n-workflow-patterns/SKILL.md",
+        "skill://bench/using-n8n-mcp-skills/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/n8n-error-handling/SKILL.md",
+        "skill://bench/n8n-expression-syntax/SKILL.md",
+        "skill://bench/n8n-validation-expert/SKILL.md",
+        "skill://bench/n8n-workflow-patterns/SKILL.md",
+        "skill://bench/using-n8n-mcp-skills/SKILL.md"
+      ]
+    },
+    {
+      "query": "把每天全量重建的 dbt 订单模型改为增量更新，并补上唯一性检查和模型文档。",
+      "hybrid": [
+        "skill://bench/dbt-transformation-patterns/SKILL.md",
+        "skill://bench/incremental-implementation/SKILL.md",
+        "skill://bench/agent-squad/max/SKILL.md",
+        "skill://bench/eas-update-insights/SKILL.md",
+        "skill://bench/monte-carlo-validation-notebook/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/dbt-transformation-patterns/SKILL.md",
+        "skill://bench/incremental-implementation/SKILL.md",
+        "skill://bench/agent-squad/max/SKILL.md",
+        "skill://bench/eas-update-insights/SKILL.md",
+        "skill://bench/monte-carlo-validation-notebook/SKILL.md"
+      ]
+    },
+    {
+      "query": "Convert our nightly full rebuild of a dbt orders model to incremental processing and add uniqueness tests and model documentation.",
+      "hybrid": [
+        "skill://bench/dbt-transformation-patterns/SKILL.md",
+        "skill://bench/odoo-edi-connector/SKILL.md",
+        "skill://bench/weather-model-run-discovery/SKILL.md",
+        "skill://bench/incremental-implementation/SKILL.md",
+        "skill://bench/test-framework-migration-skill/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/dbt-transformation-patterns/SKILL.md",
+        "skill://bench/odoo-edi-connector/SKILL.md",
+        "skill://bench/weather-model-run-discovery/SKILL.md",
+        "skill://bench/incremental-implementation/SKILL.md",
+        "skill://bench/test-framework-migration-skill/SKILL.md"
+      ]
+    },
+    {
+      "query": "Neon 的数据库出站流量账单突然涨了，找出应用里读回过多数据的查询，给出缩减传输量的方案。",
+      "hybrid": [
+        "skill://bench/neon-object-storage/SKILL.md",
+        "skill://bench/neon-functions/SKILL.md",
+        "skill://bench/travel-planner/SKILL.md",
+        "skill://bench/using-neon/SKILL.md",
+        "skill://bench/claimable-postgres/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/neon-object-storage/SKILL.md",
+        "skill://bench/neon-functions/SKILL.md",
+        "skill://bench/travel-planner/SKILL.md",
+        "skill://bench/using-neon/SKILL.md",
+        "skill://bench/claimable-postgres/SKILL.md"
+      ]
+    },
+    {
+      "query": "Our Neon database egress bill jumped. Find application queries fetching excess data and suggest how to cut bytes transferred.",
+      "hybrid": [
+        "skill://bench/neon-postgres-egress-optimizer/SKILL.md",
+        "skill://bench/neon-functions/SKILL.md",
+        "skill://bench/weather-model-data-fetching/SKILL.md",
+        "skill://bench/claimable-postgres/SKILL.md",
+        "skill://bench/native-data-fetching/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/neon-postgres-egress-optimizer/SKILL.md",
+        "skill://bench/neon-functions/SKILL.md",
+        "skill://bench/weather-model-data-fetching/SKILL.md",
+        "skill://bench/claimable-postgres/SKILL.md",
+        "skill://bench/native-data-fetching/SKILL.md"
+      ]
+    },
+    {
+      "query": "用 Three.js 异步载入一批 glTF 模型和环境贴图，在它们全部就绪前展示统一进度。",
+      "hybrid": [
+        "skill://bench/threejs-loaders/SKILL.md",
+        "skill://bench/threejs-animation/SKILL.md",
+        "skill://bench/3d-web-experience/SKILL.md",
+        "skill://bench/threejs-shaders/SKILL.md",
+        "skill://bench/threejs-lighting/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/threejs-loaders/SKILL.md",
+        "skill://bench/threejs-animation/SKILL.md",
+        "skill://bench/3d-web-experience/SKILL.md",
+        "skill://bench/threejs-shaders/SKILL.md",
+        "skill://bench/threejs-lighting/SKILL.md"
+      ]
+    },
+    {
+      "query": "Load several glTF models and environment textures asynchronously in Three.js and show combined progress until all assets are ready.",
+      "hybrid": [
+        "skill://bench/threejs-loaders/SKILL.md",
+        "skill://bench/threejs-animation/SKILL.md",
+        "skill://bench/threejs-textures/SKILL.md",
+        "skill://bench/3d-web-experience/SKILL.md",
+        "skill://bench/threejs-materials/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/threejs-loaders/SKILL.md",
+        "skill://bench/threejs-animation/SKILL.md",
+        "skill://bench/threejs-textures/SKILL.md",
+        "skill://bench/3d-web-experience/SKILL.md",
+        "skill://bench/threejs-materials/SKILL.md"
+      ]
+    },
+    {
+      "query": "帮我结合 Instruments 采样和 SwiftUI 列表代码，查快速滚动时掉帧和视图重复刷新。",
+      "hybrid": [
+        "skill://bench/swiftui-expert-skill/SKILL.md",
+        "skill://bench/swiftui-view-refactor/SKILL.md",
+        "skill://bench/swiftui-performance-audit/SKILL.md",
+        "skill://bench/super-code/swift/SKILL.md",
+        "skill://bench/swiftui-ui-patterns/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/swiftui-expert-skill/SKILL.md",
+        "skill://bench/swiftui-view-refactor/SKILL.md",
+        "skill://bench/swiftui-performance-audit/SKILL.md",
+        "skill://bench/super-code/swift/SKILL.md",
+        "skill://bench/swiftui-ui-patterns/SKILL.md"
+      ]
+    },
+    {
+      "query": "Use an Instruments trace and my SwiftUI list code to diagnose dropped frames and repeated view updates during fast scrolling.",
+      "hybrid": [
+        "skill://bench/swiftui-expert-skill/SKILL.md",
+        "skill://bench/swiftui-view-refactor/SKILL.md",
+        "skill://bench/animation-performance/SKILL.md",
+        "skill://bench/update-swiftui-apis/SKILL.md",
+        "skill://bench/swiftui-performance-audit/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/swiftui-expert-skill/SKILL.md",
+        "skill://bench/swiftui-view-refactor/SKILL.md",
+        "skill://bench/animation-performance/SKILL.md",
+        "skill://bench/update-swiftui-apis/SKILL.md",
+        "skill://bench/swiftui-performance-audit/SKILL.md"
+      ]
+    },
+    {
+      "query": "现在向量检索内存吃紧，如何调 HNSW 参数和量化方式，让召回损失和查询延迟都可控？",
+      "hybrid": [
+        "skill://bench/vector-index-tuning/SKILL.md",
+        "skill://bench/analytics/SKILL.md",
+        "skill://bench/loss-aversion-designer/SKILL.md",
+        "skill://bench/logistics-exception-management/SKILL.md",
+        "skill://bench/n8n-validation-expert/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/vector-index-tuning/SKILL.md",
+        "skill://bench/analytics/SKILL.md",
+        "skill://bench/loss-aversion-designer/SKILL.md",
+        "skill://bench/logistics-exception-management/SKILL.md",
+        "skill://bench/n8n-validation-expert/SKILL.md"
+      ]
+    },
+    {
+      "query": "Tune the HNSW settings and quantization on our vector index to reduce memory while keeping recall and query latency within budget.",
+      "hybrid": [
+        "skill://bench/vector-index-tuning/SKILL.md",
+        "skill://bench/tune-monitor/SKILL.md",
+        "skill://bench/agent-memory-discipline/SKILL.md",
+        "skill://bench/tree-ring-memory/SKILL.md",
+        "skill://bench/hybrid-search-implementation/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/vector-index-tuning/SKILL.md",
+        "skill://bench/tune-monitor/SKILL.md",
+        "skill://bench/agent-memory-discipline/SKILL.md",
+        "skill://bench/tree-ring-memory/SKILL.md",
+        "skill://bench/hybrid-search-implementation/SKILL.md"
+      ]
+    },
+    {
+      "query": "把这个 Kubernetes 服务打包成 Helm chart，规划模板、默认值以及不同环境的覆盖配置。",
+      "hybrid": [
+        "skill://bench/kubernetes-deployment/SKILL.md",
+        "skill://bench/helm-charts/SKILL.md",
+        "skill://bench/helm-chart-scaffolding/SKILL.md",
+        "skill://bench/kubernetes-ops/SKILL.md",
+        "skill://bench/kubernetes-hardening/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/kubernetes-deployment/SKILL.md",
+        "skill://bench/helm-charts/SKILL.md",
+        "skill://bench/helm-chart-scaffolding/SKILL.md",
+        "skill://bench/kubernetes-ops/SKILL.md",
+        "skill://bench/kubernetes-hardening/SKILL.md"
+      ]
+    },
+    {
+      "query": "Package this Kubernetes service as a Helm chart with reusable templates, sensible defaults and per-environment values.",
+      "hybrid": [
+        "skill://bench/helm-charts/SKILL.md",
+        "skill://bench/kubernetes-deployment/SKILL.md",
+        "skill://bench/helm-chart-scaffolding/SKILL.md",
+        "skill://bench/csv-manual-export/SKILL.md",
+        "skill://bench/k8s-manifest-generator/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/helm-charts/SKILL.md",
+        "skill://bench/kubernetes-deployment/SKILL.md",
+        "skill://bench/helm-chart-scaffolding/SKILL.md",
+        "skill://bench/csv-manual-export/SKILL.md",
+        "skill://bench/k8s-manifest-generator/SKILL.md"
+      ]
+    },
+    {
+      "query": "根据结账接口的成功率和延迟制定服务等级目标，给出指标定义和每月错误预算。",
+      "hybrid": [
+        "skill://bench/slo-implementation/SKILL.md",
+        "skill://bench/goal-analyzer/SKILL.md",
+        "skill://bench/observability-monitoring-slo-implement/SKILL.md",
+        "skill://bench/systemd-services/SKILL.md",
+        "skill://bench/fxmacrodata/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/slo-implementation/SKILL.md",
+        "skill://bench/goal-analyzer/SKILL.md",
+        "skill://bench/observability-monitoring-slo-implement/SKILL.md",
+        "skill://bench/systemd-services/SKILL.md",
+        "skill://bench/fxmacrodata/SKILL.md"
+      ]
+    },
+    {
+      "query": "Define service level objectives for checkout success and latency, including indicator definitions and a monthly error budget.",
+      "hybrid": [
+        "skill://bench/slo-implementation/SKILL.md",
+        "skill://bench/observability-monitoring-slo-implement/SKILL.md",
+        "skill://bench/sre-dashboards/SKILL.md",
+        "skill://bench/okr-system/SKILL.md",
+        "skill://bench/kpi-dashboard-design/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/slo-implementation/SKILL.md",
+        "skill://bench/observability-monitoring-slo-implement/SKILL.md",
+        "skill://bench/sre-dashboards/SKILL.md",
+        "skill://bench/okr-system/SKILL.md",
+        "skill://bench/kpi-dashboard-design/SKILL.md"
+      ]
+    },
+    {
+      "query": "替我把前台柜子里的蓝色文件夹送到三楼会议室。",
+      "hybrid": [],
+      "semantic": []
+    },
+    {
+      "query": "Please carry the blue folder from the reception cabinet to the third-floor meeting room.",
+      "hybrid": [],
+      "semantic": []
+    },
+    {
+      "query": "不用安装任何软件，直接告诉我 38 加 47 等于多少。",
+      "hybrid": [],
+      "semantic": []
+    },
+    {
+      "query": "What is 38 plus 47? Just give me the answer.",
+      "hybrid": [],
+      "semantic": []
+    },
+    {
+      "query": "帮我看一下我现在坐的这把椅子下面有没有钥匙，现场没有摄像头。",
+      "hybrid": [
+        "skill://bench/teach/SKILL.md",
+        "skill://bench/scroll-3d-world/SKILL.md",
+        "skill://bench/game-development/3d-games/SKILL.md",
+        "skill://bench/hunt-clickjacking/SKILL.md",
+        "skill://bench/calibrate-first/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/teach/SKILL.md",
+        "skill://bench/scroll-3d-world/SKILL.md",
+        "skill://bench/game-development/3d-games/SKILL.md",
+        "skill://bench/hunt-clickjacking/SKILL.md",
+        "skill://bench/calibrate-first/SKILL.md"
+      ]
+    },
+    {
+      "query": "Check whether my keys are under the chair I’m sitting on. There is no camera at the location.",
+      "hybrid": [],
+      "semantic": []
+    },
+    {
+      "query": "去二楼打印机旁，把刚打印出来的合同装进棕色信封，封好后交给前台。",
+      "hybrid": [
+        "skill://bench/handoff/SKILL.md",
+        "skill://bench/faf-go/SKILL.md",
+        "skill://bench/docusign-automation/SKILL.md",
+        "skill://bench/vendor-contractor-management/SKILL.md",
+        "skill://bench/contract-document-renewal/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/handoff/SKILL.md",
+        "skill://bench/faf-go/SKILL.md",
+        "skill://bench/docusign-automation/SKILL.md",
+        "skill://bench/vendor-contractor-management/SKILL.md",
+        "skill://bench/contract-document-renewal/SKILL.md"
+      ]
+    },
+    {
+      "query": "Go to the upstairs printer, put the freshly printed contract in a brown envelope, seal it and hand it to reception.",
+      "hybrid": [],
+      "semantic": []
+    },
+    {
+      "query": "请只回答数字，英文单词 banana 里有几个字母 a？",
+      "hybrid": [],
+      "semantic": []
+    },
+    {
+      "query": "Answer with a number only. How many times does the letter a occur in banana?",
+      "hybrid": [],
+      "semantic": []
+    },
+    {
+      "query": "请现场闻一下茶水间冰箱里的牛奶有没有酸味，别根据保质期推测。",
+      "hybrid": [
+        "skill://bench/de-ai-writer/SKILL.md",
+        "skill://bench/food-database-query/SKILL.md",
+        "skill://bench/workflow-patterns/SKILL.md",
+        "skill://bench/avoid-ai-writing/SKILL.md",
+        "skill://bench/digital-forensics/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/de-ai-writer/SKILL.md",
+        "skill://bench/food-database-query/SKILL.md",
+        "skill://bench/workflow-patterns/SKILL.md",
+        "skill://bench/avoid-ai-writing/SKILL.md",
+        "skill://bench/digital-forensics/SKILL.md"
+      ]
+    },
+    {
+      "query": "Smell the milk in the break room fridge in person and tell me whether it smells sour. Do not infer it from the expiry date.",
+      "hybrid": [
+        "skill://bench/de-ai-writer/SKILL.md",
+        "skill://bench/detect-ai-text/SKILL.md",
+        "skill://bench/offer-appointment/SKILL.md",
+        "skill://bench/food-database-query/SKILL.md",
+        "skill://bench/what-could-break/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/de-ai-writer/SKILL.md",
+        "skill://bench/detect-ai-text/SKILL.md",
+        "skill://bench/offer-appointment/SKILL.md",
+        "skill://bench/food-database-query/SKILL.md",
+        "skill://bench/what-could-break/SKILL.md"
+      ]
+    }
+  ]
+}

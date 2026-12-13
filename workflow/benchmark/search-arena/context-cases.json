@@ -1,0 +1,10 @@
+[
+  {"query":"Set up global state management for component stores","targets":{"React":"react-state-management","Angular":"angular-state-management"}},
+  {"query":"UI patterns for loading states and error handling","targets":{"Angular":"angular-ui-patterns","React":"react-ui-patterns"}},
+  {"query":"Provision infrastructure with Terraform and manage state","targets":{"AWS":"terraform-aws","Azure":"terraform-azure","GCP":"terraform-gcp"}},
+  {"query":"Handle recurring billing and refunds in our payment integration","targets":{"Stripe":"stripe-integration","PayPal":"paypal-integration"}},
+  {"query":"Provision managed databases with backups and replication","targets":{"AWS":"aws-rds","GCP":"gcp-cloud-sql"}},
+  {"query":"Implement automated testing strategies and mocking in our application","targets":{"Python":"python-testing-patterns","JavaScript":"javascript-testing-patterns"}},
+  {"query":"Manage secrets for a cloud service in a secret manager","targets":{"AWS":"aws-secrets-manager","GCP":"gcp-secret-manager"}},
+  {"query":"Review and fix concurrency issues in the application","targets":{"Go":"go-concurrency-patterns","Swift":"swift-concurrency-expert"}}
+]

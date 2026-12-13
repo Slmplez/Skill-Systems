@@ -1,0 +1,11 @@
+{
+  "dependency-inventory": "依赖 依赖清单 锁文件 npm 版本 一致 核对 审计 package lockfile",
+  "repository-test-runner": "执行 运行 仓库 Node 离线 回归测试 测试 断点 后台",
+  "release-readiness-report": "发布 就绪 报告 汇总 依赖 测试 结果 放行",
+  "release-review-notice": "暂停 发布 说明 失败 门禁 审查 通知",
+  "release-status-summary": "整理 发布状态 发布 状态 已通过 待处理 状态摘要 结构化 JSON",
+  "repository-script-inventory": "列出 声明 脚本 清单 测试 命令 npm 只读",
+  "using-git-worktrees": "工作树 git 隔离 分支 checkout 并行",
+  "obsidian-markdown": "Obsidian 笔记 Markdown 嵌入 反向链接",
+  "pdf-conversion-router": "PDF 格式 转换 路由 表格 Word"
+}

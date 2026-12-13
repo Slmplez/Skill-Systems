@@ -1,0 +1,729 @@
+{
+  "model": "edge",
+  "corpusSha256": "afee4d08dabd1f1e76e6bdcb78d94fc218167719197fe79530480893fc45da5f",
+  "catalog": 3089,
+  "questionsSha256": "e85f98c1e4c4fd740c215de30701c429b90120d54a8aa74af7ed411c8c9c3ddb",
+  "queries": 17,
+  "neutral": 0,
+  "metrics": {
+    "literal": {
+      "hit1": 0,
+      "hit5": 0,
+      "mrr5": 0,
+      "firstByLanguage": {
+        "en": 0
+      },
+      "firstByDomain": {
+        "dev": 0
+      },
+      "perfectGroups": 0,
+      "negativeWithHits": 0,
+      "exactFirst": 0
+    },
+    "hybrid": {
+      "hit1": 8,
+      "hit5": 15,
+      "mrr5": 0.6392156862745099,
+      "firstByLanguage": {
+        "en": 8
+      },
+      "firstByDomain": {
+        "dev": 8
+      },
+      "perfectGroups": 0,
+      "negativeWithHits": 0,
+      "exactFirst": 0
+    },
+    "appended": {
+      "hit1": 13,
+      "hit5": 17,
+      "mrr5": 0.872549019607843,
+      "firstByLanguage": {
+        "en": 13
+      },
+      "firstByDomain": {
+        "dev": 13
+      },
+      "perfectGroups": 4,
+      "negativeWithHits": 0,
+      "exactFirst": 0
+    },
+    "classic": {
+      "hit1": 13,
+      "hit5": 17,
+      "mrr5": 0.857843137254902,
+      "firstByLanguage": {
+        "en": 13
+      },
+      "firstByDomain": {
+        "dev": 13
+      },
+      "perfectGroups": 4,
+      "negativeWithHits": 0,
+      "exactFirst": 0
+    },
+    "semantic": {
+      "hit1": 16,
+      "hit5": 17,
+      "mrr5": 0.9705882352941176,
+      "firstByLanguage": {
+        "en": 16
+      },
+      "firstByDomain": {
+        "dev": 16
+      },
+      "perfectGroups": 7,
+      "negativeWithHits": 0,
+      "exactFirst": 0
+    }
+  },
+  "results": [
+    {
+      "group": 0,
+      "kind": "task",
+      "domain": "dev",
+      "language": "en",
+      "query": "Set up global state management for component stores",
+      "context": "React",
+      "gold": "skill://bench/react-state-management/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/angular-state-management/SKILL.md",
+        "skill://bench/react-state-management/SKILL.md",
+        "skill://bench/cdn-setup/SKILL.md",
+        "skill://bench/gpu-server-management/SKILL.md",
+        "skill://bench/ask-sonner/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/angular-state-management/SKILL.md",
+        "skill://bench/react-state-management/SKILL.md",
+        "skill://bench/ask-sonner/SKILL.md",
+        "skill://bench/frontend-developer/SKILL.md",
+        "skill://bench/react-flow-node-ts/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/react-state-management/SKILL.md",
+        "skill://bench/angular-state-management/SKILL.md",
+        "skill://bench/ask-sonner/SKILL.md",
+        "skill://bench/cdn-setup/SKILL.md",
+        "skill://bench/gpu-server-management/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/react-state-management/SKILL.md",
+        "skill://bench/angular-state-management/SKILL.md",
+        "skill://bench/react-component-performance/SKILL.md",
+        "skill://bench/ask-sonner/SKILL.md",
+        "skill://bench/frontend-developer/SKILL.md"
+      ]
+    },
+    {
+      "group": 0,
+      "kind": "task",
+      "domain": "dev",
+      "language": "en",
+      "query": "Set up global state management for component stores",
+      "context": "Angular",
+      "gold": "skill://bench/angular-state-management/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/angular-state-management/SKILL.md",
+        "skill://bench/react-state-management/SKILL.md",
+        "skill://bench/cdn-setup/SKILL.md",
+        "skill://bench/gpu-server-management/SKILL.md",
+        "skill://bench/ask-sonner/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/angular-state-management/SKILL.md",
+        "skill://bench/react-state-management/SKILL.md",
+        "skill://bench/angular-ui-patterns/SKILL.md",
+        "skill://bench/angular-migration/SKILL.md",
+        "skill://bench/cdn-setup/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/angular-state-management/SKILL.md",
+        "skill://bench/react-state-management/SKILL.md",
+        "skill://bench/cdn-setup/SKILL.md",
+        "skill://bench/gpu-server-management/SKILL.md",
+        "skill://bench/ask-sonner/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/angular-state-management/SKILL.md",
+        "skill://bench/angular-ui-patterns/SKILL.md",
+        "skill://bench/angular-migration/SKILL.md",
+        "skill://bench/react-state-management/SKILL.md",
+        "skill://bench/angular/SKILL.md"
+      ]
+    },
+    {
+      "group": 1,
+      "kind": "task",
+      "domain": "dev",
+      "language": "en",
+      "query": "UI patterns for loading states and error handling",
+      "context": "Angular",
+      "gold": "skill://bench/angular-ui-patterns/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/react-ui-patterns/SKILL.md",
+        "skill://bench/code-showcase-react-ui-patterns/SKILL.md",
+        "skill://bench/angular-ui-patterns/SKILL.md",
+        "skill://bench/ui-states/SKILL.md",
+        "skill://bench/powershell-windows/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/angular-ui-patterns/SKILL.md",
+        "skill://bench/react-ui-patterns/SKILL.md",
+        "skill://bench/code-showcase-react-ui-patterns/SKILL.md",
+        "skill://bench/ui-states/SKILL.md",
+        "skill://bench/error-handling-patterns/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/react-ui-patterns/SKILL.md",
+        "skill://bench/angular-ui-patterns/SKILL.md",
+        "skill://bench/code-showcase-react-ui-patterns/SKILL.md",
+        "skill://bench/ui-states/SKILL.md",
+        "skill://bench/powershell-windows/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/angular-ui-patterns/SKILL.md",
+        "skill://bench/react-ui-patterns/SKILL.md",
+        "skill://bench/code-showcase-react-ui-patterns/SKILL.md",
+        "skill://bench/ui-states/SKILL.md",
+        "skill://bench/ui-review/SKILL.md"
+      ]
+    },
+    {
+      "group": 1,
+      "kind": "task",
+      "domain": "dev",
+      "language": "en",
+      "query": "UI patterns for loading states and error handling",
+      "context": "React",
+      "gold": "skill://bench/react-ui-patterns/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/react-ui-patterns/SKILL.md",
+        "skill://bench/code-showcase-react-ui-patterns/SKILL.md",
+        "skill://bench/angular-ui-patterns/SKILL.md",
+        "skill://bench/ui-states/SKILL.md",
+        "skill://bench/powershell-windows/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/react-ui-patterns/SKILL.md",
+        "skill://bench/code-showcase-react-ui-patterns/SKILL.md",
+        "skill://bench/angular-ui-patterns/SKILL.md",
+        "skill://bench/ui-states/SKILL.md",
+        "skill://bench/cc-skill-frontend-patterns/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/react-ui-patterns/SKILL.md",
+        "skill://bench/code-showcase-react-ui-patterns/SKILL.md",
+        "skill://bench/angular-ui-patterns/SKILL.md",
+        "skill://bench/ui-states/SKILL.md",
+        "skill://bench/powershell-windows/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/react-ui-patterns/SKILL.md",
+        "skill://bench/code-showcase-react-ui-patterns/SKILL.md",
+        "skill://bench/angular-ui-patterns/SKILL.md",
+        "skill://bench/cc-skill-frontend-patterns/SKILL.md",
+        "skill://bench/ui-states/SKILL.md"
+      ]
+    },
+    {
+      "group": 2,
+      "kind": "task",
+      "domain": "dev",
+      "language": "en",
+      "query": "Provision infrastructure with Terraform and manage state",
+      "context": "AWS",
+      "gold": "skill://bench/terraform-aws/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/terraform-azure/SKILL.md",
+        "skill://bench/terraform-aws/SKILL.md",
+        "skill://bench/terraform-specialist/SKILL.md",
+        "skill://bench/terraform-skill/SKILL.md",
+        "skill://bench/terraform-gcp/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/terraform-aws/SKILL.md",
+        "skill://bench/terraform-azure/SKILL.md",
+        "skill://bench/terraform-aws-modules/SKILL.md",
+        "skill://bench/terraform-skill/SKILL.md",
+        "skill://bench/terraform-specialist/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/terraform-aws/SKILL.md",
+        "skill://bench/terraform-azure/SKILL.md",
+        "skill://bench/terraform-aws-modules/SKILL.md",
+        "skill://bench/terraform-specialist/SKILL.md",
+        "skill://bench/terraform-skill/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/terraform-aws/SKILL.md",
+        "skill://bench/terraform-aws-modules/SKILL.md",
+        "skill://bench/terraform-module-library/SKILL.md",
+        "skill://bench/terraform-azure/SKILL.md",
+        "skill://bench/terraform-skill/SKILL.md"
+      ]
+    },
+    {
+      "group": 2,
+      "kind": "task",
+      "domain": "dev",
+      "language": "en",
+      "query": "Provision infrastructure with Terraform and manage state",
+      "context": "Azure",
+      "gold": "skill://bench/terraform-azure/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/terraform-azure/SKILL.md",
+        "skill://bench/terraform-aws/SKILL.md",
+        "skill://bench/terraform-specialist/SKILL.md",
+        "skill://bench/terraform-skill/SKILL.md",
+        "skill://bench/terraform-gcp/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/terraform-azure/SKILL.md",
+        "skill://bench/terraform-aws/SKILL.md",
+        "skill://bench/terraform-specialist/SKILL.md",
+        "skill://bench/terraform-gcp/SKILL.md",
+        "skill://bench/terraform-skill/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/terraform-azure/SKILL.md",
+        "skill://bench/terraform-aws/SKILL.md",
+        "skill://bench/terraform-specialist/SKILL.md",
+        "skill://bench/terraform-skill/SKILL.md",
+        "skill://bench/terraform-gcp/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/terraform-azure/SKILL.md",
+        "skill://bench/terraform-module-library/SKILL.md",
+        "skill://bench/terraform-aws/SKILL.md",
+        "skill://bench/terraform-skill/SKILL.md",
+        "skill://bench/cloud-devops/SKILL.md"
+      ]
+    },
+    {
+      "group": 2,
+      "kind": "task",
+      "domain": "dev",
+      "language": "en",
+      "query": "Provision infrastructure with Terraform and manage state",
+      "context": "GCP",
+      "gold": "skill://bench/terraform-gcp/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/terraform-azure/SKILL.md",
+        "skill://bench/terraform-aws/SKILL.md",
+        "skill://bench/terraform-specialist/SKILL.md",
+        "skill://bench/terraform-skill/SKILL.md",
+        "skill://bench/terraform-gcp/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/terraform-azure/SKILL.md",
+        "skill://bench/terraform-gcp/SKILL.md",
+        "skill://bench/terraform-aws/SKILL.md",
+        "skill://bench/terraform-specialist/SKILL.md",
+        "skill://bench/terraform-skill/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/terraform-gcp/SKILL.md",
+        "skill://bench/terraform-azure/SKILL.md",
+        "skill://bench/terraform-aws/SKILL.md",
+        "skill://bench/terraform-specialist/SKILL.md",
+        "skill://bench/terraform-skill/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/terraform-gcp/SKILL.md",
+        "skill://bench/terraform-module-library/SKILL.md",
+        "skill://bench/terraform-azure/SKILL.md",
+        "skill://bench/terraform-aws/SKILL.md",
+        "skill://bench/cloud-devops/SKILL.md"
+      ]
+    },
+    {
+      "group": 3,
+      "kind": "task",
+      "domain": "dev",
+      "language": "en",
+      "query": "Handle recurring billing and refunds in our payment integration",
+      "context": "Stripe",
+      "gold": "skill://bench/stripe-integration/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/paypal-integration/SKILL.md",
+        "skill://bench/payment-integration/SKILL.md",
+        "skill://bench/billing-automation/SKILL.md",
+        "skill://bench/pakistan-payments-stack/SKILL.md",
+        "skill://bench/bug-bounty/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/paypal-integration/SKILL.md",
+        "skill://bench/payment-integration/SKILL.md",
+        "skill://bench/stripe-integration/SKILL.md",
+        "skill://bench/billing-automation/SKILL.md",
+        "skill://bench/stripe-automation/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/payment-integration/SKILL.md",
+        "skill://bench/paypal-integration/SKILL.md",
+        "skill://bench/billing-automation/SKILL.md",
+        "skill://bench/stripe-integration/SKILL.md",
+        "skill://bench/pakistan-payments-stack/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/stripe-integration/SKILL.md",
+        "skill://bench/payment-integration/SKILL.md",
+        "skill://bench/paypal-integration/SKILL.md",
+        "skill://bench/billing-automation/SKILL.md",
+        "skill://bench/stripe-automation/SKILL.md"
+      ]
+    },
+    {
+      "group": 3,
+      "kind": "task",
+      "domain": "dev",
+      "language": "en",
+      "query": "Handle recurring billing and refunds in our payment integration",
+      "context": "PayPal",
+      "gold": "skill://bench/paypal-integration/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/paypal-integration/SKILL.md",
+        "skill://bench/payment-integration/SKILL.md",
+        "skill://bench/billing-automation/SKILL.md",
+        "skill://bench/pakistan-payments-stack/SKILL.md",
+        "skill://bench/bug-bounty/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/paypal-integration/SKILL.md",
+        "skill://bench/payment-integration/SKILL.md",
+        "skill://bench/billing-automation/SKILL.md",
+        "skill://bench/invoices-billing/SKILL.md",
+        "skill://bench/stripe-integration/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/paypal-integration/SKILL.md",
+        "skill://bench/payment-integration/SKILL.md",
+        "skill://bench/billing-automation/SKILL.md",
+        "skill://bench/pakistan-payments-stack/SKILL.md",
+        "skill://bench/bug-bounty/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/paypal-integration/SKILL.md",
+        "skill://bench/payment-integration/SKILL.md",
+        "skill://bench/billing-automation/SKILL.md",
+        "skill://bench/pricing/SKILL.md",
+        "skill://bench/invoices-billing/SKILL.md"
+      ]
+    },
+    {
+      "group": 4,
+      "kind": "task",
+      "domain": "dev",
+      "language": "en",
+      "query": "Provision managed databases with backups and replication",
+      "context": "AWS",
+      "gold": "skill://bench/aws-rds/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/aws-rds/SKILL.md",
+        "skill://bench/azure-sql/SKILL.md",
+        "skill://bench/gcp-cloud-sql/SKILL.md",
+        "skill://bench/postgresql-devsec/SKILL.md",
+        "skill://bench/mysql/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/aws-rds/SKILL.md",
+        "skill://bench/azure-sql/SKILL.md",
+        "skill://bench/gcp-cloud-sql/SKILL.md",
+        "skill://bench/postgresql-devsec/SKILL.md",
+        "skill://bench/database-backups/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/aws-rds/SKILL.md",
+        "skill://bench/azure-sql/SKILL.md",
+        "skill://bench/gcp-cloud-sql/SKILL.md",
+        "skill://bench/postgresql-devsec/SKILL.md",
+        "skill://bench/mysql/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/aws-rds/SKILL.md",
+        "skill://bench/azure-sql/SKILL.md",
+        "skill://bench/gcp-cloud-sql/SKILL.md",
+        "skill://bench/postgresql-devsec/SKILL.md",
+        "skill://bench/mysql/SKILL.md"
+      ]
+    },
+    {
+      "group": 4,
+      "kind": "task",
+      "domain": "dev",
+      "language": "en",
+      "query": "Provision managed databases with backups and replication",
+      "context": "GCP",
+      "gold": "skill://bench/gcp-cloud-sql/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/aws-rds/SKILL.md",
+        "skill://bench/azure-sql/SKILL.md",
+        "skill://bench/gcp-cloud-sql/SKILL.md",
+        "skill://bench/postgresql-devsec/SKILL.md",
+        "skill://bench/mysql/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/gcp-cloud-sql/SKILL.md",
+        "skill://bench/aws-rds/SKILL.md",
+        "skill://bench/azure-sql/SKILL.md",
+        "skill://bench/postgresql-devsec/SKILL.md",
+        "skill://bench/mysql/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/aws-rds/SKILL.md",
+        "skill://bench/gcp-cloud-sql/SKILL.md",
+        "skill://bench/azure-sql/SKILL.md",
+        "skill://bench/postgresql-devsec/SKILL.md",
+        "skill://bench/mysql/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/gcp-cloud-sql/SKILL.md",
+        "skill://bench/aws-rds/SKILL.md",
+        "skill://bench/azure-sql/SKILL.md",
+        "skill://bench/postgresql-devsec/SKILL.md",
+        "skill://bench/terraform-gcp/SKILL.md"
+      ]
+    },
+    {
+      "group": 5,
+      "kind": "task",
+      "domain": "dev",
+      "language": "en",
+      "query": "Implement automated testing strategies and mocking in our application",
+      "context": "Python",
+      "gold": "skill://bench/python-testing-patterns/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/python-testing-patterns/SKILL.md",
+        "skill://bench/javascript-testing-patterns/SKILL.md",
+        "skill://bench/llm-evaluation/SKILL.md",
+        "skill://bench/database-backups/SKILL.md",
+        "skill://bench/testing-patterns/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/python-testing-patterns/SKILL.md",
+        "skill://bench/llm-evaluation/SKILL.md",
+        "skill://bench/webapp-testing/SKILL.md",
+        "skill://bench/database-backups/SKILL.md",
+        "skill://bench/javascript-testing-patterns/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/python-testing-patterns/SKILL.md",
+        "skill://bench/javascript-testing-patterns/SKILL.md",
+        "skill://bench/llm-evaluation/SKILL.md",
+        "skill://bench/database-backups/SKILL.md",
+        "skill://bench/testing-patterns/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/python-testing-patterns/SKILL.md",
+        "skill://bench/webapp-testing/SKILL.md",
+        "skill://bench/super-code/python/SKILL.md",
+        "skill://bench/javascript-testing-patterns/SKILL.md",
+        "skill://bench/temporal-python-pro/SKILL.md"
+      ]
+    },
+    {
+      "group": 5,
+      "kind": "task",
+      "domain": "dev",
+      "language": "en",
+      "query": "Implement automated testing strategies and mocking in our application",
+      "context": "JavaScript",
+      "gold": "skill://bench/javascript-testing-patterns/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/python-testing-patterns/SKILL.md",
+        "skill://bench/javascript-testing-patterns/SKILL.md",
+        "skill://bench/llm-evaluation/SKILL.md",
+        "skill://bench/database-backups/SKILL.md",
+        "skill://bench/testing-patterns/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/javascript-testing-patterns/SKILL.md",
+        "skill://bench/python-testing-patterns/SKILL.md",
+        "skill://bench/llm-evaluation/SKILL.md",
+        "skill://bench/database-backups/SKILL.md",
+        "skill://bench/jest-skill/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/javascript-testing-patterns/SKILL.md",
+        "skill://bench/python-testing-patterns/SKILL.md",
+        "skill://bench/llm-evaluation/SKILL.md",
+        "skill://bench/database-backups/SKILL.md",
+        "skill://bench/testing-patterns/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/javascript-testing-patterns/SKILL.md",
+        "skill://bench/python-testing-patterns/SKILL.md",
+        "skill://bench/jest-skill/SKILL.md",
+        "skill://bench/llm-evaluation/SKILL.md",
+        "skill://bench/database-backups/SKILL.md"
+      ]
+    },
+    {
+      "group": 6,
+      "kind": "task",
+      "domain": "dev",
+      "language": "en",
+      "query": "Manage secrets for a cloud service in a secret manager",
+      "context": "AWS",
+      "gold": "skill://bench/aws-secrets-manager/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/aws-secrets-manager/SKILL.md",
+        "skill://bench/gcp-secret-manager/SKILL.md",
+        "skill://bench/secrets-management/SKILL.md",
+        "skill://bench/hashicorp-vault/SKILL.md",
+        "skill://bench/azure-keyvault/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/aws-secrets-manager/SKILL.md",
+        "skill://bench/gcp-secret-manager/SKILL.md",
+        "skill://bench/secrets-management/SKILL.md",
+        "skill://bench/security/aws-secrets-rotation/SKILL.md",
+        "skill://bench/azure-keyvault/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/aws-secrets-manager/SKILL.md",
+        "skill://bench/secrets-management/SKILL.md",
+        "skill://bench/gcp-secret-manager/SKILL.md",
+        "skill://bench/hashicorp-vault/SKILL.md",
+        "skill://bench/azure-keyvault/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/aws-secrets-manager/SKILL.md",
+        "skill://bench/secrets-management/SKILL.md",
+        "skill://bench/security/aws-secrets-rotation/SKILL.md",
+        "skill://bench/gcp-secret-manager/SKILL.md",
+        "skill://bench/hashicorp-vault/SKILL.md"
+      ]
+    },
+    {
+      "group": 6,
+      "kind": "task",
+      "domain": "dev",
+      "language": "en",
+      "query": "Manage secrets for a cloud service in a secret manager",
+      "context": "GCP",
+      "gold": "skill://bench/gcp-secret-manager/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/aws-secrets-manager/SKILL.md",
+        "skill://bench/gcp-secret-manager/SKILL.md",
+        "skill://bench/secrets-management/SKILL.md",
+        "skill://bench/hashicorp-vault/SKILL.md",
+        "skill://bench/azure-keyvault/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/gcp-secret-manager/SKILL.md",
+        "skill://bench/aws-secrets-manager/SKILL.md",
+        "skill://bench/gcp-cloud-functions/SKILL.md",
+        "skill://bench/secrets-management/SKILL.md",
+        "skill://bench/azure-keyvault/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/gcp-secret-manager/SKILL.md",
+        "skill://bench/aws-secrets-manager/SKILL.md",
+        "skill://bench/secrets-management/SKILL.md",
+        "skill://bench/hashicorp-vault/SKILL.md",
+        "skill://bench/azure-keyvault/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/gcp-secret-manager/SKILL.md",
+        "skill://bench/aws-secrets-manager/SKILL.md",
+        "skill://bench/secrets-management/SKILL.md",
+        "skill://bench/hashicorp-vault/SKILL.md",
+        "skill://bench/gcp-cloud-functions/SKILL.md"
+      ]
+    },
+    {
+      "group": 7,
+      "kind": "task",
+      "domain": "dev",
+      "language": "en",
+      "query": "Review and fix concurrency issues in the application",
+      "context": "Go",
+      "gold": "skill://bench/go-concurrency-patterns/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/swift-concurrency-expert/SKILL.md",
+        "skill://bench/code-review-sensei/SKILL.md",
+        "skill://bench/fix-review/SKILL.md",
+        "skill://bench/ios-review/SKILL.md",
+        "skill://bench/code-reviewer/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/swift-concurrency-expert/SKILL.md",
+        "skill://bench/go-concurrency-patterns/SKILL.md",
+        "skill://bench/dbos-golang/SKILL.md",
+        "skill://bench/code-review-sensei/SKILL.md",
+        "skill://bench/code-reviewer/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/swift-concurrency-expert/SKILL.md",
+        "skill://bench/code-review-sensei/SKILL.md",
+        "skill://bench/go-concurrency-patterns/SKILL.md",
+        "skill://bench/fix-review/SKILL.md",
+        "skill://bench/ios-review/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/swift-concurrency-expert/SKILL.md",
+        "skill://bench/go-concurrency-patterns/SKILL.md",
+        "skill://bench/super-code/go/SKILL.md",
+        "skill://bench/fix-review/SKILL.md",
+        "skill://bench/code-reviewer/SKILL.md"
+      ]
+    },
+    {
+      "group": 7,
+      "kind": "task",
+      "domain": "dev",
+      "language": "en",
+      "query": "Review and fix concurrency issues in the application",
+      "context": "Swift",
+      "gold": "skill://bench/swift-concurrency-expert/SKILL.md",
+      "literal": [],
+      "hybrid": [
+        "skill://bench/swift-concurrency-expert/SKILL.md",
+        "skill://bench/code-review-sensei/SKILL.md",
+        "skill://bench/fix-review/SKILL.md",
+        "skill://bench/ios-review/SKILL.md",
+        "skill://bench/code-reviewer/SKILL.md"
+      ],
+      "appended": [
+        "skill://bench/swift-concurrency-expert/SKILL.md",
+        "skill://bench/write-swift/SKILL.md",
+        "skill://bench/super-code/swift/SKILL.md",
+        "skill://bench/code-review-sensei/SKILL.md",
+        "skill://bench/ios-review/SKILL.md"
+      ],
+      "classic": [
+        "skill://bench/swift-concurrency-expert/SKILL.md",
+        "skill://bench/code-review-sensei/SKILL.md",
+        "skill://bench/fix-review/SKILL.md",
+        "skill://bench/ios-review/SKILL.md",
+        "skill://bench/code-reviewer/SKILL.md"
+      ],
+      "semantic": [
+        "skill://bench/swift-concurrency-expert/SKILL.md",
+        "skill://bench/super-code/swift/SKILL.md",
+        "skill://bench/write-swift/SKILL.md",
+        "skill://bench/fix-review/SKILL.md",
+        "skill://bench/code-reviewer/SKILL.md"
+      ]
+    }
+  ],
+  "parity": []
+}

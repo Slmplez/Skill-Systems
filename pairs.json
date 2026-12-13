@@ -1,0 +1,42 @@
+[
+  [
+    "print-design",
+    "Our exhibition poster must be delivered as a PDF. Help me design the print composition.",
+    "canvas-design"
+  ],
+  [
+    "print-extract",
+    "An exhibition poster arrived as a scanned PDF. How can I extract its text without redesigning it?",
+    "pdf"
+  ],
+  [
+    "web-style",
+    "A working checkout interface feels visually generic. How can I improve its typography and hierarchy?",
+    "frontend-design"
+  ],
+  [
+    "web-check",
+    "In the same checkout interface a button disappears. How can I write a browser regression test?",
+    "webapp-testing"
+  ],
+  [
+    "spec-write",
+    "Two teams disagree about our technical specification. Help us co-author a clear proposal.",
+    "doc-coauthoring"
+  ],
+  [
+    "spec-format",
+    "Our specification is already approved. How do I preserve Word comments and page numbers when editing it?",
+    "docx"
+  ],
+  [
+    "deck-style",
+    "Give the existing deck and its matching web page a consistent theme and color palette.",
+    "theme-factory"
+  ],
+  [
+    "deck-notes",
+    "The deck already has a theme. How do I extract the speaker notes from its slides?",
+    "pptx"
+  ]
+]

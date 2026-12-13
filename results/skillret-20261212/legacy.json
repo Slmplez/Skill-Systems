@@ -1,0 +1,90 @@
+{
+  "dataset": {
+    "repository": "anonymous-ed-benchmark/SKILLRET",
+    "revision": "2952a620e1ed7cd7037934d96ac918f44da03e1e",
+    "version": "v1.1-review",
+    "split": "test",
+    "files": {
+      "skills": {
+        "count": 6006,
+        "bytes": 117606037,
+        "sha256": "1960453e422e4ba01977197580934ca3c02b2ac302dfa9c0d074707d961b7c81"
+      },
+      "queries": {
+        "count": 4392,
+        "bytes": 6053507,
+        "sha256": "4d07a35f40e597f8468c6dab480c95a1f9b40ecbde80274081ba2e7c643d0f6d"
+      },
+      "qrels": {
+        "count": 7187,
+        "bytes": 661204,
+        "sha256": "edbfae0b8109de460d54e27e6235b1b47316f34956744db0571ad1b4ddb860af"
+      }
+    }
+  },
+  "metrics": {
+    "queries": 4392,
+    "hit1": 0.48816029143898,
+    "hit5": 0.7030965391621129,
+    "ndcg5": 0.5016229013798156,
+    "ndcg10": 0.5302216027280253,
+    "recall10": 0.6271250758955678,
+    "completeness10": 0.4858834244080146,
+    "mrr10": 0.5794602198803023,
+    "map10": 0.4574163974181045,
+    "underfilled10": 0
+  },
+  "byK": {
+    "1": {
+      "queries": 2143,
+      "hit1": 0.4153056462902473,
+      "hit5": 0.6089594027064862,
+      "ndcg5": 0.5170473025678075,
+      "ndcg10": 0.5388597354575002,
+      "recall10": 0.6756882874475035,
+      "completeness10": 0.6756882874475035,
+      "mrr10": 0.4957123228821791,
+      "map10": 0.4957123228821791,
+      "underfilled10": 0
+    },
+    "2": {
+      "queries": 1703,
+      "hit1": 0.5525543159130946,
+      "hit5": 0.7739283617146212,
+      "ndcg5": 0.49819338477294234,
+      "ndcg10": 0.5323398215682164,
+      "recall10": 0.6007046388725779,
+      "completeness10": 0.35819142689371697,
+      "mrr10": 0.648540623922304,
+      "map10": 0.4385252682008408,
+      "underfilled10": 0
+    },
+    "3": {
+      "queries": 546,
+      "hit1": 0.5732600732600732,
+      "hit5": 0.8516483516483516,
+      "ndcg5": 0.451780364815059,
+      "ndcg10": 0.4897108973725143,
+      "recall10": 0.5189255189255192,
+      "completeness10": 0.1391941391941392,
+      "mrr10": 0.6926979766265476,
+      "map10": 0.36603072853072816,
+      "underfilled10": 0
+    }
+  },
+  "ranker": {
+    "name": "legacy",
+    "engine": "MiniSearch",
+    "sourceSha256": "b3b6af500d75742519e60248e432859eec042bd4ee64ff71dd2883dd33c78438",
+    "fields": [
+      "name",
+      "description"
+    ]
+  },
+  "node": "v24.4.1",
+  "icu": "77.1",
+  "evidence": {
+    "file": "legacy.rows.jsonl.gz",
+    "sha256": "20a920cf367a0ffca9d15f71b1efa3adc3ca8f228941938d600c0f7c732608d8"
+  }
+}

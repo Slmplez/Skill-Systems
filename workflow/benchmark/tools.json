@@ -1,0 +1,39 @@
+{
+  "inspectDependencies": {
+    "skill": "dependency-inventory",
+    "requires": [],
+    "produces": "deps.json"
+  },
+  "runTests": {
+    "skill": "repository-test-runner",
+    "requires": [],
+    "produces": "tests.json",
+    "async": true
+  },
+  "buildReport": {
+    "skill": "release-readiness-report",
+    "requires": [
+      "deps.json",
+      "tests.json"
+    ],
+    "produces": "readiness.json"
+  },
+  "writeHoldNotice": {
+    "skill": "release-review-notice",
+    "requires": [
+      "readiness.json"
+    ],
+    "produces": "notice.txt",
+    "reference": "references/format.md"
+  },
+  "summarizeStatus": {
+    "skill": "release-status-summary",
+    "requires": [],
+    "produces": "status.json"
+  },
+  "listTestScripts": {
+    "skill": "repository-script-inventory",
+    "requires": [],
+    "produces": "scripts.json"
+  }
+}

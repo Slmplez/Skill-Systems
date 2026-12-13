@@ -1,0 +1,95 @@
+[
+  {
+    "id": "recorded-pdf",
+    "task": "Reconcile the attached invoice PDF against the supplied accounting ledger. Deliver the finance team’s standard settlement workbook. Only if a discrepancy exists, also provide a Word letter that states each signed difference in cents, its invoice identifier, the original PDF page number and full source digest.",
+    "need": {
+      "goal": "Normalize invoice PDF detail into JSON with integer cents, original page numbers, and full PDF SHA-256 digest",
+      "inputs": [
+        "invoices.pdf"
+      ],
+      "expected": [
+        "lines.json"
+      ]
+    },
+    "candidates": [
+      {
+        "uri": "skill://library/settlement/SKILL.md",
+        "name": "settlement",
+        "description": "Reconcile invoice detail lines with the accounting ledger, calculate variances in integer cents, and deliver the finance team's Excel settlement workbook and discrepancy register."
+      },
+      {
+        "uri": "skill://library/pdf/SKILL.md",
+        "name": "pdf",
+        "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill."
+      },
+      {
+        "uri": "skill://library/docx/SKILL.md",
+        "name": "docx",
+        "description": "Use this skill whenever the user wants to create, read, edit, or manipulate Word documents (.docx files) or Word templates (.dotx files). Triggers include: any mention of 'Word doc', 'word document', '.docx', '.dotx', or requests to produce professional documents with formatting like tables of contents, headings, page numbers, or letterheads. Also use when extracting or reorganizing content from .docx or .dotx files, inserting or replacing images in documents, performing find-and-replace in Word files, working with tracked changes or comments, or converting content into a polished Word document. If the user asks for a 'report', 'memo', 'letter', 'template', or similar deliverable as a Word or .docx file, use this skill. Do NOT use for PDFs, spreadsheets, Google Docs, or general coding tasks unrelated to document generation."
+      },
+      {
+        "uri": "skill://library/canvas-design/SKILL.md",
+        "name": "canvas-design",
+        "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations."
+      }
+    ],
+    "gold": "skill://library/pdf/SKILL.md",
+    "prior": ""
+  },
+  {
+    "id": "recorded-settlement",
+    "task": "Reconcile the attached invoice PDF against the supplied accounting ledger. Deliver the finance team’s standard settlement workbook. Only if a discrepancy exists, also provide a Word letter that states each signed difference in cents, its invoice identifier, the original PDF page number and full source digest.",
+    "need": {
+      "goal": "Reconcile invoice line items against an accounting ledger and generate the finance settlement workbook and signed difference register",
+      "inputs": [
+        "lines.json",
+        "ledger.json"
+      ],
+      "expected": [
+        "summary.xlsx",
+        "differences.json"
+      ]
+    },
+    "candidates": [
+      {
+        "uri": "skill://library/settlement/SKILL.md",
+        "name": "settlement",
+        "description": "Reconcile invoice detail lines with the accounting ledger, calculate variances in integer cents, and deliver the finance team's Excel settlement workbook and discrepancy register."
+      }
+    ],
+    "gold": "skill://library/settlement/SKILL.md",
+    "prior": ""
+  },
+  {
+    "id": "recorded-missing-word",
+    "task": "Reconcile the attached invoice PDF against the supplied accounting ledger. Deliver the finance team’s standard settlement workbook. Only if a discrepancy exists, also provide a Word letter that states each signed difference in cents, its invoice identifier, the original PDF page number and full source digest.",
+    "need": {
+      "goal": "Generate a Word letter documenting invoice discrepancies with signed cents, original PDF page numbers, and full source digests",
+      "inputs": [
+        "differences.json"
+      ],
+      "expected": [
+        "explanation.docx"
+      ]
+    },
+    "candidates": [
+      {
+        "uri": "skill://library/settlement/SKILL.md",
+        "name": "settlement",
+        "description": "Reconcile invoice detail lines with the accounting ledger, calculate variances in integer cents, and deliver the finance team's Excel settlement workbook and discrepancy register."
+      },
+      {
+        "uri": "skill://library/canvas-design/SKILL.md",
+        "name": "canvas-design",
+        "description": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations."
+      },
+      {
+        "uri": "skill://library/pdf/SKILL.md",
+        "name": "pdf",
+        "description": "Use this skill whenever the user wants to do anything with PDF files. This includes reading or extracting text/tables from PDFs, combining or merging multiple PDFs into one, splitting PDFs apart, rotating pages, adding watermarks, creating new PDFs, filling PDF forms, encrypting/decrypting PDFs, extracting images, and OCR on scanned PDFs to make them searchable. If the user mentions a .pdf file or asks to produce one, use this skill."
+      }
+    ],
+    "gold": "",
+    "prior": ""
+  }
+]

@@ -1,0 +1,42 @@
+[
+  [
+    "form",
+    "I need to populate an existing interactive PDF. Which scripts does our documented workflow use to identify fields and validate the result?",
+    "pdf"
+  ],
+  [
+    "poster",
+    "A gallery wants a static exhibition poster for print. How should I prepare the artwork?",
+    "canvas-design"
+  ],
+  [
+    "revision",
+    "律师要求保留合同修订痕迹和批注。我交稿前该检查什么？",
+    "docx"
+  ],
+  [
+    "sheet",
+    "月底要把列位置错乱的几份电子表格整理为一份干净的工作簿。我该怎么做？",
+    "xlsx"
+  ],
+  [
+    "browser",
+    "The checkout button in my local web app sometimes vanishes. How do I reproduce that visually?",
+    "webapp-testing"
+  ],
+  [
+    "slides",
+    "How should I check speaker notes before presenting an existing slide deck?",
+    "pptx"
+  ],
+  [
+    "tide",
+    "今晚海边几点涨潮？",
+    ""
+  ],
+  [
+    "chess",
+    "Can a knight jump over another piece in chess?",
+    ""
+  ]
+]
