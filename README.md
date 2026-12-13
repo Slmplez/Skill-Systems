@@ -1,20 +1,29 @@
 # Skills Hub MCP
 
-**Give your agent one relevant skill, a choice to clarify, or a clear “no match.”**
+[简体中文](README.zh-CN.md)
 
-[简体中文](README.zh-CN.md) · [Quick start](#quick-start) · [Connect an agent](#connect-an-agent) · [Benchmarks](#benchmarks) · [Roadmap](DEVELOPMENT-PLAN.md)
+Skills Hub is a local MCP server that selects a `SKILL.md` file for a task. The agent gets a URI first and can read the file when it needs the instructions.
 
-![Skills Hub routes the same request to ambiguous, selected or no_match depending on the framework and available guides.](docs/skills-hub.svg)
+For example, the [sample directory](examples/skills) has two guides to global state management. One covers Angular, the other React. If you leave out the framework, `select_skill` returns `ambiguous` and lists both guides. Here's the same request with the framework specified.
 
-Skills Hub is a local MCP server for teams with a growing collection of `SKILL.md` files. Your agent describes the current task, gets a decision and reads the chosen guide on demand. The rest of the catalog stays out of its prompt.
+```console
+$ node client.mjs --mode select "Set up global state management" --context React
+{
+  "status": "selected",
+  "skill": {
+    "name": "react-state-management",
+    "uri": "skill://demo/react-state-management/SKILL.md",
+    "description": "Set up global state management in React applications."
+  },
+  "reason": "task_and_context"
+}
+```
 
-- **Choose by intent.** “Convert this PDF to PowerPoint” selects the slide guide. Asking for both formats returns options.
-- **Make uncertainty useful.** When React and Angular guides both fit, the agent can ask which framework you use. An unsupported stack can return `no_match`.
-- **Check what you read.** The bundled client verifies guide and attachment contents against the skill manifest before returning them.
+Try `--context Vue` and you'll get `no_match`. There's no Vue guide in the sample directory.
 
-## Quick start
+## Run locally
 
-Use Node.js 24 and npm. The six [example guides](examples/skills) run locally without API keys, Python or model downloads.
+You'll need Node.js 24 and npm. The default search runs without a model or API key.
 
 ```sh
 git clone https://github.com/Slmplez/Skill-Systems.git
@@ -23,40 +32,29 @@ npm ci
 npm start
 ```
 
-In a second terminal, run these from the same directory. Change only the framework and watch the decision change.
+In another terminal, run the example above from the repository root. Add `--read 1` to fetch the selected file. The [client](client.mjs) checks the file against its manifest before printing it. Skills Hub doesn't run the instructions.
+
+## Use your own directory
+
+Set `SKILLS_HUB_ROOT` to the directory that contains your skill folders. For a file at `my-skills/release-notes/SKILL.md`, start the server with the following settings.
 
 ```sh
-npm run skills:select -- "Set up global state management"
-npm run skills:select -- "Set up global state management" --context React
-npm run skills:select -- "Set up global state management" --context Vue
+SKILLS_HUB_ROOT=./my-skills SKILLS_HUB_PREFIX=team npm start
 ```
 
-| Context | Decision | What the agent can do next |
-| --- | --- | --- |
-| Omitted | `ambiguous` · `needs_context` | Ask which framework to use |
-| React | `selected` · `react-state-management` | Read the selected guide |
-| Vue | `no_match` · `context_mismatch` | Report that the demo has no Vue guide |
+The equivalent in PowerShell is
 
-Read the selected guide or a specific attachment. The first command returns `skill://demo/pptx/SKILL.md` with `verified: true`. The second reads the PDF form checklist.
-
-```sh
-npm run skills:select -- "Convert this PDF to PowerPoint" --read 1
-npm run skills:search -- "PDF" --read 1 --file FORMS.md
+```powershell
+$env:SKILLS_HUB_ROOT = './my-skills'
+$env:SKILLS_HUB_PREFIX = 'team'
+npm start
 ```
 
-These commands return instructions. Your agent decides whether to act on them. File verification checks integrity, so review the source before trusting a guide.
+The prefix gives this guide the URI `skill://team/release-notes/SKILL.md`. Restart the server after editing files. See [an example file](examples/skills/pptx/SKILL.md) for the required `name` and `description` fields.
 
-## Connect an agent
+## MCP configuration
 
-Use **Streamable HTTP**. Start with just the first endpoint for a single decision per task. The bundled client pins MCP `2026-07-28`.
-
-| Server URL | Tool | Response |
-| --- | --- | --- |
-| `http://127.0.0.1:7319/select` | `select_skill` | One decision, a reason and at most one selected skill |
-| `http://127.0.0.1:7319/adaptive` | `search_skills` | Up to five candidates with optional context and ranking details |
-| `http://127.0.0.1:7319/ranked` | `search_skills` | Model-free BM25F ranking |
-
-For hosts that accept an `mcpServers` URL map, add this entry to the host configuration.
+The server listens on loopback over Streamable HTTP. For clients that accept an `mcpServers` map, add this entry.
 
 ```json
 {
@@ -66,67 +64,27 @@ For hosts that accept an `mcpServers` URL map, add this entry to the host config
 }
 ```
 
-Call `select_skill` with `{"query":"Set up global state management","context":"React"}`. Only `query` is required. Supply the stack explicitly, add `explain: true` for available ranking details, or use `project` to scope previously recorded feedback. The server does not inspect your workspace.
+Call `select_skill` with `{"query":"Set up global state management","context":"React"}`. Only `query` is required. The caller supplies the context. Skills Hub doesn't scan your project.
 
-On `selected`, use `skill.uri` with the MCP Skills extension to fetch the manifest and read the file. Hosts need Skills support for that step. The [CLI](client.mjs) demonstrates the complete read path. On `ambiguous`, inspect `options` and clarify. On `no_match`, stop or reformulate the task.
+To read the selected guide, pass `skill.uri` to `skills/get` and fetch the file with `resources/read`. This requires a client with MCP Skills support. The bundled client uses MCP `2026-07-28`.
 
-## Bring your own skills
+If your agent needs a shortlist, change the URL path to `/adaptive` and call `search_skills` for up to five results. Use `/ranked` for plain BM25F search.
 
-Point the server at a parent directory containing one folder per skill. For example, save this as `my-skills/release-notes/SKILL.md`.
+By default the server writes request traces to `results/wire.jsonl`. The `/select` and `/adaptive` routes omit query text. Other routes can log it. Set `SKILLS_HUB_TRACE=0` before starting the server to disable tracing.
 
-```md
----
-name: release-notes
-description: Draft release notes from merged pull requests and flag breaking changes.
----
+## Retrieval tests
 
-Group changes by user impact. Include a migration step for every breaking change.
-```
+We tested how often the right guide came first among 3,089 skills. The [56 queries](workflow/benchmark/search-arena/context-confirm.json) cover 14 tasks, each in English and Chinese with two different technology stacks.
 
-Stop the demo and restart from the repository root. Pick a stable URI prefix for your collection.
+Appending the stack to the query put the right guide first 34 times. With the optional Edge model, translation and semantic reranking, that rose to 44. The difference came from the Chinese queries, where first-place hits went from 13 to 23 out of 28. Both methods scored 21 out of 28 in English.
 
-**macOS / Linux**
-
-```sh
-SKILLS_HUB_ROOT=./my-skills SKILLS_HUB_PREFIX=team SKILLS_HUB_TRACE=0 npm start
-```
-
-**PowerShell**
-
-```powershell
-$env:SKILLS_HUB_ROOT = './my-skills'
-$env:SKILLS_HUB_PREFIX = 'team'
-$env:SKILLS_HUB_TRACE = '0'
-npm start
-```
-
-Try `npm run skills:select -- "release-notes" --read 1`. Restart after editing a folder-based catalog. For versioned imports and rollback, see the [local registry guide](RESEARCH.md#发布与回退).
-
-**Local data.** The server binds to loopback. By default it writes a trace to `results/wire.jsonl`. The select and adaptive endpoints omit query text, while other routes may log it. Set `SKILLS_HUB_TRACE=0` to disable tracing. Project labels separate feedback histories and provide no access control.
-
-## Benchmarks
-
-**44 of 56** English and Chinese queries ranked the target skill first with optional semantic reranking, up from **24 of 56** with the previous reranker. The frozen evaluation used 3,089 guides, 14 intents, two languages and two stack contexts per intent.
-
-| Candidate ranking | Hit@1 | Hit@5 | MRR@5 |
-| --- | ---: | ---: | ---: |
-| Classic reranking | 24/56 | 33/56 | 0.4917 |
-| Append the stack to the query | 34/56 | 42/56 | 0.6622 |
-| Semantic reranking | **44/56** | **49/56** | **0.8274** |
-
-The semantic run missed seven targets in the top five and returned a candidate on one of 16 negative controls. All four exact names ranked first. These figures measure **candidate retrieval** with the optional Edge model and translation. They do not measure the six-guide demo, single-skill decisions or task completion.
+Even with reranking, seven queries missed the target in the top five. The test measures retrieval. It doesn’t score the final `select_skill` decision. See the [evaluation notes](workflow/benchmark/search-arena/RERANK-20261212.md) and [per-query results](results/context-20261212/v2/confirm.json).
 
 ```sh
 npm test
 npm run benchmark:check
 ```
 
-The offline check validates archived rankings, metrics and recorded decisions. It makes no new model calls. [Inspect the questions](workflow/benchmark/search-arena/context-confirm.json) · [Review the results](results/context-20261212/v2/confirm.json) · [Run the model evaluation](workflow/benchmark/search-arena/RERANK-20261212.md) · [Data sources](docs/third-party/README.md)
+The second command checks saved results offline. It doesn't rerun the models.
 
-## Explore and contribute
-
-- [Retrieval experiments](RESEARCH.md) cover lexical search, hybrid models, project feedback and versioning. The detailed engineering notes are in Chinese.
-- [Multi-skill workflows](workflow/live/README.md) and [post-task review](workflow/dream/README.md) are separate prototypes. The default server serves guides without running those workflows.
-- **Found a wrong match?** [Open an issue](https://github.com/Slmplez/Skill-Systems/issues/new) with a sanitized query, context, candidate names and descriptions, expected decision and actual result. Ambiguous cases and missing skills are especially useful.
-
-[Apache License 2.0](LICENSE)
+[Research notes](RESEARCH.md) · [Roadmap](DEVELOPMENT-PLAN.md) · [Apache 2.0](LICENSE)
